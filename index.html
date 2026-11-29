@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0a0f1d">
+  <title>Simulador de Evaluación 2do Parcial - 278 Preguntas</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-container">
+
+    <!-- ==================== PANTALLA DE INICIO ==================== -->
+    <main id="start-screen" class="screen active">
+      <div class="start-card">
+        <div class="badge-tag">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+          </svg>
+          MODO OSCURO • EXAMEN COMPLETO
+        </div>
+        
+        <h1 class="app-title">Simulador de Evaluación 2do Parcial</h1>
+        <p class="app-subtitle">
+          Plataforma de evaluación interactiva que contiene las <strong>278 preguntas</strong> del banco oficial. Practica a tu propio ritmo con barajado aleatorio en cada intento.
+        </p>
+
+        <div class="features-grid">
+          <div class="feature-box">
+            <div class="feature-icon">📚</div>
+            <div class="feature-title">278 Preguntas</div>
+            <div class="feature-desc">Banco íntegro verificado sin omisiones ni truncamientos.</div>
+          </div>
+          <div class="feature-box">
+            <div class="feature-icon">⚡</div>
+            <div class="feature-title">Sin Límite de Tiempo</div>
+            <div class="feature-desc">Avanza a tu propio ritmo y reflexiona cada respuesta.</div>
+          </div>
+          <div class="feature-box">
+            <div class="feature-icon">🎲</div>
+            <div class="feature-title">Aleatorización Total</div>
+            <div class="feature-desc">Algoritmo Fisher-Yates para un orden único en cada intento.</div>
+          </div>
+          <div class="feature-box">
+            <div class="feature-icon">📊</div>
+            <div class="feature-title">Revisión y Desglose</div>
+            <div class="feature-desc">Análisis detallado de aciertos, fallos y respuestas correctas.</div>
+          </div>
+        </div>
+
+        <button id="start-quiz-btn" class="btn btn-primary btn-lg">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <polygon points="5 3 19 12 5 21 5 3"></polygon>
+          </svg>
+          Comenzar Evaluación
+        </button>
+      </div>
+    </main>
+
+    <!-- ==================== PANTALLA DEL CUESTIONARIO ==================== -->
+    <main id="quiz-screen" class="screen">
+      <!-- Quiz Header -->
+      <header class="quiz-header">
+        <div class="header-top">
+          <div class="quiz-meta-group">
+            <div class="question-counter">
+              Pregunta <span id="current-q-index">1</span> de <span id="total-q-count">278</span>
+            </div>
+            <div id="answered-pill" class="answered-pill">
+              <span id="answered-count">0</span> / 278 respondidas
+            </div>
+          </div>
+
+          <div class="header-actions">
+            <div class="timer-badge" title="Tiempo transcurrido">
+              ⏱️ <span id="timer-display">00:00</span>
+            </div>
+            <button id="open-jump-btn" class="btn btn-ghost btn-icon-text" title="Navegar entre preguntas">
+              📋 Índice
+            </button>
+            <button id="finish-btn-header" class="btn btn-secondary btn-icon-text">
+              Finalizar
+            </button>
+          </div>
+        </div>
+
+        <!-- Progress bar -->
+        <div class="progress-container">
+          <div id="progress-bar" class="progress-fill" style="width: 0%;"></div>
+        </div>
+      </header>
+
+      <!-- Active Question Container (Lazy-rendered 1 at a time for 60fps) -->
+      <section id="question-container" aria-live="polite">
+        <!-- Rendered dynamically via app.js -->
+      </section>
+
+      <!-- Quiz Navigation Footer -->
+      <footer class="quiz-footer">
+        <div class="nav-group-left">
+          <button id="prev-btn" class="btn btn-secondary">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="15 18 9 12 15 6"></polyline>
+            </svg>
+            Anterior
+          </button>
+        </div>
+
+        <div class="nav-group-center">
+          <button id="flag-btn" class="flag-btn" title="Marcar para revisar después">
+            <span class="flag-icon">🔖</span>
+            <span id="flag-text">Marcar pregunta</span>
+          </button>
+        </div>
+
+        <div class="nav-group-right">
+          <button id="next-btn" class="btn btn-primary">
+            Siguiente
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+          </button>
+        </div>
+      </footer>
+    </main>
+
+    <!-- ==================== PANTALLA DE RESULTADOS ==================== -->
+    <main id="results-screen" class="screen">
+      <div class="results-card">
+        <div class="results-hero">
+          <div id="status-badge" class="score-badge-status status-passed">
+            🎉 APROBADO
+          </div>
+          <div id="score-display" class="score-big-display">0 / 278</div>
+          <div id="score-pct" class="score-percentage">0% de aciertos</div>
+        </div>
+
+        <div class="stats-grid">
+          <div class="stat-item">
+            <div id="stat-correct" class="stat-val correct">0</div>
+            <div class="stat-lbl">Aciertos</div>
+          </div>
+          <div class="stat-item">
+            <div id="stat-incorrect" class="stat-val incorrect">0</div>
+            <div class="stat-lbl">Fallos</div>
+          </div>
+          <div class="stat-item">
+            <div id="stat-unanswered" class="stat-val empty">0</div>
+            <div class="stat-lbl">Sin responder</div>
+          </div>
+          <div class="stat-item">
+            <div id="stat-time" class="stat-val time">00:00</div>
+            <div class="stat-lbl">Tiempo empleado</div>
+          </div>
+        </div>
+
+        <div class="results-actions">
+          <button id="restart-quiz-btn" class="btn btn-primary btn-lg">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21.5 2v6h-6M21.34 15.57a10 10 0 1 1-.57-8.38l5.67-5.67"/>
+            </svg>
+            Volver a intentar
+          </button>
+          <button id="scroll-review-btn" class="btn btn-secondary btn-lg">
+            🔍 Revisar preguntas
+          </button>
+        </div>
+      </div>
+
+      <!-- Detailed Breakdown Section -->
+      <section id="review-section" class="review-section">
+        <div class="review-header">
+          <h2 class="review-title">Desglose Detallado de Preguntas</h2>
+          <div class="filter-pills">
+            <button class="filter-btn active" data-filter="all">Todas (<span id="count-all">278</span>)</button>
+            <button class="filter-btn" data-filter="incorrect">Incorrectas (<span id="count-incorrect">0</span>)</button>
+            <button class="filter-btn" data-filter="correct">Correctas (<span id="count-correct">0</span>)</button>
+            <button class="filter-btn" data-filter="unanswered">Sin responder (<span id="count-unanswered">0</span>)</button>
+          </div>
+        </div>
+
+        <div id="review-list" class="review-list">
+          <!-- Rendered dynamically via app.js -->
+        </div>
+      </section>
+    </main>
+
+  </div>
+
+  <!-- ==================== MODAL: ÍNDICE DE SALTO RÁPIDO ==================== -->
+  <div id="jump-modal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="jump-modal-title">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3 id="jump-modal-title" class="modal-title">Índice de Preguntas</h3>
+        <button id="close-jump-modal" class="modal-close" aria-label="Cerrar modal">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div class="modal-legend">
+          <div class="legend-item"><div class="legend-dot dot-current"></div> Actual</div>
+          <div class="legend-item"><div class="legend-dot dot-answered"></div> Respondida</div>
+          <div class="legend-item"><div class="legend-dot dot-flagged"></div> Marcada</div>
+          <div class="legend-item"><div class="legend-dot dot-empty"></div> Pendiente</div>
+        </div>
+        <div id="jump-grid" class="jump-grid">
+          <!-- 278 buttons generated dynamically -->
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button id="close-jump-footer" class="btn btn-secondary">Cerrar</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== MODAL: CONFIRMACIÓN DE ENTREGA ==================== -->
+  <div id="finish-modal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="finish-modal-title">
+    <div class="modal-content" style="max-width: 500px;">
+      <div class="modal-header">
+        <h3 id="finish-modal-title" class="modal-title">¿Finalizar Evaluación?</h3>
+        <button id="close-finish-modal" class="modal-close" aria-label="Cerrar modal">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div class="summary-banner">
+          <div class="summary-row">
+            <span>Total de preguntas:</span>
+            <strong>278</strong>
+          </div>
+          <div class="summary-row">
+            <span>Preguntas respondidas:</span>
+            <strong id="modal-answered-num" style="color: var(--success);">0</strong>
+          </div>
+          <div class="summary-row">
+            <span>Preguntas pendientes:</span>
+            <strong id="modal-pending-num" style="color: var(--warning);">278</strong>
+          </div>
+        </div>
+
+        <div id="unanswered-warning" class="unanswered-alert" style="display: none;">
+          ⚠️ Aún tienes preguntas sin responder. Las preguntas pendientes se computarán como incorrectas en tu puntaje final.
+        </div>
+
+        <p style="color: var(--text-muted); font-size: 0.95rem;">
+          Al finalizar, verás tu calificación global, el porcentaje de aciertos y la corrección detallada de cada pregunta.
+        </p>
+      </div>
+      <div class="modal-footer">
+        <button id="cancel-finish-btn" class="btn btn-ghost">Continuar respondiendo</button>
+        <button id="confirm-finish-btn" class="btn btn-primary">Sí, finalizar ahora</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="questions.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

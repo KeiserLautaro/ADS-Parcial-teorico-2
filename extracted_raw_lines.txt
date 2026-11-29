@@ -1,0 +1,1439 @@
+1. ¿Cuál de las siguientes afirmaciones se correspondería con la filosofía y directrices de los Modelos de Procesos Agiles?
+● a. Proceso de Desarrollo dirigido por Casos de Uso.
+● b. Buscar la satisfacción del cliente con la entrega temprana de software de manera incremental. (correcta)
+● c. Énfasis en la confección y actualización de documentación exhaustiva.
+● d. Grandes equipos de proyectos con todos integrantes junior.
+● e. Simplicidad general del diseño (correcta)
+● f. Equipos de proyectos pequeños y con alta motivación. (correcta)
+2. En la Historia de Usuario, el describir siempre un contexto, un evento y la respuesta o consecuencia esperada se utiliza para:
+● a. La conversación de la Historia de Usuario que se mantiene con el Scrum Master.
+● b. Escribir los Criterios de Aceptación. (correcta)
+● c. La descripción breve, de una funcionalidad del software tal y como la percibe el usuario.
+● d. El post-it de la Historia de Usuario que se utiliza como la especificación de requisitos.
+3. El formato aconsejado Como, quiero, para es para:
+● a. Escribir en el reverso de la Historia de Usuario
+● b. Escribir en el anverso de la Historia de Usuario como descripción de la misma (correcta)
+● c. Escribir lo que determina que se ha completado con éxito la HU
+● d. Escribir el criterio de aceptación.
+4. La técnica gherkin se aconseja utilizar para:
+● a. Escribir en el anverso de la Historia de Usuario como descripción de la misma
+● b. Utilizar en la conversación.
+● c. Escribir los criterios de aceptación. (correcta)
+● d. Estimar los puntos de Historia de Usuario
+5. El modelo INVEST es para:
+● a. Estimar los puntos de historia.
+● b. Verificar las propiedades que deberían tener una buena historia de usuario (correcta)
+● c. Escribir en el reverso de la Historia de Usuario
+● d. Escribir lo que determina que se ha completado con éxito la HU
+6. Las partes de una Historia de Usuario (CCC) son:
+● a. Tarjeta, descripción, y confirmación.
+● b. Tarjeta, Conversación y Confirmación (correcta)
+● c. Valor, descripción, estimación en puntos de historia y confirmación.
+● d. Tema, Epics e Historia de Usuario
+7. ¿Qué es una Historia de Usuario?
+● a. Una breve descripción de "hecho", que pruebas se llevaran a cabo para poder decir que se ha completado con éxito.
+● b. Un post-it que se utiliza para escribir la especificación de requisitos.
+● c. Una descripción breve, de una funcionalidad del software tal y como la percibe el usuario. (correcta)
+● d. Una descripción priorizada de todo lo que tiene que hacer el software.
+8. Las Historias de Usuario son:
+● a. Solo un recordatorio, a nivel muy grueso, de que debemos tener una conversación o reunión para aclarar detalles de funcionalidad. (correcta)
+● b. Una especificación detallada de requisitos de software.
+● c. La descripción de la secuencia de acciones entre el sistema y el actor.
+● d. Algo que el sistema sí o sí debe hacer o cumplir.
+9. ¿Qué es una Historia de Usuario? (Repetida)
+● a. Un post-it que se utiliza para escribir la especificación de requisitos.
+● b. Una breve descripción de "hecho", que pruebas se llevaran a cabo para poder decir que se ha completado con éxito.
+● c. Una descripción breve, de una funcionalidad del software tal y como la percibe el usuario. (correcta)
+● d. Una descripción priorizada de todo lo que tiene que hacer el software.
+10. Para cada rectángulo (hueco - sin descripción) que se encuentra localizado dentro de la imagen, ubique cuál de las palabras o conceptos que aparecen en la parte inferior...
+● Ubicaciones en el diagrama de Scrum:
+○ Lista inicial a la izquierda: Product Backlog (correcta)
+○ Primera reunión: Sprint Planning (correcta)
+○ Lista de tareas del sprint: Sprint Backlog (correcta)
+○ Equipo en el centro: 1 Scrum Team (correcta)
+○ Reunión circular diaria sobre el equipo: Daily Scrum (correcta)
+○ Caja resultante: Incremento Producto (correcta)
+○ Reunión tras el incremento: Sprint Review (correcta)
+○ Reunión superior de cierre de ciclo: Retrospectiva (correcta)
+11. Los Pilares del Control Empírico de Procesos que utilizan las propuestas Ágiles son:
+● a. Visibilidad, inspección y adaptación. (correcta)
+● b. Alcance, tiempo, y recursos.
+● c. Alcance, tiempo, recursos y calidad.
+● d. Vulnerabilidad, inspección y adaptación.
+12. Cuál de las siguientes características NO corresponde a una de las que cualifica a las propuestas ágiles:
+● a. El cliente interactúa con el equipo de desarrollo mediante reuniones poco frecuentes y muy formales. (correcta)
+● b. Está especialmente preparada para cambios en el proyecto.
+● c. El cliente forma parte del proceso de desarrollo.
+● d. No existe un contrato tradicional, o al menos es bastante flexible.
+13. Las siguientes frases expresan los principios de SCRUM. Marcar la que considere NO corresponde a dichos principios:
+● a. Simplicidad
+● b. Mantenimiento de todos los artefactos de cualquier tipo en la gestión de proyectos (correcta)
+● c. Entregas funcionales frecuentes
+● d. Autogestión, autoorganización y compromiso de los miembros del equipo
+14. Con referencia a la Daily Scrum, cuál de las siguientes afirmaciones son correctas:
+● a. Su duración debe ser, a lo sumo, entre 1 y 2 horas.
+● b. Los interesados pueden encontrar funcionalidad no entregada o no entregada como se esperaba
+● c. Se debe actualizar el gráfico de trabajo pendiente (Burndown) (correcta)
+● d. Participan el Product Owner, el Scrum Master, el Team (Equipo), Clientes y otros interesados.
+● e. El orden puede ser circular y solo una persona habla por vez. (correcta)
+● f. Es aconsejable que se la planifique en el mismo lugar y a la misma hora y todo el Team debe asistir. (correcta)
+● g. Es para que cada miembro del equipo pueda responder la respuesta: ¿Qué impedimentos tengo o voy a tener que nos impidan conseguir nuestro objetivo? (correcta)
+● h. Es para que cada miembro del equipo sugiera que se debería mejorar
+15. La gráfica Burndown del Sprint es una herramienta utilizada por los equipos de Scrum para:
+● a. Calcular la cantidad restante del presupuesto del equipo
+● b. Identificar a los miembros del equipo de bajo rendimiento
+● c. Medir el trabajo realizado durante un Sprint
+● d. Medir el trabajo que falta completar durante un Sprint (correcta)
+16. Identifique entre las siguientes preguntas cuales corresponden a las que se deben responder en la Daily Scrum:
+● a. ¿Qué se hizo mal?
+● b. ¿Qué voy a hacer hoy? (correcta)
+● c. ¿Qué impedimentos tengo o tuve para hacer mi trabajo? (correcta)
+● d. ¿Qué hice desde la última reunión? (correcta)
+● e. ¿Qué se debe hacer para evitar que esto vuelva a suceder?
+● f. ¿Qué se debería mejorar? / Sugerencias
+● g. ¿Cuántos puntos de historia estima para una determinada Historia de Usuario?
+17. En Scrum el responsable de priorizar las funcionalidades de acuerdo con su valor para la organización es:
+● a. Product Owner (correcta)
+● b. Scrum Master
+● c. Cliente
+● d. Team
+18. Los métodos ágiles son más efectivos cuando:
+● a. El proyecto es innovador y se tiene un equipo recién formado con niveles de habilidad muy limitadas.
+● b. El proyecto es innovador, el cliente está disponible e involucrado y el equipo está altamente calificado y motivado. (correcta)
+● c. El proyecto es innovador, el cliente solo puede tener una limitada participación y el equipo está altamente calificado y motivado.
+● d. El equipo de desarrollo está altamente calificado y motivado y está distribuido geográficamente.
+19. ¿Qué es una épica (Epic)?
+● a. La descripción de la parte de un trabajo que se ha de realizar para completar una historia de usuario.
+● b. La descripción de un requisito del software.
+● c. Una historia de usuario de mayor tamaño y mayor funcionalidad, que sigue el mismo formato que un caso de uso.
+● d. Una historia de usuario de mayor tamaño, con mayor funcionalidad y que tiene mayor alcance. (correcta)
+20. En el manifiesto ágil se valora mas una serie de cosas frente a otras. Cuál de las siguientes afirmaciones es correcta:
+● a. Hay que potenciar la colaboración con el cliente frente a la negociación de contratos precisos (correcta)
+● b. Se valoran los procesos y las herramientas por encima de los individuos y las interacciones.
+● c. Si se plantean cambios con posterioridad a la planificación hay que ajustarse el plan
+● d. Hay que potenciar la colaboración con el cliente frente a la documentación exhaustiva
+21. Identifique cual de las siguientes afirmaciones NO forma parte de los principios del Manifiesto Ágil:
+● a. Entregamos software funcional frecuentemente, entre dos semanas y dos meses, con preferencia al periodo de tiempo más corto posible.
+● b. Nuestra mayor prioridad es satisfacer al cliente mediante la entrega temprana y continua de software con valor.
+● c. Las mejores arquitecturas, requisitos y diseños emergen de equipos con una estructura jerarquizada, donde las instrucciones siguen el modelo top-down. (correcta)
+● d. Aceptamos que los requisitos cambien, incluso en etapas tardías del desarrollo. Los procesos Ágiles aprovechan el cambio para proporcionar ventaja competitiva al cliente.
+22. ¿Cuál de los siguientes NO es uno de los principios incluidos en el Manifiesto de Desarrollo Ágil de Software (Manifesto for Agile Software Development)?
+● a. Los responsables de negocio y los desarrolladores deben trabajar juntos diariamente a lo largo del proyecto.
+● b. Entregamos software frecuentemente, con una periodicidad desde un par de semanas a un par de meses, con preferencia por los periodos más cortos posibles.
+● c. Aceptamos requisitos cambiantes sólo en las primeras etapas del desarrollo. (correcta)
+● d. Los procesos ágiles promueven el desarrollo sostenido.
+23. En el Manifiesto Ágil que se valora más, por sobre los Procesos y Herramientas:
+● a. Individuos y sus interacciones (correcta)
+● b. Adaptación al cambio
+● c. Software Funcionando
+● d. Colaboración con y del Cliente
+24. Identifique en cuál de las siguientes opciones todo lo especificado corresponde solo a Principios básicos de XP son:
+● a. El cliente en el sitio, Programación en parejas, Estándar de codificación y Diseño simple
+● b. El cliente en el sitio, Comunicación, Estándar de codificación y Codificación simple
+● c. Dueño del Producto, Comunicación, Retrospectiva y Diseño simple
+● d. Comunicación, simpleza, retroalimentación, valentía y respeto (correcta)
+25. Sobre el Scrum Team, cual es la afirmación falsa:
+● a. Cada miembro del equipo puede tener un conocimiento más amplio sobre un área específica.
+● b. Cada miembro del equipo puede asumir cualquier tipo de tarea
+● c. Los miembros del equipo deben tener un perfil en 'T' (manejo en una serie amplia de áreas, con conocimientos en profundidad en unas pocas).
+● d. Cada miembro del equipo tiene que tener un rol especifico y no puede asumir tareas que no estén dentro de su área de especialización. (correcta)
+26. Qué método de puntuación suelen utilizar los equipos Scrum para asignar puntos de historia en la reunión de estimación:
+● a. Serie de Fibonacci modificada (correcta)
+● b. Modelo Velocity
+● c. Método MOSCOW
+● d. T-shirt sizes o Tallas de camisetas (correcta)
+● e. Modelo Kano
+27. ¿Cuál de las siguientes características es especifica de Kanban?
+● a. Utiliza pizarrón para la visualización del avance
+● b. Los miembros del equipo no tienen un rol especifico.
+● c. Se definen iteraciones.
+● d. Se limitan las tareas que se pueden realizar por fase. (correcta)
+28. Dentro de las metodologías ágiles de desarrollo, el objetivo principal de una pizarra Kanban es:
+● a. Visualizar el flujo de trabajo y limitar el trabajo en curso (WIP o Work in Progress) (correcta)
+● b. Definir los roles de cada participante en el proyecto al comienzo de cada sprint
+● c. Mantener reuniones de equipos, enfocándose en las áreas de solapamiento e integración del proyecto
+● d. Medir la cantidad de requisitos del Backlog del proyecto y priorizarlos según su ROI
+29. Con respecto a la metodología ágil Kanban, ¿cuál de las siguientes afirmaciones es correcta?
+● a. Las iteraciones deben ser de tiempo fijo siempre.
+● b. No permite trabajar en múltiples productos simultáneamente.
+● c. Limita el número de elementos al mismo tiempo en un estado del flujo de trabajo. (correcta)
+● d. Prescribe los roles dueño del producto y equipo de modo obligatorio.
+30. ¿Cuál de las siguientes reglas corresponden a la metodología Kanban?
+● a. Todas las demás son reglas correspondientes a la metodología Kamban. (correcta)
+● b. Visualizar el flujo de trabajo.
+● c. Medir el tiempo en completar una tarea (lead time).
+● d. Determinar el límite de trabajo en curso (WIP).
+31. En Scrum la pregunta ¿Qué impedimentos tengo? corresponde a la reunión:
+● a. Diaria (correcta)
+● b. de Planificación
+● c. de Revisión
+● d. de Retrospectiva
+32. Velocity es una medida de la cantidad de trabajo que un equipo puede enfrentar durante un solo Sprint y es la métrica clave en Scrum:
+● a. Verdadero (correcta)
+● b. Falso
+33. XP es una propuesta que aborda prácticas para la gestión de proyectos ágiles de innovación:
+● a. Verdadero
+● b. Falso (correcta)
+34. Entre los aspectos fundamentales de la Programación Extrema NO se encuentra:
+● a. Desarrollo iterativo e incremental.
+● b. Basado en la planificación previa. (correcta)
+● c. Simplicidad en el diseño para agilizar el desarrollo y facilitar el mantenimiento.
+● d. El cliente está integrado en el equipo de proyecto.
+35. Entre los aspectos fundamentales de la Programación Extrema NO se encuentra: (Repetida con opciones reordenadas)
+● a. Basado en la planificación previa. (correcta)
+● b. El cliente está integrado en el equipo de proyecto.
+● c. Simplicidad en el diseño para agilizar el desarrollo y facilitar el mantenimiento.
+● d. Desarrollo iterativo e incremental.
+36. Cuales de los siguientes corresponden a los principios acordados en el manifiesto ágil:
+● a. Gestionar el Product Backlog en su totalidad, ordenando y priorizando conforme al valor para el negocio
+● b. La atención continua a la excelencia técnica y al buen diseño mejora la Agilidad. (correcta)
+● c. Las mejores arquitecturas, requisitos y diseños emergen de equipos auto-organizados. (correcta)
+● d. Tener un proceso con arquitectura basada en componentes es esencial para la agilidad
+● e. La simplicidad, o el arte de maximizar la cantidad de trabajo no realizado, es esencial (correcta)
+37. Según Scrum, la lista ordenada de todo lo que podría ser necesario en el producto y que es la única fuente de requisitos se denomina:
+● a. Product Owner
+● b. Sprint Backlog
+● c. Product Backlog (correcta)
+● d. Tablón de Tareas
+38. De acuerdo a SCRUM, ¿cómo se organizan los ítems o elementos del Product Backlog?
+● a. Los elementos con interdependencia están en la parte superior
+● b. Los elementos más complejos se encuentran en la parte superior
+● c. Los elementos con mayor detalle o conocimiento están en la parte inferior
+● d. Los elementos con el valor más alto para el negocio están en la parte superior (correcta)
+39. En el modelo de proceso Scrum para desarrollo ágil de sistemas software, ¿qué es el backlog de producto?
+● a. La lista detallada de requisitos seleccionados para implementación en un Sprint.
+● b. Un gráfico que muestra el trabajo pendiente en un Sprint.
+● c. La tabla con el detalle de los requisitos ya implementados.
+● d. La lista priorizada de requisitos de alto nivel pendientes de implementación. (correcta)
+40. Cual de las siguientes es una mala práctica para trabajar con el Product Backlog:
+● a. Se lo revisará frecuentemente (en la reunión de revisión del backlog)
+● b. Las historias que se abordarán más adelante estarán menos detalladas, incluso pueden ser Epics
+● c. Las historias de usuario de mayor prioridad estarán detalladas.
+● d. Considerar la pila de producto como un contrato. (correcta)
+41. En Scrum, el documento de alto nivel para todo el proyecto, que contiene descripciones genéricas de todos los requisitos, funcionalidades deseables, etc. priorizadas por el product owner, quien añadirá los requisitos a petición de los stakeholders, es:
+● a. Daily Scrum.
+● b. Sprint backlog (Pila del sprint).
+● c. Product backlog (Pila del producto). (correcta)
+● d. Burn down Chart.
+42. En el ámbito de la metodología Scrum, el Product Backlog se utiliza para:
+● a. Mostrar gráficamente la cantidad de requisitos del proyecto pendientes al comienzo de cada Sprint
+● b. Registrar la estimación de coste de desarrollo de cada sprint
+● c. Mantener una lista de requisitos y funcionalidades que sería bueno que el sistema las tenga, con sus prioridades (correcta)
+● d. Describir la división en tareas para implementar los requisitos y la asignación de horas de trabajo
+43. Cuales de las siguientes actividades enunciadas son responsabilidad del Product Owner:
+● a. Estar accesible, y disponible, para explicar al equipo técnico dudas funcionales, para validar entregas y participar en reuniones (correcta)
+● b. Gestionar el progreso del trabajo durante el Sprint
+● c. Asegurarse que las Reuniones Diarias (Daily Standup Meeting) se lleven a cabo de manera oportuna y estructurada
+● d. Gestionar el Product Backlog en su totalidad, ordenando y priorizando conforme al valor para el negocio (correcta)
+● e. Crear conciencia sobre las prácticas de Scrum entre los miembros del Equipo Scrum
+44. Asegurarse que las Reuniones Diarias (Daily Standup Meeting) se lleven a cabo de manera oportuna y estructurada es responsabilidad de:
+● a. Product Owner
+● b. Colectivamente del grupo
+● c. Scrum Master (correcta)
+● d. Líder del Equipo Scrum
+45. ¿Cuál de los siguientes objetivos está fuera del alcance de una reunión diaria de SCRUM (daily scrum)?
+● a. Poner de manifiesto el ritmo de trabajo de cada miembro del equipo.
+● b. Resolver detalladamente los problemas que puedan tener los miembros del equipo. (correcta)
+● c. Identificar las tareas que puedan afectar a otros miembros del equipo.
+● d. Exponer las tareas no planificadas que también están haciendo los miembros del equipo.
+46. En Scrum, el propósito de la retrospectiva del Sprint es:
+● a. Asignar las tareas del siguiente Sprint a los diferentes miembros del equipo.
+● b. Que el Scrum Master comunique al equipo lo que deben mejorar para el siguiente Sprint
+● c. Revisar el estado del producto que se ha desarrollado durante el Sprint.
+● d. Revisar y realizar una mejora continua del proceso. (correcta)
+47. ¿Cuál de las siguientes actividades NO son partes de la reunión de retrospectiva del Sprint?
+● a. El equipo identifica los problemas que enfrentó en el Sprint anterior y discute cómo mitigar estos problemas en futuros sprints
+● b. El equipo revisa e identifica las posibles mejoras a su funcionamiento para optimizar el proceso
+● c. Un miembro del Team presenta la funcionalidad terminada en el Sprint (correcta)
+● d. El equipo discute los aspectos positivos y negativos del Sprint anterior
+● e. Sobre la base de los cambios propuestos, el equipo procede a revisar las prioridades del Product Backlog priorizado (correcta)
+48. Identifique las reuniones o ceremonias de Scrum considerando el orden en el que deben llevarse a cabo:
+● a. Daily Scrum, Sprint Planning, Sprint Review, Sprint Retrospective.
+● b. Daily Planning, Sprint Master, Sprint Review, Sprint Retrospective.
+● c. Sprint Planning, Daily Scrum, Sprint Review, Sprint Retrospective. (correcta)
+● d. Sprint Planning, Sprint Master, Sprint Review, Sprint Retrospective.
+49. En Scrum la responsabilidad de estimar los puntos de historia de los items a incluir en el Sprint backlog es del:
+● a. Scrum Master
+● b. Cliente
+● c. Product Owner
+● d. Team (correcta)
+50. En Scrum se estima para determinar:
+● a. El tiempo que va a durar el próximo Sprint
+● b. El costo del próximo Sprint
+● c. Determinar las Historias de Usuario a incluir en el próximo Sprint (correcta)
+● d. Determinar las Épicas a incluir en el próximo Sprint
+51. Señale cuál de las siguientes NO es una "ceremonia" o tipo de evento contemplado por Scrum:
+● a. Retrospectiva del Sprint (Sprint Retrospective)
+● b. Iteración del Sprint (Sprint Iteration) (correcta)
+● c. Reunión de Planificación del Sprint (Sprint Planning Meeting).
+● d. Scrums Diarios (Daily Scrums)
+52. En Scrum el responsable de priorizar las funcionalidades de acuerdo con su valor para la organización es: (Repetida)
+● a. Scrum Master
+● b. Product Owner (correcta)
+● c. Cliente
+● d. Team
+53. En Scrum la pregunta ¿Qué se debería mejorar? corresponde a la reunión:
+● a. Revisión
+● b. Diaria
+● c. de Planificación
+● d. Retrospectiva (correcta)
+54. ¿Cuál de los siguientes roles principales NO está definido por Scrum Framework?
+● a. Product Owner.
+● b. Scrum Manager. (correcta)
+● c. Scrum Master.
+● d. Scrum Team.
+55. Cuales de las siguientes actividades enunciadas son responsabilidad del Scrum Master:
+● a. Asegurarse que el Equipo funcione correctamente (correcta)
+● b. Estar accesible, y disponible, para explicar al equipo técnico dudas funcionales, para validar entregas y participar en reuniones
+● c. Eliminar los impedimentos (correcta)
+● d. Gestionar el progreso del trabajo durante el Sprint
+● e. Asegurarse que se cumplan las reglas y prácticas de Scrum (correcta)
+● f. Gestionar el Product Backlog en su totalidad, ordenando y priorizando conforme al valor para el negocio
+56. Según Scrum para cualquier sprint en curso ¿Cuándo se puede añadir nuevas Historias de Usuario?
+● a. Cuando el Scrum Master agrega Historias de Usuario al Sprint Backlog
+● b. Cuando el Product Owner aprueba la Historia de Usuario
+● c. Nuevas Historias de Usuario nunca pueden ser añadidos al Sprint (correcta)
+● d. Cuando el equipo Scrum aprueba la Historia de Usuario
+57. El Sprint Backlog está compuesto de:
+● a. Temas o Items
+● b. Historias de Usuario.
+● c. Tareas (correcta)
+● d. Epics
+58. Con referencia a la Sprint Planning, cuál de las siguientes afirmaciones son correctas:
+● a. El Team decide qué puede hacer en este Sprint (correcta)
+● b. Tiene una primer parte estratégica y una segunda parte táctica (correcta)
+● c. Se centra en el proceso
+● d. El Product Owner explica los items y el Team pregunta (correcta)
+● e. El Product Owner impone al Team lo que debe hacer en el Sprint
+● f. Se indican, entre otras cosas los impedimentos
+59. Con referencia a la Sprint Retrospectiva, cuál de las siguientes afirmaciones son correctas:
+● a. Se indican, entre otras cosas los impedimentos
+● b. Debe realizarse después de la reunión de Review del sprint (correcta)
+● c. Se debe realizar antes de la reunión de Review del sprint
+● d. Todo el equipo debe estar presente (correcta)
+● e. Se centra en el producto
+● f. Se centra en el proceso (correcta)
+60. Con referencia a la Sprint Review, cuál de las siguientes afirmaciones son correctas:
+● a. Los interesados pueden encontrar funcionalidad no entregada o no entregada como se esperaba (correcta)
+● b. Debe realizarse después de la reunión de retrospectiva del sprint
+● c. Participa Scrum Master, Team, Product Owner y otros interesados (correcta)
+● d. Se indican, entre otras cosas los impedimentos
+● e. Se centra en el producto (correcta)
+● f. Se centra en el proceso
+61. Identifique cuál de las siguientes afirmaciones NO es apropiada para caracterizar a los Story points:
+● a. Determinan la cantidad de historias de usuarios que un equipo Scrum puede completar por iteración. (correcta)
+● b. Se utilizan para estimar la carga de trabajo global de los equipos, con el fin de planificar cada sprint o iteración
+● c. Se definen como una unidad de medida utilizada principalmente en la gestión de proyectos ágiles de la metodología Scrum
+● d. Son específicos de cada equipo, no pueden compararse entre diferentes equipos y a veces ni siquiera entre diferentes proyectos del mismo equipo.
+62. Cuales de las siguientes actividades enunciadas son responsabilidad del Equipo Scrum:
+● a. Asegurar el cumplimiento de las reglas y practicas de Scrum eliminando los impedimentos
+● b. Estimar el esfuerzo que requieren las Historias de Usuarios aprobadas por el Propietario del Producto. (correcta)
+● c. Asistir a las Reuniones Diarias (Daily Standup Meeting) y actualizar el Diagrama de Trabajo Pendiente y el Tablero Scrum. (correcta)
+● d. Crear la Lista de Tareas (Sprint Backlog) basadas en las Historias de Usuario acordadas en cada Sprint (correcta)
+● e. Gestionar el Product Backlog en su totalidad, ordenando y priorizando conforme al valor para el negocio
+63. Cuales de las siguientes características enunciadas corresponden a los equipos de Scrum:
+● a. Estiman las Historias de Usuarios aprobadas por el Propietario del Producto. (correcta)
+● b. Son los responsables de desarrollar la funcionalidad (correcta)
+● c. Deben ser auto organizados (correcta)
+● d. Típicamente está conformado por más de 25 integrantes
+● e. Está conformado por especialista en una determinada tarea.
+● f. Es recomendable que los integrantes del mismo tengan una afectación parcial al equipo.
+64. El software funcionando es la medida principal de progreso del proyecto:
+● a. Verdadero (correcta)
+● b. Falso
+65. El Product Backlog es la lista completa y detallada de todos los requisitos que deben incorporarse al producto:
+● a. Falso (correcta)
+● b. Verdadero
+66. El Scrum Master es el responsable de priorizar el Product Backlog en función del Valor para el cliente:
+● a. Falso (correcta)
+● b. Verdadero
+67. La Sprint Review debe realizarse después de la reunión de retrospectiva del sprint:
+● a. Verdadero
+● b. Falso (correcta)
+68. En el Sprint backlog se tiene las tareas que el equipo determina en la reunión de planificación de la iteración (Sprint planning) como necesarias para completar los objetivos/requisitos seleccionados para la iteración:
+● a. Verdadero (correcta)
+● b. Falso
+69. Se valora más Individuos y sus interacciones por sobre Seguir estrictamente una planificación:
+● a. Verdadero (correcta)
+● b. Falso
+70. Las actividades de XP son:
+● a. Comunicación, diseñar, escuchar y probar
+● b. Codificar, probar, escuchar y diseñar (correcta)
+● c. Comunicación, simpleza, retroalimentación y valentía
+● d. Codificar, simpleza, escuchar y respeto
+71. Señale la respuesta falsa a la siguiente afirmación: "En un diagrama de casos de uso se tienen los siguientes componentes":
+● a. Relaciones
+● b. Casos de Uso
+● c. Actores
+● d. Interfaces (correcta)
+72. Un diagrama de colaboración representa a:
+● a. Un solo escenario del caso de uso. (correcta)
+● b. Todos los actores y casos de uso.
+● c. La interacción de un caso de uso de forma completa.
+● d. Al igual que el diagrama de estados, muestra todos los caminos posibles (básicos y alternativos) de un caso de uso.
+73. ¿Qué elementos de los siguientes NO pertenece a los diagramas de casos de uso?
+● a. Interfaces (correcta)
+● b. Actor
+● c. Paquete
+● d. Relación
+74. En un sistema de validación de tarjeta de crédito, se puede encontrar algunas entidades como cuentas, transacciones, y agentes de detección de fraude dentro del sistema. Asimismo, como clientes de tarjeta de crédito e instituciones de venta fuera del sistema, como Comercio, con el cual el cliente realiza una transacción para comprar un artículo o servicio, y Entidad financiera, que por lo general es una entidad bancaria donde el usuario tiene la tarjeta de crédito. Partiendo del ejemplo anterior: Un sistema de validación de tarjeta de crédito, cuáles son los actores que interactúan con el sistema.
+● a. Cliente, Entidad Financiera, Cuenta
+● b. Cliente, Comercio, Entidad Financiera (correcta)
+● c. Cliente, Entidad Financiera, Sistema
+● d. Cliente, Tarjeta
+75. La secuencia de acciones de un caso de uso comienza siempre por:
+● a. Una acción de la clase interfaz a la de control
+● b. Una acción del actor (correcta)
+● c. Un mensaje de la clase de entidad al usuario
+● d. Un mensaje de la clase de diseño al usuario
+76. Para un caso de estudio en donde se busque simular el comportamiento de un cajero automático, cuáles de los siguientes serían casos de uso:
+● a. Revisar saldo, realizar depósito, realizar retiro (correcta)
+● b. Ingresar PIN, descontar saldo, retirar dinero
+● c. Revisar saldo, realizar transacción, determinar valor del retiro
+● d. Revisar saldo, realizar transacción, desplegar información del sistema
+77. Los principales propósitos del modelado de Casos de Uso son:
+● a. Distinguir los requerimientos no funcionales del sistema.
+● b. Describir los requerimientos funcionales del sistema. (correcta)
+● c. Relacionar las funciones del sistema con las clases del sistema.
+● d. Identificar los roles que interactúan con el sistema. (correcta)
+● e. Presentar un orden cronológico de la funcionalidad del sistema.
+78. Señale cuál de estas afirmaciones corresponden a una relación de agregación:
+● a. La conducción de motocicletas no necesita carné especial.
+● b. Un vehículo es tanto un camión como un turismo.
+● c. Los vehículos de gran tonelaje requieren conductores expertos.
+● d. Un vehículo tiene motor, ruedas, dirección y chasis. (correcta)
+79. Un Caso de Uso:
+● a. Está asociado a uno o varios requisitos funcionales. (correcta)
+● b. Muestra como el sistema internamente llevará a cabo cierta funcionalidad que es de valor para el actor.
+● c. Siempre está asociado a un único requisito funcional.
+● d. Representa un escenario posible cuando el actor utiliza el sistema con un objetivo.
+80. ¿Un CASO DE USO puede tener varios caminos de ejecución que permita alcanzar el objetivo?
+● a. Falso
+● b. Verdadero (correcta)
+81. Los Casos de Uso son una técnica muy adecuada para representar la descomposición funcional:
+● a. Verdadero
+● b. Falso (correcta)
+82. El caso de uso que extiende se "activa" toda vez que el caso de uso base extendido se "activa":
+● a. Falso (correcta)
+● b. Verdadero
+83. ¿Las precondiciones del Caso de Uso deben ser probadas en el mismo?
+● a. Verdadero
+● b. Falso (correcta)
+84. Diagrama de Casos de Uso de restauración (Juan López, administrador...):
+● Ubicaciones en el diagrama:
+○ Actor superior izquierdo: Administrador (correcta)
+○ Caso de uso conectado al Administrador: Asignar Pintor (correcta)
+○ Caso de uso incluido por Asignar Pintor: Buscar Restauración (correcta)
+○ Caso de uso que extiende a Asignar Pintor: Alta de Pintor (correcta)
+○ Actor inferior izquierdo: Pintor (correcta)
+○ Caso de uso conectado al Pintor: Asentar finalización (correcta)
+85. Diagrama de Casos de Uso del sistema bancario:
+● Ubicaciones en el diagrama:
+○ Actor izquierdo: Cliente (correcta)
+○ Actor derecho superior: Gerente Banco (correcta)
+○ Actor derecho inferior: BCRA (correcta)
+○ Caso de uso entre Cliente y Gerente Banco: Abrir Cuenta (correcta)
+○ Caso de uso conectado al Cliente (medio): Depositar Dinero (correcta)
+○ Caso de uso que extiende a Depositar Dinero: Hacer Plazo Fijo (correcta)
+○ Caso de uso conectado al Cliente (inferior): Retirar Dinero (correcta)
+○ Caso de uso conectado al BCRA: Asentar Cotizaciones (correcta)
+86. Complete la definición de Caso de Uso:
+● "Un caso de uso es una secuencia de acciones (correcta) entre un sistema y alguien o algo que usa alguno de sus servicios que produce un resultado de Valor. Son siempre iniciados por un actor (correcta) y deben ser escritos desde el punto de vista del usuario."
+87. Casos de Uso. Relacione las siguientes afirmaciones con sus correspondientes conceptos:
+● Modelo que contiene todos los actores, Casos de Uso y sus relaciones → Modelo de CU (correcta)
+● Instancia de un caso de uso, es una secuencia específica de acciones que ilustra un recorrido específico y detallado → Escenario (correcta)
+● Condiciones que describen en qué situación debe quedar el sistema y su entorno una vez que el caso de uso haya finalizado con éxito → Postcondición (correcta)
+● Persona que, cuando usa el sistema, asume un rol → Usuario (correcta)
+● Inicia un caso de uso y persigue el objetivo o resultado de valor que proporciona el mismo → Actor Primario (correcta)
+● Conjunto de escenarios en los que el usuario busca un mismo Objetivo → Caso de Uso (correcta)
+88. ¿Cuál de las siguientes opciones NO es una característica del Caso de Uso?
+● a. Logra un objetivo concreto para el usuario.
+● b. Con los criterios de aceptación presenta una base para realizar las pruebas del sistema. (correcta)
+● c. Es una descomposición funcional. (correcta)
+● d. Es una especificación funcional completa
+● e. Devuelve algo de valor para el usuario.
+89. Al modelar con casos de Uso, un Actor tiene las siguientes características:
+● a. puede modelar a una persona, un subsistema, un dispositivo, el tiempo (correcta)
+● b. es interno al sistema
+● c. modela un tipo de rol que interacciona con el sistema (correcta)
+● d. puede modelar al sistema en desarrollo
+● e. puede modelar a una persona y un subsistema pero no a un dispositivo ni el tiempo
+90. Dado el siguiente Diagrama de Casos de Uso (Depart. compras / Realizar pedido al proveedor / Proveedor / Director de compras), ¿cuál de las siguientes afirmaciones es correcta?
+● a. Identificar situación del Almacén es un caso de Uso Abstracto (correcta)
+● b. El caso de Uso Realizar Pedido al Proveedor es iniciado por el Actor Proveedor
+● c. Los 3 (tres) casos de Uso son "Base"
+● d. En el caso de Uso Realizar Pedido al Proveedor el Actor Depart. Compras es Secundario
+91. Los casos de uso son una técnica eficaz para la determinación de necesidades. Éstos fueron creados por:
+● a. Kent BECK
+● b. Grady BOOCH
+● c. James RUMBAUGH
+● d. Ivar JACOBSON (correcta)
+92. Los Casos de Uso son una técnica eficaz para la determinación de necesidades de los usuarios de un sistema. Éstos fueron creados por: (Repetida)
+● a. James Rumbaugh.
+● b. Kent Beck.
+● c. Grady Booch.
+● d. Ivar Jacobson. (correcta)
+93. Dado el siguiente Diagrama de Casos de Uso (A1 conectado a UC1, UC2, UC3; A2 conectado a UC1, UC3, UC4), ¿cuál de las siguientes imágenes representa la forma correcta de modelarlo?
+● a. Diagrama con generalización de actores hacia un actor padre A3 conectado a UC1 y UC3; A1 heredando de A3 y conectado a UC2; A2 heredando de A3 y conectado a UC4. (correcta)
+94. Dado el siguiente Diagrama de Casos de Uso (Cliente -> Realizar consulta -> Autentificar; Profesional -> Resolver consulta -> Autentificar; Abrir acción de mejora -> Resolver consulta), la relación E representa:
+● a. Asociación
+● b. <<include>>
+● c. Generalización
+● d. <<extend>> (correcta)
+95. Dado el siguiente Diagrama de Casos de Uso (Iniciar sesión <--- Registrar nuevo usuario
+), en el mismo se representa que:
+● a. Solo se puede Iniciar sesión cuando se Registra un Nuevo Usuario
+● b. Registrar Nuevo Usuario Extiende Iniciar sesión (correcta)
+● c. Siempre que se ejecute Iniciar sesión también se ejecuta Registra un Nuevo Usuario
+● d. Registrar Nuevo Usuario Incluye Iniciar sesión
+96. Dado el siguiente Diagrama de Casos de Uso (Cliente — Solicitar Préstamo <--- [Tarjeta Caducada] --- Solicitar Nueva Tarjeta
+), en el mismo se representa:
+● a. Una relación de inclusión.
+● b. Una Asociación.
+● c. Una relación de generalización.
+● d. Una relación de extensión. (correcta)
+97. Dado el siguiente Diagrama de Casos de Uso (A1 -> UC1, con flechas punteadas desde
+UC1.1 y UC1.2 hacia UC1), en el mismo se representa la relación entre Casos de Uso de:
+● a. <<Extend>> (correcta)
+● b. Asociación
+● c. Generalización
+● d. <<Include>>
+98. Dado el siguiente Diagrama de Casos de Uso (Act 1 -> CU.3; Act 2 -> CU.2; generalización desde CU.3 y CU.2 hacia CU.1):
+● a. El CU.1 está incluido tanto por el CU.2 como por el CU.3
+● b. El CU.1 es una generalización de los CU.2 y CU.3 (correcta)
+● c. El CU.1 es una extensión de los CU.2 y CU.3
+● d. El CU.1 es una especialización de los CU.2 y CU.3
+99. Dado el siguiente Diagrama de Casos de Uso (Pagar con tarjeta de crédito y Pagar en efectivo con flecha vacía hacia Pagar):
+● a. Pagar Extiende a Pagar con tarjeta de crédito y Pagar en efectivo
+● b. Pagar con tarjeta de crédito y Pagar en efectivo son especializaciones de Pagar (correcta)
+● c. Pagar con tarjeta de crédito y Pagar en efectivo Incluyen Pagar
+● d. Pagar es una especialización de Pagar con tarjeta de crédito y Pagar en efectivo
+100. Dado el siguiente Diagrama de Casos de Uso (G conectado a Y y Z; A conectado a X; B conectado a W; A y B heredan de G), el actor B, que casos de uso puede iniciar:
+● a. Y, Z, X y W
+● b. Y, Z y X
+● c. Y, Z y W (correcta)
+● d. Solo Y y X
+101. Dado el siguiente Diagrama de Casos de Uso (Cliente -> Realizar consulta -> Autentificar; Profesional -> Resolver consulta -> Autentificar; Abrir acción de mejora -> Resolver consulta), la relación
+<<include>> esta representada con las letras:
+● a. C, D y E
+● b. B, C y D
+● c. B y C
+● d. C y D (correcta)
+102. Dado el siguiente Diagrama de Casos de Uso (Act 1 -> CU.1 con línea punteada hacia CU.5; Act 2 -> CU.4 con línea punteada hacia CU.5), en el mismo se representa la relación entre Casos de Uso de:
+● a. <<Extend>>
+● b. Asociación
+● c. Generalización
+● d. <<Include>> (correcta)
+103. Dado el siguiente Diagrama de Casos de Uso (Comprador — Compra Semental --
+<<include>>--> Examen Vacunas), en el mismo se representa la relación entre Casos de Uso de:
+● a. Asociación
+● b. Generalización
+● c. <<Include>> (correcta)
+● d. <<Extend>>
+104. Según el siguiente diagrama de casos de uso referente a un periódico digital, ¿cuál de las siguientes afirmaciones es falsa?
+● a. El actor "Supervisor" sólo puede "Publicar noticias" (correcta)
+● b. El "Editor" puede Crear/Recuperar/Modificar/Eliminar Noticias requiriéndose en cualquier caso incluir el caso de uso "Autenticarse".
+● c. El caso de uso "Autenticarse" puede ser invocado por el actor "Usuario".
+● d. El actor Invitado se comunica con "Navegar por el periódico" y "Registrarse".
+105. El Modelado Visual favorece mucho la comunicación entre miembros del equipo de proyecto, pero limita la comunicación con los usuarios.
+● Falso (correcta)
+● Verdadero
+106. Qué objetivos perseguimos cuando a partir de la realidad construimos MODELO del sistema existente?
+● a. Utilizarlo durante la ingeniería de requisitos ya que conducen a los requisitos para el nuevo sistema (correcta)
+● b. Explicar los requisitos propuestos a otros participantes del sistema
+● c. Utilizar como base para discutir sus fortalezas y debilidades (correcta)
+● d. Entenderlo y aclarar lo que hace el sistema existente (correcta)
+● e. Discutir las propuestas de diseño y documentar el sistema para la implementación.
+107. En el proyecto de software un único modelo resulta insuficiente, es necesario desarrollar varios modelos mostrando diferentes aspectos del mismo como ser la estructura, el comportamiento, etc.
+● Verdadero (correcta)
+● Falso
+108. Como se denomina al proceso mental, que se utiliza en el modelado, mediante el cual se centra en algunos aspectos o cualidades y aísla o deja de lado otros:
+● Respuesta: Abstracción (correcta)
+109. Es uno de los procesos cognitivos implicado en la modelización, por el cual se extrae lo fundamental, se centra en algunos aspectos o cualidades y aísla o deja de lado otros con el propósito de crear el modelo que es una representación formalizada y subjetiva de la realidad:
+● a. Sincronización
+● b. Concentración
+● c. Conceptualización
+● d. Abstracción (correcta)
+110. Como se denomina a la representación simplificada de la realidad que incluye sólo aquellos detalles relevantes para algún determinado propósito:
+● Respuesta: Modelo (correcta)
+111. Para cada rectángulo (hueco - sin descripción) que se encuentra localizado a la derecha de la imagen, ubique cuál de las definiciones que aparecen en la parte inferior le corresponde al nivel de aprovechamiento del modelo...
+● Nivel 3: Generar parcial o totalmente una implementación a partir de los modelos (correcta)
+● Nivel 2: Tomar decisiones de análisis/diseño que condicionen la implementación (correcta)
+● Nivel 1: Comunicar ideas y estudiar alternativas (correcta)
+● Nivel 0: "Documentar" (a posteriori) (correcta)
+112. El modelado es la parte esencial de todas las actividades que conducen a la producción de software de calidad:
+● Verdadero (correcta)
+113. ¿De qué depende la necesidad de modelado del software, así como también la formalidad y rigurosidad con la que debe realizarse?
+● a. Nunca es necesario modelar y menos con rigurosidad.
+● b. Depende de la experiencia que tiene el jefe de proyectos y su equipo.
+● c. Siempre debe modelarse y con rigurosidad.
+● d. Depende de la envergadura y/o complejidad del software a desarrollar (correcta)
+● e. Por lo general no es necesario modelar, y si se lo hace es sin rigurosidad
+● f. Debe estar acorde a la explotación que se va hacer de los modelos (correcta)
+114. ¿Cuales de las siguientes afirmaciones son válidas con referencia al MODELADO?
+● a. Se modela con fines de Representación (de algo que existe) o Construcción (algo que No existe) (correcta)
+● b. El modelo que construimos es una representación "alternativa" de la realidad.
+● c. Solo modelamos con fines de Construcción (algo que No existe)
+● d. Siempre que modelamos lo hacemos con un propósito determinado y se destina a un público especifico (correcta)
+● e. Todo modelo que se confecciona es dependiente de la plataforma a utilizar para la solución a desarrollar.
+● f. El modelo que construimos una descripción analógica de una realidad (correcta)
+115. Las características de las buenas herramientas de modelado de sistemas es que deben:
+● a. permitir representar la totalidad en una sola hoja
+● b. tener redundancia mínima (correcta)
+● c. ser transparente para quien lo utilice (correcta)
+● d. permitir que el sistema sea visto en segmentos en forma descendente (correcta)
+● e. ser Orientada a Objetos
+● f. ser gráfica con detalles textuales de apoyo (correcta)
+● g. ser gráfica con el mismo nivel de detalle
+116. En el modelado, lo que describe las propiedades comunes a un conjunto de objetos o fenómenos (tiene nombre, propósito y miembros) es un:
+● a. Gráfico
+● b. Concepto (correcta)
+● c. Modelo
+● d. Símbolo
+117. Para definir cuánto y cómo modelar se debe considerar:
+● a. La herramienta de modelado que se utilice
+● b. No es necesario evaluar o considerar nada, siempre se debe utilizar herramientas sofisticadas y modelar de manera precisa.
+● c. La envergadura y/o complejidad del producto o sistema a construir. (correcta)
+● d. No es necesario evaluar o considerar nada, siempre se debe utilizar herramientas simples y modelar mínimamente.
+● e. La explotación que se haga de los modelos. (correcta)
+118. El modelado facilita:
+● a. El entendimiento al tener una réplica exacta de la realidad
+● b. La comunicación de ideas (correcta)
+● c. El conocimiento al ser una representación alternativa del producto.
+● d. La comprensión de la realidad al ser una réplica exacta de la misma.
+● e. La evaluación de alternativas (correcta)
+● f. La aproximación gradual al producto (correcta)
+119. En el proceso de MODELADO se emplean procesos cognitivos de:
+● a. Actualización, Conceptualización y Simbolización
+● b. Actualización, Concentración y Simbolización
+● c. Abstracción, Conceptualización y Sincronización
+● d. Abstracción, Conceptualización y Simbolización (correcta)
+120. En la siguiente imagen se representa un (diagrama con carriles Pasajero, Vendedor, Airline, nodos de actividad, barra de bifurcación/unión):
+● a. Diagrama de Actividades (correcta)
+● b. Diagrama de Secuencia
+● c. Diagrama de Casos de Uso del Negocio
+● d. Diagrama de Colaboración
+121. En el Modelado del Negocio, representan documentos de la organización, contratos, información solicitada, conocimiento, etc:
+● a. Trabajadores del negocio
+● b. Entidades del negocio (correcta)
+● c. Actores del Negocio
+● d. Casos de Uso del Negocio
+122. La siguiente imagen ("Boleta de Inscripcion") representa:
+● a. Una Entidad del Negocio (correcta)
+● b. Un Trabajador del Negocio
+● c. Un Caso de Uso del Negocio
+● d. Un Actor del Negocio
+123. ¿Al modelar el negocio para encontrar las necesidades, es mejor hacer el análisis basado en:
+● a. Las personas que llevan a cabo las tareas
+● b. Los procesos involucrados en el negocio. (correcta)
+● c. Las categorías de trabajo realizado, utilizando para ello una lista de categorías propuestas
+● d. Las áreas funcionales involucradas en el negocio
+124. Entender la estructura y la dinámica de la organización para la cual el sistema va a ser desarrollado (organización objetivo) es un objetivo del:
+● a. Modelado de Clases
+● b. Modelado del Negocio (correcta)
+● c. Modelado del Dominio
+● d. Modelado de CU
+125. ¿Cuáles de los siguientes objetivos enunciados corresponden al Modelado del Negocio?
+● a. Asegurar que los clientes, usuarios finales, desarrolladores y otros roles tengan un entendimiento común de la organización (Visión compartida). (correcta)
+● b. Comprender la estructura y la dinámica de la organización objetivo. (correcta)
+● c. Comprender los problemas actuales de la organización (y su impacto) e identificar problemas potenciales. (correcta)
+● d. Descomponer el dominio del problema en unidades comprensibles (conceptos), para contribuir a esclarecer la terminología o nomenclatura.
+● e. Establecer con precisión o detalle las funcionalidades del software que se va a implementar ya que va a ser una copia del modelo actual de trabajo.
+● f. Mostrar a los clientes, usuarios finales, desarrolladores y otros roles cual es la solución de sistema propuesto.
+126. Cual de los siguientes enunciado corresponde a una regla de negocio:
+● a. El Secretario Administrativo podrá actualizar el importe correspondiente a la matrícula para el ciclo lectivo.
+● b. Incrementar un 15% la cantidad de estudiantes en el próximo Ciclo Lectivo
+● c. Los estudiantes interesados podrán consultar el importe correspondiente a su matrícula.
+● d. A los estudiantes que pagan de contado su matrícula se les efectúa un descuento del 10% sobre el importe de la misma (correcta)
+127. En un sistema para una institución que dicta cursos de especialización en informática, cual de los siguientes enunciados es un ejemplo de Reglas del Negocio:
+● a. Ofrecer descuento a los estudiantes en su matrícula conforme al período de tiempo en el que efectúe su inscripción
+● b. A los estudiantes que pagan de contado su matrícula se les aplica un 10% de descuento sobre el importe de la misma. (correcta)
+● c. Incrementar la cantidad de estudiantes nuevos en un 15% en el próximo ciclo lectivo.
+● d. Actualizar los cursos que se dictan para adecuarlos a las nueva tecnologías.
+128. ¿Qué tipo de nodo de control se emplea en un diagrama de actividades de UML 2.0 para indicar la sincronización de varios flujos concurrentes en uno solo?
+● a. División (fork node).
+● b. Union (join node) (correcta)
+● c. Bifurcación (decision node)
+● d. Fusión (merge node)
+129. La siguiente imagen (ícono de trabajador del negocio) representa:
+● a. Un Trabajador del Negocio (correcta)
+● b. Una Entidad del Negocio
+● c. Un Actor del Negocio
+● d. Un Caso de Uso del Negocio
+130. Un Diagrama de Actividad solo puede tener una única actividad final:
+● a. Falso (correcta)
+● b. Verdadero
+131. ¿Cuándo NO será necesario hacer el modelo del negocio?
+● a. La organización ha enfrentado un reciente proceso de reingeniería de negocios
+● b. Existen flujos de trabajo complejos dentro de la organización que no están documentados
+● c. El software por construir será utilizado por una porción importante de la organización.
+● d. Los flujos de trabajo de la organización están bien documentados (correcta)
+132. Cuál de las siguientes consideraciones NO sería apropiada para caracterizar a un Actor del Negocio:
+● a. En el diagrama de Actividad se representan en calles.
+● b. Siempre está asociado con el nombre de un cargo en el organigrama (correcta)
+● c. Son roles (humanos, software o hardware), no personas con nombres propios.
+● d. Se encuentran dentro del ambiente del negocio o campo de acción.
+133. La siguiente imagen ("Cliente") representa:
+● a. Un Caso de Uso del Negocio
+● b. Un Actor del Negocio (correcta)
+● c. Un Trabajador del Negocio
+● d. Un Actor del Sistema
+134. La siguiente imagen ("Realizar Solicitud") representa:
+● a. Una Clase Entidad
+● b. Un Caso de Uso del Negocio (correcta)
+● c. Una Actividad del Negocio
+● d. Un Caso de Uso del Sistema
+135. En el Diagrama de Actividades cual de los siguientes símbolos se utiliza para representar una Actividad:
+● a. Símbolo inicial (círculo sólido)
+● b. Rectángulo con bordes redondeados (correcta)
+● c. Rombo de decisión
+● d. Círculo final
+136. El símbolo que se muestra a continuación (barra horizontal de unión/sincronización) indica:
+● a. Combinación de dos o más actividades simultáneas y las vuelve a introducir en un flujo en el que solo ocurre una actividad a la vez. (correcta)
+● b. Bifurcación, divide el flujo de una sola actividad en dos o más actividades simultáneas.
+● c. Una decisión y siempre tiene, al menos, dos caminos que se separan
+● d. El estado final de una actividad y representa la conclusión de todos los flujos de un proceso
+137. El símbolo que se muestra a continuación (barra horizontal de bifurcación) indica:
+● a. Una decisión y siempre tiene, al menos, dos caminos que se separan
+● b. El estado final de una actividad y representa la conclusión de todos los flujos de un proceso
+● c. Combinación de dos actividades simultáneas y las vuelve a introducir en un flujo en el que solo ocurre una actividad a la vez.
+● d. Bifurcación, divide el flujo de una sola actividad en dos actividades simultáneas. (correcta)
+138. En el diagrama de actividad, símbolo que se muestra a continuación (rombo de decisión) indica:
+● a. Combinación de dos actividades simultáneas y las vuelve a introducir en un flujo en el que solo ocurre una actividad a la vez.
+● b. El estado final de una actividad y representa la conclusión de todos los flujos de un proceso
+● c. Bifurcación, divide el flujo de una sola actividad en dos actividades simultáneas.
+● d. Una decisión y siempre tiene, al menos, dos caminos que se separan. (correcta)
+139. El uso de calles en un diagrama de actividad permite:
+● a. Indicar quien es el responsable de realizar la actividad (correcta)
+● b. Separar en bloque un diagrama de actividades cuando es demasiado grande para facilitar su comprensión
+● c. Involucrar los objetos a determinadas actividades
+● d. Indicar como cambia el estado de los objetos al realizar determinadas acciones
+140. En Orientación a Objetos ¿Cuál de las siguientes afirmaciones es incorrecta?
+● a. En el caso de enlace dinámico, la llamada al método se resuelve en tiempo de ejecución
+● b. Polimorfismo: distintas instancias del mismo tipo de objeto pueden responder a un mismo mensaje de distinta forma
+● c. Se pueden crear instancias de una clase abstracta (correcta)
+● d. Un enlace estático se resuelve en tiempo de compilación
+141. Identifique entre los siguientes elementos cuáles son los que intervienen en los diagramas de clases:
+● a. Actores
+● b. Roles
+● c. Multiplicidad (correcta)
+● d. Asociaciones (correcta)
+● e. Inclusión
+● f. Casos de Uso
+142. Dentro de la orientación a objetos, ¿qué término expresa que los datos de un objeto sólo pueden ser manipulados mediante los mensajes y métodos predefinidos en el mismo?
+● a. Encapsulamiento (correcta)
+● b. Persistencia
+● c. Herencia
+● d. Reusabilidad
+143. En la orientación a objetos, la propiedad que permite ocultar detalles de un objeto se denomina:
+● a. Polimorfismo
+● b. Identidad
+● c. Reusabilidad
+● d. Encapsulamiento (correcta)
+144. Orientación a Objetos. En la siguiente Imagen (Vehículo <- Coche con flecha de generalización) se representa una relación de:
+● a. Asociación
+● b. Generalización (correcta)
+● c. Composición
+● d. Agregación
+145. Se presenta cuando una clase toma características y/o comportamientos de otra clase:
+● Sobregarga
+● Polimorfismo
+● Ocultamiento
+● Herencia (correcta)
+146. En la Orientación a Objetos, la herencia permite:
+● El pase de propiedades de una clase a una subclase (correcta)
+● El pase de valores de una clase a una variable
+● El pase de propiedades de una variable a una clase
+● El pase de propiedades de una subclase a una clase
+147. ¿Qué significa instanciar una clase?
+● Conectar dos clases entre sí
+● Duplicar una clase
+● Eliminar una clase
+● Crear un objeto a partir de la clase (correcta)
+148. En Orientación a Objetos, ¿Cuando decimos que instanciamos que hacemos? (Repetida)
+● Creamos una clase a partir de un objeto.
+● Conectamos dos clases entre sí.
+● Creamos una clase a partir de otra clase.
+● Creamos un objeto a partir de la clase. (correcta)
+149. En el paradigma Orientado a Objetos, Identifique cuál de las siguientes afirmaciones es correcta:
+● a. Los objetos colaboran e interactúan entre sí por medio de mensajes (correcta)
+● b. Sólo cuando recibe un mensaje, el objeto ejecuta una acción
+● c. Los objetos responden a los mensajes mediante los atributos que tiene definidos
+● d. Siempre que un objeto envíe mensajes sintácticamente iguales a objetos de distinto tipo, todos ellos ejecutan la misma acción.
+● e. Un Mensaje es el Algoritmo asociado a un objeto (o a una clase de objetos) y cuya ejecución se desencadena tras la recepción de un método.
+150. Cual de las siguientes afirmaciones son válidas para definir a las metodologías Orientadas a Objetos:
+● a. Las Propiedades del Objeto se representan en sus métodos.
+● b. Los Objetos se analizan desde lo general a lo particular.
+● c. Cualquiera de las clases se puede instanciar.
+● d. Se ven a los sistemas como un conjunto de objetos que colaboran entre sí. (correcta)
+● e. Los Objetos se analizan desde lo particular a lo general. (correcta)
+151. Orientación a Objetos. En la siguiente Imagen (Curso <>--- 1.. Asignatura) se representa una relación de:*
+● a. Generalización
+● b. Agregación (correcta)
+● c. Composición
+● d. Asociación
+152. Orientación a Objetos. En la siguiente Imagen (Cliente --- vive en --- Dirección) se representa una relación de:
+● a. Generalización
+● b. Composición
+● c. Agregación
+● d. Asociación (correcta)
+153. Orientación a Objetos. En la siguiente Imagen (Libro <#>--- 1.. Capitulo) se representa una relación de:*
+● a. Asociación
+● b. Generalización
+● c. Composición (correcta)
+● d. Agregación
+154. Toda Entidad del mundo real que tiene características (atributos), propiedades y cumple con determinadas funciones es:
+● a. Un Objeto (correcta)
+● b. Una Abstracción
+● c. Una Clase
+● d. Una instancia de un Objeto
+155. ¿Cuál de las siguientes definiciones se ajusta mejor a lo que se entiende por un "objeto" en Orientada a Objetos?
+● a. Un objeto es parte de la herencia de una clase.
+● b. Una clase es una instancia de un objeto generada por "upcasting"
+● c. Un objeto es una instancia de una clase. (correcta)
+● d. Un objeto es una instancia de una metaclase.
+156. ¿Cómo se denomina cada uno de los objetos individuales pertenecientes a una clase?
+● a. Participación
+● b. Ente
+● c. Abstracción
+● d. Instancia (correcta)
+157. Están conformados por datos o propiedades, por un comportamiento y poseen una identidad o identificación única respecto a otros objetos:
+● Comportamiento
+● Objetos (correcta)
+● Clases
+● Herencia
+158. Cuál de estas afirmaciones sobre orientación a objetos es FALSA:
+● a. Un objeto es la instancia de una clase.
+● b. Las clases se pueden organizar en una jerarquía de herencias.
+● c. Una nueva clase toma sus métodos y datos de su objeto padre. (correcta)
+● d. Una de sus características es la reusabilidad.
+159. En programación orientada a objetos, la propiedad por la cual un mismo mensaje puede originar conductas diferentes al ser recibido por distintos objetos se denomina:
+● a. Polimorfismo (correcta)
+● b. Encapsulamiento
+● c. Herencia
+● d. Reusabilidad
+160. Identifique entre las siguientes cuáles son una de las Propiedades o características fundamentales que tiene un "objeto":
+● Identidad (correcta)
+● Comportamiento (correcta)
+● Generalización
+● Herencia
+● Estado (correcta)
+● Agregación
+161. ¿Cuál de los siguientes NO es una propiedad del modelo orientado a objetos?
+● a. Encapsulamiento
+● b. Abstracción
+● c. Herencia
+● d. Independencia (correcta)
+162. La relación entre estado y comportamiento de un objeto se da por que:
+● El estado de un Objeto condiciona su futuro comportamiento. (correcta)
+● Los Objetos no tienen estado.
+● El estado de un Objeto es dependiente el polimorfismo que el mismo tiene.
+● El estado de un Objeto es el resultado de su último comportamiento. (correcta)
+● El estado de un Objeto es totalmente independiente a su comportamiento.
+163. Señale cuál de estas afirmaciones corresponden a una relación de agregación: (Repetida)
+● a. Un vehículo es tanto un camión como un turismo.
+● b. La conducción de motocicletas no necesita carné especial.
+● c. Los vehículos de gran tonelaje requieren conductores expertos.
+● d. Un vehículo tiene motor, ruedas, dirección y chasis. (correcta)
+164. Complete las frases sobre Orientación a Objetos:
+● Todo objeto tiene identidad + estado + comportamiento (correcta)
+● Protocolo (correcta) es el conjunto de mensajes a los cuales un objeto puede responder.
+● El Estado (correcta) de un objeto condiciona sus futuros comportamientos.
+● Al enviarle un Mensaje (correcta) a un objeto, este responde activando el Método (correcta) asociado al mismo.
+165. Orientación a Objetos. Relacione los siguientes afirmaciones con sus correspondientes conceptos:
+● Indica que sabe hacer el objeto, cuales son sus responsabilidades → Comportamiento (correcta)
+● Mecanismo que permite definir e invocar funciones idénticas en denominación e interfaz, pero con implementación diferente → Polimorfismo (correcta)
+● Plantilla para construir (instanciar) objetos → Clase (correcta)
+● Cualidad de los objetos de ocultar detalles de implementación y su estado interno → Encapsulamiento (correcta)
+● Se utilizan para representar aquellas características propias del objeto y a los objetos con los que deberá colaborar a lo largo de su vida → Atributos (correcta)
+166. Orientación a Objetos. En la columna B escriba el concepto cuya definición se ha establecido en la columna A:
+● Generalización de los objetos que tienen los mismos atributos y comportamiento → Clase (correcta)
+● Cualidad que tienen los objetos de ocultar detalles de implementación y su estado interno → Encapsulamiento (correcta)
+● Mecanismo que permite definir una clase de objetos tomando como base la definición de otra clase → Herencia (correcta)
+● Mecanismo que permite definir e invocar funciones idénticas en denominación e interfaz, pero con implementación diferente → Polimorfismo (correcta)
+● Cada átomo de comportamiento que se desencadena a consecuencia de un estímulo externo, representado en forma de mensaje enviado por otro objeto → Metodo (correcta)
+167. Señale cuál de estas afirmaciones corresponden a una relación de agregación: (Repetida)
+● Un vehículo es tanto un camión como un turismo.
+● Los vehículos de gran tonelaje requieren conductores expertos
+● La conducción de motocicletas no necesita carné especial
+● Un vehículo tiene motor, ruedas, dirección y chasis (correcta)
+168. En Orientación a Objetos las relaciones todo - partes, cuales de las siguientes son afirmaciones que corresponden a la Composición:
+● a. Las partes pueden cambiar de un agregado a otro
+● b. Las partes pueden existir incluso después de que el agregado sea "desmontado" o destruido
+● c. El ciclo de vida de las partes depende del ciclo de vida del agregado (correcta)
+● d. El ciclo de vida del agregado depende del ciclo de vida de las partes
+● e. Es una forma fuerte de agregación (correcta)
+169. Respecto las relaciones de agregación y composición entre clases de objetos, es cierto que:
+● La b) y además, la agregación se representa en el diagrama de clases mediante una línea de asociación entre las clases implicadas, finalizada en un rombo vacío en el extremo del "todo" (siendo b: "La agregación expresa una relación 'todo / parte' o 'forma parte de' entre los objetos implicados. La composición es una forma más fuerte de agregación, de forma que si el 'objeto compuesto' es eliminado o desaparece, el 'objeto componente' deja de existir.") (correcta)
+170. Orientación a Objetos. En la siguiente Imagen (Departamento 0..1 --- dirige / director --- 1 Profesor) se representa una relación de:
+● a. Asociación (correcta)
+● b. Composición
+● c. Dependencia
+● d. Agregación
+171. Cuál de las siguientes NO es una de las características fundamentales de un "objeto" son:
+● Generalización (correcta)
+● Estado
+● Identidad
+● Comportamiento
+172. En Orientación a Objetos ¿Cómo se denomina la clase que no tiene instancias?
+● a. Invisible
+● b. Huérfana
+● c. Abstracta (correcta)
+● d. No existen clases sin instancias
+173. En Orientación a Objetos, una clase abstracta No puede:
+● a. Ser superclase
+● b. Contener métodos no abstractos
+● c. Implementar una interfaz
+● d. Ser instanciada (correcta)
+174. Orientación a Objetos. En el siguiente diagrama UML (Alumno * --- solicita --- 0.. Libro, con clase Préstamo conectada por línea punteada):*
+● a. Préstamo como SubClase de Alumno y Libro
+● b. Una Composición de Préstamo, Alumno y Libro
+● c. Un enlace de la asociación solicita
+● d. Préstamo como Clase Asociación (correcta)
+175. Conjunto de objetos del Contexto del Problema, que tienen las mismas características y el mismo comportamiento:
+● Comportamiento del Objeto
+● Atributo
+● Instancias de Objeto
+● Clase (correcta)
+176. Identifique cual de las siguientes imágenes del Flujo de Captura de Requisitos del Proceso Unificado es la correcta:
+● a.
+● b.
+● c. (correcta)
+177. Cuál de los siguientes son Objetivos de la fase de Inicio del Proceso Unificado?
+● a. Identificar los riesgos críticos y elaborar un plan para mitigarlos (correcta)
+● b. Determinar la Viabilidad del Proyecto (correcta)
+● c. Establecer al menos una solución potencial, identificando una arquitectura candidata (correcta)
+● d. Elaborar el plan detallado para cada iteración de la fase de construcción
+● e. Obtener una comprensión detallada de los requisitos especificando la mayoría de los Casos de Uso
+178. Fase del Proceso Unificado en la que se realiza si es necesario la conversión de datos, entrenamiento de usuarios corrección de defectos de la versión beta y ayuda en línea:
+● Construcción
+● Elaboración
+● Transición (correcta)
+● Inicio
+179. Fase del Proceso Unificado en la que se somete el producto a prueba de un grupo mínimo de usuario y se realizan las modificaciones en respuesta a las observaciones hechas por los mismo (usuarios):
+● Transición (correcta)
+● Inicio
+● Construcción
+● Elaboración
+180. ¿Cuál de las Fases del Proceso Unificado se da por concluida cuando el cliente y los usuarios están conformes con el producto?
+● Construcción
+● Modelado
+● Transición (correcta)
+● Elaboración
+181. Identifique entre las siguientes, cuales son las fases en el Proceso Unificado:
+● a. Requisitos
+● b. Construcción (correcta)
+● c. Arquitectura
+● d. Elaboración (correcta)
+● e. Transición (correcta)
+● f. Análisis
+● g. Inicio (correcta)
+● h. Implementación
+182. Las fases del proceso unificado de desarrollo son:
+● a. Investigación, Desarrollo, Prueba, Implementación
+● b. Inicio, Elaboración, Construcción, Transición (correcta)
+● c. Inicio, Investigación, Construcción, Prueba
+● d. Requisitos, Análisis, Diseño, Implementación y Prueba
+183. La mayor parte del flujo de Análisis en el Proceso Unificado se lleva a cabo en la:
+● a. Disciplina Elaboración
+● b. Fase Construcción
+● c. Fase Elaboración (correcta)
+● d. Fase Inicio
+184. Identifique cual de las siguientes imágenes del Flujo de Análisis del Proceso Unificado es la correcta:
+● a. FA_Err2
+● b. FA_Corr (correcta)
+● c. FA_Err3
+● d. FA_Err
+185. De acuerdo al PUDS, ¿cuál de los siguientes NO es un flujo de trabajo del proceso?
+● a. Pruebas
+● b. Modelado de negocio
+● c. Entorno de desarrollo. (correcta)
+● d. Despliegue
+186. De acuerdo al Proceso Unificado, de los siguientes ¿Cuáles son flujo de trabajo de soporte?
+● a. Elaboración
+● b. Despliegue
+● c. Pruebas
+● d. Gestión de la configuración (correcta)
+● e. Identificar las HU a incluir en el Sprint
+● f. Entorno de desarrollo (correcta)
+187. De acuerdo al Proceso Unificado, de los siguientes ¿Cuáles son flujo de trabajo de soporte? (Repetida)
+● a. Despliegue
+● b. Identificar las HU a incluir en el Sprint
+● c. Gestión de la configuración (correcta)
+● d. Pruebas
+● e. Construcción
+● f. Entorno de desarrollo (correcta)
+188. Identifique entre los siguientes, cuales son flujos de trabajo fundamentales en el Proceso Unificado:
+● a. Transición
+● b. Requisitos (correcta)
+● c. Análisis (correcta)
+● d. Construcción
+● e. Pruebas (correcta)
+● f. Implementación (correcta)
+● g. Arquitectura
+189. Identifique entre los siguientes, cuales son flujos de trabajo fundamentales en el Proceso Unificado: (Repetida)
+● a. Pruebas (correcta)
+● b. Requisitos (correcta)
+● c. Transición
+● d. Análisis (correcta)
+● e. Implementación (correcta)
+● f. Arquitectura
+● g. Construcción
+190. Señale la afirmación falsa sobre la vida del Proceso Unificado:
+● a. Cada fase termina con un hito.
+● b. Un hito controla el progreso del proyecto.
+● c. El resultado de una iteración es una versión ejecutable orientada a la entrega. (correcta)
+● d. Dentro de cada fase se puede, a su vez, descomponer el trabajo en iteraciones con sus incrementos resultantes.
+191. En el del Proceso Unificado la mayor cantidad de iteraciones suele realizarse en la:
+● a. Fase Elaboración
+● b. Fase Construcción (correcta)
+● c. Disciplina Elaboración
+● d. Fase de Inicio
+192. En el Proceso Unificado, el recorrido más o menos completo a lo largo de todos los flujos de trabajos fundamentales es:
+● a. Un Hito
+● b. Una Iteración
+● c. Una Fase
+● d. Un Ciclo (correcta)
+193. En el análisis del proceso unificado las clases entidad:
+● a. Modelan exclusivamente la interacción del usuario y el sistema a desarrollar.
+● b. Representa la lógica de negocio asociada a la clase de control.
+● c. Modelan la interacción entre el actor y el sistema a desarrollar.
+● d. Representan la información de larga vida en el sistema. (correcta)
+194. Cual de los siguientes artefactos son resultantes del trabajo de captura de requisitos no funcionales:
+● a. Lista de características
+● b. Modelo del Dominio
+● c. Lista de requisitos adicionales (correcta)
+● d. Casos de uso concretos (correcta)
+195. En el Proceso Unificado de Desarrollo de Software:
+● a. La dimensión temporal del proceso se expresa en términos de ciclos, fases, iteraciones e hitos (correcta)
+● b. La dimensión temporal del proceso se expresa en términos de actividades, productos intermedios, perfiles de trabajo o roles y flujos de trabajo.
+● c. La dimensión estática del proceso se expresa en términos de ciclos, fases, iteraciones e hitos
+● d. En la dimensión estática, cada ciclo se compone de cuatro fases secuenciales (inicio, elaboración, construcción y transición)
+196. En cuanto a los paquetes de análisis:
+● a. El acoplamiento entre los paquetes debe ser débil (correcta)
+● b. Son artefactos que existen en tiempo de ejecución
+● c. Un paquete agrupa el conjunto de clases de análisis necesarias para soportar dos o mas procesos de negocio invocados por dos o más actores
+● d. Facilitan el razonamiento sobre el sistema ya que permiten agrupar en un solo paquete todas las clases de análisis que están débilmente cohesionadas
+197. Para el Proceso Unificado, el plan detallado para cada iteración de la fase de construcción se lo establece en:
+● a. La Fase Construcción
+● b. La Fase Inicio
+● c. La Fase Elaboración (correcta)
+● d. El Flujo Elaboración
+198. ¿Cuáles de las siguientes características son las que resumen al Proceso Unificado?
+● a. Está orientado a equipos pequeños e impuesto internamente
+● b. Preparado para cambios en el proyecto
+● c. Dirigido por casos de uso (correcta)
+● d. Iterativo e Incremental (correcta)
+● e. Centrado en las personas
+● f. Centrado en la arquitectura (correcta)
+199. ¿Cuáles de las siguientes afirmaciones son correctas sobre el ciclo de vida en el Proceso Unificado?
+● a. Propone iteraciones controladas, lo que reduce el costo del riesgo a un solo incremento (correcta)
+● b. Es la mejor propuesta metodológica para cualquier tipo de proyecto.
+● c. Es la primer propuesta metodológica ágil
+● d. La vida de un sistema se repite a lo largo de una serie de ciclos donde cada ciclo concluye con una versión del producto (correcta)
+● e. Es un marco genérico que puede especializarse de acuerdo al proyecto particular (correcta)
+● f. Es un estándar para desarrollar software de Calidad
+200. Cuáles de las siguientes son mejores prácticas que el Proceso Unificado define como implementarlas?
+● a. Modelar Visualmente (correcta)
+● b. Que responsables del negocio y desarrolladores trabajen juntos de forma cotidiana
+● c. Evitar la documentación exhaustiva
+● d. Verificar la Calidad Continuamente (correcta)
+● e. Usar Arquitecturas Basadas en Componentes (correcta)
+201. En el Proceso Unificado, en todas las iteraciones se dedica aproximadamente el mismo esfuerzo a los distintos flujos de trabajo:
+● a. Falso (correcta)
+● b. Verdadero
+202. El PU es un marco de trabajo que se puede adaptar conforme al proyecto particular:
+● Verdadero (correcta)
+● Falso
+203. Un paquete de Análisis puede estar compuesto de otros paquetes de Análisis:
+● a. Falso
+● b. Verdadero (correcta)
+204. El Proceso Unificado está dirigido por:
+● Respuesta: Casos de Uso (correcta)
+205. Complete la frase: "Las [Herramientas] son software que se utiliza para automatizar las actividades definidas en el proceso":
+● Herramientas (correcta)
+206. Complete la frase: "Según el Proceso Unificado, los [Proyectos] construyen el producto":
+● Proyectos (correcta)
+207. Diagrama de trabajadores y actividades del PU (Arquitecto -> Analizar una clase -> Ingeniero de componentes -> Analizar un paquete):
+● Trabajador superior: Arquitecto (correcta)
+● Actividad media: Analizar una clase (correcta)
+● Trabajador inferior: Ingeniero de componentes (correcta)
+● Actividad derecha: Analizar un paquete (correcta)
+208. Diagrama del Flujo de Captura de Requisitos del PU (Analista de Sistemas -> Priorizar los casos de uso -> Detallar un caso de uso -> Diseñador de Interfaces de Usuarios / Estructurar el modelo de casos de uso):
+● Trabajador 1: Analista de Sistemas (correcta)
+● Actividad 2: Priorizar los casos de uso (correcta)
+● Actividad 3: Detallar un caso de uso (correcta)
+● Trabajador 4: Diseñador de Interfaces de Usuarios (correcta)
+● Actividad superior derecha: Estructurar el modelo de casos de uso (correcta)
+209. Diagrama del Flujo de Captura de Requisitos del PU (Arquitecto -> Priorizar los casos de uso -> Especificador de Casos Uso -> Detallar un caso de uso -> Estructurar el modelo de casos de uso -> Prototipar la interfaz de usuario):
+● Trabajador 2: Arquitecto (correcta)
+● Actividad 2: Priorizar los casos de uso (correcta)
+● Trabajador 3: Especificador de Casos Uso (correcta)
+● Actividad 3: Detallar un caso de uso (correcta)
+● Actividad superior derecha: Estructurar el modelo de casos de uso (correcta)
+● Actividad inferior derecha: Prototipar la interfaz de usuario (correcta)
+210. Diagrama bidimensional del Proceso Unificado (Fases, Disciplinas e Iteraciones):
+● Encabezado superior: Fases (correcta)
+● Columna izquierda: Disciplinas (correcta)
+● Fases: Inicio, Elaboración, Construcción, Transición (correcta)
+● Disciplinas: Requisitos, Análisis, Implementación (correcta)
+● Iteraciones: iter. #1, iter. #2, iter. #n, iter. #n+1, iter. #n+2, iter. #m+1 (correcta)
+211. Proceso Unificado. Relacione los siguientes Afirmaciones con sus correspondientes Conceptos:
+● Intervalo de tiempo entre dos hitos → Fase (correcta)
+● Flujo cuyas actividades son: Encontrar actores y casos de uso, Priorizar casos de uso, Detallar un caso de uso, Prototipar la interfaz de usuario, Estructurar el modelo de casos de uso → Captura de Requisitos (correcta)
+● Fase que tiene por objetivo diseñar, implementar y probar una arquitectura correcta, y completar el plan del proyecto → Elaboración (correcta)
+● Trabajador responsable de la integridad del modelo de análisis, y que el mismo sea correcto y legible como un todo → Arquitecto (correcta)
+● Trabajador responsable de Estructurar el modelo de casos de uso → Analista de Sistema (correcta)
+● Es la instancia de un proyecto → Ninguno es Válido (correcta)
+● Fase en la que el criterio esencial es que el sistema alcance una operatividad final → Transición (correcta)
+● Fase que incluye la conversión de datos, entrenamiento de usuarios corrección de defectos de la versión beta y ayuda en línea → Transición (correcta)
+● Paso a través de las 4 fases principales → Ciclo o Miniproyecto (correcta)
+212. En el Proceso Unificado, cuales de las siguientes actividades pertenecen al flujo de trabajo o disciplina Análisis:
+● Analizar un Paquete (correcta)
+● Analizar una clase (correcta)
+● Encontrar Actores y Casos de Uso
+● Analizar un caso de uso (correcta)
+● Priorizar los casos de uso
+● Establecer la arquitectura
+● Analizar la estructura del modelo de casos de uso
+213. En el PU, Trabajador (Worker) que participa del flujo de trabajo Análisis y es el responsable de la actividad analizar una clase:
+● Ingeniero de Casos de Uso
+● Ingeniero de Componentes (correcta)
+● Arquitecto
+● Analista
+214. En el PU, los principales Trabajadores (Workers) involucrados en el Análisis son:
+● Arquitecto; Ingeniero de Componentes; Integrador al nivel de Sistema
+● Arquitecto; Ingeniero de Casos de Uso; Diseñador de la Interfaz a Usuario; Ingeniero de Componentes
+● Arquitecto; Ingeniero de Casos de Uso; Ingeniero de Componentes (correcta)
+● Arquitecto; Ingeniero de Casos de Uso; Analista de Clases de Análisis
+215. Cuál de los siguientes Artefactos son responsabilidad del Analista en el Proceso Unificado?
+● a. Glosario de Términos (correcta)
+● b. Descripción de la arquitectura
+● c. Paquetes de Análisis
+● d. Realización de Casos de Uso
+● e. Modelo de Casos de Uso (correcta)
+216. En el PU, los principales Artefactos involucrados en la Captura de Requerimientos son:
+● El modelo de Casos de Uso; La descripción de los Actores; La descripción de la Arquitectura; El Glosario de términos y EL Prototipo de Interfaz a Usuario (correcta)
+● El modelo de Casos de Uso; Las Realizaciones de Casos de Uso al nivel de Análisis; La descripción de los Actores; La descripción de la Arquitectura; El Glosario de términos y EL Prototipo de Interfaz a Usuario
+● Las Clases de Análisis; Las Realizaciones de Casos de Uso al nivel de Análisis; Los Paquetes de Análisis y La descripción de la Arquitectura.
+● El modelo de Casos de Uso; Las Clases de Análisis; La descripción de los Actores; La descripción de la Arquitectura; El Glosario de términos y El Prototipo de Interfaz a Usuario.
+217. En el PU, Trabajador (Worker) que participa del flujo de trabajo Captura de Requisitos responsable de la actividad Priorizar Casos de Uso:
+● Ingeniero de Casos de Uso
+● Arquitecto (correcta)
+● Especificador de Casos de Uso
+● Analista
+218. En el Proceso Unificado, cuales de las siguientes actividades son responsabilidad del trabajador Analista:
+● Analizar un caso de uso
+● Encontrar Actores y Casos de Uso (correcta)
+● Estructurar el modelo de casos de uso (correcta)
+● Analizar un Paquete
+● Priorizar los casos de uso
+● Establecer la arquitectura
+219. En el PU, la Elaboración del Glosario de Términos es responsabilidad de:
+● a. El Arquitecto en el Flujo de Trabajo Captura de Requisitos
+● b. El Analista en el Flujo de Trabajo Análisis
+● c. El Arquitecto en el Flujo de Trabajo Análisis
+● d. El Analista en el Flujo de Trabajo Captura de Requisitos (correcta)
+220. Identifique cual de las siguientes afirmaciones es INCORRECTA en relación con el Proceso Unificado de Desarrollo Software:
+● a. Modelo de proceso inspirado en los modelos de ciclo de vida iterativos para el desarrollo de sistemas software.
+● b. Los proyectos se organizan en cinco fases: Inicio, Elaboración, Construcción, Transición y Entrega. (correcta)
+● c. Es un modelo centrado en la arquitectura.
+● d. Está dirigido por casos de uso.
+221. En el PU, ¿Cuál de los siguientes símbolos hace referencia a los objetos interfaz?:
+● A.
+● B.
+● C. (correcta)
+● D.
+222. Identifique cual de las siguientes afirmaciones es INCORRECTA en relación con el Proceso Unificado de Desarrollo Software: (Repetida)
+● a. Es un modelo centrado en la arquitectura.
+● b. Está dirigido por casos de uso.
+● c. Los proyectos se organizan en cinco fases: Inicio, Elaboración, Construcción, Transición y Entrega. (correcta)
+● d. Modelo de proceso inspirado en los modelos de ciclo de vida iterativos para el desarrollo de sistemas software.
+223. En el PU, en la siguiente Imagen (círculo con flecha circular "Autenticar") se representa:
+● Una Clase Interfaz
+● Un Caso de Uso del Negocio
+● Una Clase Entidad
+● Una Clase de Control (correcta)
+224. En el PU, Clases del análisis que modelan la interacción entre el actor y el sistema a desarrollar:
+● Entidad
+● Interfaz (correcta)
+● Conceptual
+● Control
+225. En el PU, en la siguiente Imagen ("Autenticar") se representa: (Repetida)
+● Una Clase Interfaz
+● Un Caso de Uso del Negocio
+● Una Clase Entidad
+● Una Clase de Control (correcta)
+226. En el PU, según los estereotipos de clases de análisis. En la siguiente Imagen (círculo con línea inferior "UsuariosDelBanco") se representa:
+● Una Clase Entidad (correcta)
+● Un Caso de Uso del Negocio
+● Una Clase Interfaz
+● Una Clase de Control
+227. En el PU, según los estereotipos de clases de análisis. En la siguiente Imagen ("Usuarios Del Banco") se representa: (Repetida)
+● Una Clase Entidad (correcta)
+● Un Caso de Uso del Negocio
+● Una Clase Interfaz
+● Una Clase de Control
+228. En el Análisis del Proceso Unificado, con referencia a las Clases del Análisis, cuál de las siguientes afirmaciones es verdadera:
+● a. Se debe identificar solo una clase de Control por cada actor
+● b. Cada clase de interfaz debería asociarse con al menos un actor, y viceversa (correcta)
+● c. Una clase entidad no puede aparecer en varias realizaciones de Caso de Uso
+● d. Se debe identificar solo una clase Control de control por cada escenario del Caso de Uso
+229. En el del Proceso Unificado cuando deberían estar detallados o especificados la mayoría de los Casos de Uso:
+● Al finalizar la Fase Elaboración (correcta)
+● Al finalizar la fase Inicio
+● Al Inicio de la Fase Elaboración
+● Al finalizar la Fase Construcción
+230. En el Proceso Unificado, la viabilidad del proyecto se la debe determinar en:
+● a. La disciplina inicio
+● b. La fase elaboración
+● c. La disciplina captura de requisitos
+● d. La fase inicio (correcta)
+231. Fase del Proceso Unificado que tiene por objetivo diseñar, implementar y probar una arquitectura correcta, y completar el plan del proyecto:
+● Transición
+● Inicio
+● Elaboración (correcta)
+● Construcción
+232. Cuál de los siguientes son Objetivos de la fase de Elaboración del Proceso Unificado?
+● a. Establecer al menos una solución potencial, identificando una arquitectura candidata
+● b. Extensión de la arquitectura candidata hasta las proporciones de una línea base (correcta)
+● c. Elaborar el plan detallado para cada iteración de la fase de construcción (correcta)
+● d. Determinar la Viabilidad del Proyecto
+● e. Obtener una comprensión detallada de los requisitos especificando la mayoría de los Casos de Uso que representan un porcentaje elevado de la funcionalidad que ha de desarrollarse (correcta)
+233. En la siguiente imagen (WinPréstamos, Socio, Video, Préstamo, Encargado, prestar(video, socio), verificar situación socio...) se representa un:
+● a. Diagrama de Actividades
+● b. Diagrama de Secuencia
+● c. Diagrama de Colaboración (correcta)
+● d. Diagrama de Casos de Uso del Negocio
+234. ¿Cuál de los siguientes diagramas NO se utiliza en UML?
+● a. Diagrama de secuencia
+● b. Diagrama global de interacciones
+● c. Diagrama de casos de uso
+● d. Diagrama de flujos de datos (correcta)
+235. Si se le pidiera mostrar la interacción de los actores y el sistema en un diagrama UML. ¿Cuál de los siguientes diagramas utilizaría?
+● a. Diagrama de Estado.
+● b. Diagrama de actividades.
+● c. Diagrama de secuencias (correcta)
+● d. Diagrama de casos de uso.
+236. Si se le pidiera mostrar las actividades incluidas en un proceso o en el procesamiento de datos en un diagrama UML. ¿Cuál de los siguientes diagramas utilizaría?
+● a. Diagrama de casos de uso.
+● b. Diagrama de Estado.
+● c. Diagrama de secuencias
+● d. Diagrama de actividades. (correcta)
+237. UML es:
+● a. Un Proceso
+● b. Una Metodología
+● c. Un Lenguaje (correcta)
+● d. Un Modelo
+238. En el UML, ¿cómo se muestra la "agregación compuesta" en el extremo correspondiente al compuesto?
+● a. Asterisco.
+● b. Diamante (rombo) sombreado. (correcta)
+● c. Punta de flecha en blanco.
+● d. Punta de flecha sombreada.
+239. Cuál de los siguientes son Objetivos de la fase de Inicio del Proceso Unificado? (Repetida)
+● a. Identificar los riesgos críticos y elaborar un plan para mitigarlos (correcta)
+● b. Determinar la Viabilidad del Proyecto (correcta)
+● c. Establecer al menos una solución potencial, identificando una arquitectura candidata (correcta)
+● d. Elaborar el plan detallado para cada iteración de la fase de construcción
+● e. Obtener una comprensión detallada de los requisitos especificando la mayoría de los Casos de Uso
+240. Fase del Proceso Unificado en la que se realiza si es necesario la conversión de datos, entrenamiento de usuarios corrección de defectos de la versión beta y ayuda en línea: (Repetida)
+● Construcción
+● Elaboración
+● Transición (correcta)
+● Inicio
+241. Fase del Proceso Unificado en la que se somete el producto a prueba de un grupo mínimo de usuario y se realizan las modificaciones en respuesta a las observaciones hechas por los mismo (usuarios): (Repetida)
+● Transición (correcta)
+● Inicio
+● Construcción
+● Elaboración
+242. ¿Cuál de las Fases del Proceso Unificado se da por concluida cuando el cliente y los usuarios están conformes con el producto? (Repetida)
+● Construcción
+● Modelado
+● Transición (correcta)
+● Elaboración
+243. Identifique entre las siguientes, cuales son las fases en el Proceso Unificado: (Repetida)
+● a. Requisitos
+● b. Construcción (correcta)
+● c. Arquitectura
+● d. Elaboración (correcta)
+● e. Transición (correcta)
+● f. Análisis
+● g. Inicio (correcta)
+● h. Implementación
+244. Las fases del proceso unificado de desarrollo son: (Repetida)
+● a. Investigación, Desarrollo, Prueba, Implementación
+● b. Inicio, Elaboración, Construcción, Transición (correcta)
+● c. Inicio, Investigación, Construcción, Prueba
+● d. Requisitos, Análisis, Diseño, Implementación y Prueba
+245. La mayor parte del flujo de Análisis en el Proceso Unificado se lleva a cabo en la: (Repetida)
+● a. Disciplina Elaboración
+● b. Fase Construcción
+● c. Fase Elaboración (correcta)
+● d. Fase Inicio
+246. Identifique cual de las siguientes imágenes del Flujo de Análisis del Proceso Unificado es la correcta: (Repetida)
+● a. FA_Err2
+● b. FA_Corr (correcta)
+● c. FA_Err3
+● d. FA_Err
+247. Imagen del Flujo de Captura de Requisitos del PU (Analista de Sistemas -> Priorizar los casos de uso -> Detallar un caso de uso -> Diseñador de Interfaces de Usuarios / Estructurar el modelo de casos de uso): (Repetida)
+● c. (correcta)
+248. Identifique cual de las siguientes imágenes del Flujo de Captura de Requisitos del Proceso Unificado es la correcta: (Repetida)
+● a.
+● b.
+● c. (correcta)
+249. De acuerdo al PUDS, ¿cuál de los siguientes NO es un flujo de trabajo del proceso? (Repetida)
+● a. Pruebas
+● b. Modelado de negocio
+● c. Entorno de desarrollo. (correcta)
+● d. Despliegue
+250. De acuerdo al Proceso Unificado, de los siguientes ¿Cuáles son flujo de trabajo de soporte? (Repetida)
+● a. Elaboración
+● b. Despliegue
+● c. Pruebas
+● d. Gestión de la configuración (correcta)
+● e. Identificar las HU a incluir en el Sprint
+● f. Entorno de desarrollo (correcta)
+251. De acuerdo al Proceso Unificado, de los siguientes ¿Cuáles son flujo de trabajo de soporte? (Repetida)
+● a. Despliegue
+● b. Identificar las HU a incluir en el Sprint
+● c. Gestión de la configuración (correcta)
+● d. Pruebas
+● e. Construcción
+● f. Entorno de desarrollo (correcta)
+252. Identifique entre los siguientes, cuales son flujos de trabajo fundamentales en el Proceso Unificado: (Repetida)
+● a. Transición
+● b. Requisitos (correcta)
+● c. Análisis (correcta)
+● d. Construcción
+● e. Pruebas (correcta)
+● f. Implementación (correcta)
+● g. Arquitectura
+253. Identifique entre los siguientes, cuales son flujos de trabajo fundamentales en el Proceso Unificado: (Repetida)
+● a. Pruebas (correcta)
+● b. Requisitos (correcta)
+● c. Transición
+● d. Análisis (correcta)
+● e. Implementación (correcta)
+● f. Arquitectura
+● g. Construcción
+254. Señale la afirmación falsa sobre la vida del Proceso Unificado: (Repetida)
+● a. Cada fase termina con un hito.
+● b. Un hito controla el progreso del proyecto.
+● c. El resultado de una iteración es una versión ejecutable orientada a la entrega. (correcta)
+● d. Dentro de cada fase se puede, a su vez, descomponer el trabajo en iteraciones con sus incrementos resultantes.
+255. En el del Proceso Unificado la mayor cantidad de iteraciones suele realizarse en la: (Repetida)
+● a. Fase Elaboración
+● b. Fase Construcción (correcta)
+● c. Disciplina Elaboración
+● d. Fase de Inicio
+256. En el Proceso Unificado, el recorrido más o menos completo a lo largo de todos los flujos de trabajos fundamentales es: (Repetida)
+● a. Un Hito
+● b. Una Iteración
+● c. Una Fase
+● d. Un Ciclo (correcta)
+257. En el análisis del proceso unificado las clases entidad: (Repetida)
+● a. Modelan exclusivamente la interacción del usuario y el sistema a desarrollar.
+● b. Representa la lógica de negocio asociada a la clase de control.
+● c. Modelan la interacción entre el actor y el sistema a desarrollar.
+● d. Representan la información de larga vida en el sistema. (correcta)
+258. Cual de los siguientes artefactos son resultantes del trabajo de captura de requisitos no funcionales: (Repetida)
+● a. Lista de características
+● b. Modelo del Dominio
+● c. Lista de requisitos adicionales (correcta)
+● d. Casos de uso concretos (correcta)
+259. En el Proceso Unificado de Desarrollo de Software: (Repetida)
+● a. La dimensión temporal del proceso se expresa en términos de ciclos, fases, iteraciones e hitos (correcta)
+● b. La dimensión temporal del proceso se expresa en términos de actividades, productos intermedios, perfiles de trabajo o roles y flujos de trabajo.
+● c. La dimensión estática del proceso se expresa en términos de ciclos, fases, iteraciones e hitos
+● d. En la dimensión estática, cada ciclo se compone de cuatro fases secuenciales (inicio, elaboración, construcción y transición)
+260. En cuanto a los paquetes de análisis: (Repetida)
+● a. El acoplamiento entre los paquetes debe ser débil (correcta)
+● b. Son artefactos que existen en tiempo de ejecución
+● c. Un paquete agrupa el conjunto de clases de análisis necesarias para soportar dos o mas procesos de negocio invocados por dos o más actores
+● d. Facilitan el razonamiento sobre el sistema ya que permiten agrupar en un solo paquete todas las clases de análisis que están débilmente cohesionadas
+261. Para el Proceso Unificado, el plan detallado para cada iteración de la fase de construcción se lo establece en: (Repetida)
+● a. La Fase Construcción
+● b. La Fase Inicio
+● c. La Fase Elaboración (correcta)
+● d. El Flujo Elaboración
+262. ¿Cuáles de las siguientes características son las que resumen al Proceso Unificado? (Repetida)
+● a. Está orientado a equipos pequeños e impuesto internamente
+● b. Preparado para cambios en el proyecto
+● c. Dirigido por casos de uso (correcta)
+● d. Iterativo e Incremental (correcta)
+● e. Centrado en las personas
+● f. Centrado en la arquitectura (correcta)
+263. ¿Cuáles de las siguientes afirmaciones son correctas sobre el ciclo de vida en el Proceso Unificado? (Repetida)
+● a. Propone iteraciones controladas, lo que reduce el costo del riesgo a un solo incremento (correcta)
+● b. Es la mejor propuesta metodológica para cualquier tipo de proyecto.
+● c. Es la primer propuesta metodológica ágil
+● d. La vida de un sistema se repite a lo largo de una serie de ciclos donde cada ciclo concluye con una versión del producto (correcta)
+● e. Es un marco genérico que puede especializarse de acuerdo al proyecto particular (correcta)
+● f. Es un estándar para desarrollar software de Calidad
+264. Cuáles de las siguientes son mejores prácticas que el Proceso Unificado define como implementarlas? (Repetida)
+● a. Modelar Visualmente (correcta)
+● b. Que responsables del negocio y desarrolladores trabajen juntos de forma cotidiana
+● c. Evitar la documentación exhaustiva
+● d. Verificar la Calidad Continuamente (correcta)
+● e. Usar Arquitecturas Basadas en Componentes (correcta)
+265. En el Proceso Unificado, en todas las iteraciones se dedica aproximadamente el mismo esfuerzo a los distintos flujos de trabajo: (Repetida)
+● a. Falso (correcta)
+● b. Verdadero
+266. El PU es un marco de trabajo que se puede adaptar conforme al proyecto particular: (Repetida)
+● Verdadero (correcta)
+● Falso
+267. Un paquete de Análisis puede estar compuesto de otros paquetes de Análisis: (Repetida)
+● a. Falso
+● b. Verdadero (correcta)
+268. El Proceso Unificado está dirigido por: (Repetida)
+● Respuesta: Casos de Uso (correcta)
+269. Complete la frase: "Las [Herramientas] son software que se utiliza para automatizar las actividades definidas en el proceso": (Repetida)
+● Herramientas (correcta)
+270. Complete la frase: "Según el Proceso Unificado, los [Proyectos] construyen el producto": (Repetida)
+● Proyectos (correcta)
+271. Para cada rectángulo (hueco sin descripción) que se encuentra localizado dentro de la imagen, ubique cuál de las palabras que aparecen en la parte inferior le corresponde de acuerdo a la sintaxis de UML (Persona / Autor, rol 4, 1, 1.., Alumno * --- solicita --- 0.. Libro, Préstamo):
+● Clase superior izquierda: Persona (correcta)
+● Nombre de rol: rol 4 (correcta)
+● Multiplicidad superior: 1 (correcta)
+● Multiplicidad inferior: 1..* (correcta)
+● Clase media: Alumno (correcta)
+● Multiplicidad izquierda: ***** (correcta)
+● Nombre de asociación: solicita (correcta)
+● Multiplicidad derecha: 0..* (correcta)
+● Clase derecha: Libro (correcta)
+● Clase inferior: Préstamo (correcta)
+272. En UML la forma especial de asociación que especifica una relación todo-parte entre el agregado y un componente se denomina:
+● a. Dependencia
+● b. Asociación fuerte
+● c. Generalización
+● d. Agregación (correcta)
+273. Dentro de UML (Universal Modeling Language), existen los siguientes diagramas de interacción:
+● a. Diagramas de Comnunicación y Diagramas de Actividades
+● b. Diagramas de Actividades y Diagramas de Secuencia
+● c. Diagramas de Comunicación y Diagramas de Flujo
+● d. Diagramas de Colaboración y Diagramas de Secuencia (correcta)
+274. ¿Qué diagrama UML describe básicamente cómo los objetos (e instancias) intercambian mensajes en un orden determinado?
+● a. Diagrama de secuencia. (correcta)
+● b. Diagrama de estado.
+● c. Diagrama de despliegue.
+● d. Diagrama de Flujo de Datos.
+275. Elija la opción que corresponde a una relación entre Casos de Usos en UML:
+● a. Vincula.
+● b. Referencia.
+● c. Hereda.
+● d. Extiende. (correcta)
+276. En la siguiente imagen (:Encargado, :WInPréstamos, :Socio, :Video, :Préstamo con mensajes numerados 1 a 5) se representa un:
+● a. Diagrama de Secuencia
+● b. Diagrama de Colaboración (correcta)
+● c. Diagrama de Actividades
+● d. Diagrama de Casos de Uso del Negocio
+277. ¿Qué tipo de diagramas de UML (Unified Modeling Language) permiten describir el comportamiento dinámico del sistema de información mediante el paso de mensajes entre los objetos del mismo?
+● a. Diagramas de Actividades.
+● b. Diagramas de casos de uso.
+● c. Diagramas de interacción. (correcta)
+● d. Diagramas de estados.
+278. Un Diagrama de Secuencia de UML:
+● a. Establece las relaciones que existen entre los objetos y las clases.
+● b. Representa los componentes del sistema y las dependencias existentes entre ellos.
+● c. Establece los estados y las transiciones entre los estados de los elementos del sistema.
+● d. Ilustra haciendo hincapié en la ordenación temporal de los mensajes que se intercambian entre los objetos que interactúan en un proceso. (correcta)
