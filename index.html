@@ -13,47 +13,13 @@
 
     <!-- ==================== PANTALLA DE INICIO ==================== -->
     <main id="start-screen" class="screen active">
-      <div class="start-card">
-        <div class="badge-tag">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+      <div class="start-card-minimal">
+        <h1 class="app-title-minimal">Evaluación 2do Parcial</h1>
+        <div class="questions-count-badge">278 preguntas</div>
+        <button id="start-quiz-btn" class="play-btn" title="Comenzar">
+          <svg width="36" height="36" viewBox="0 0 24 24">
+            <polygon points="6 4 20 12 6 20 6 4"></polygon>
           </svg>
-          MODO OSCURO • EXAMEN COMPLETO
-        </div>
-        
-        <h1 class="app-title">Simulador de Evaluación 2do Parcial</h1>
-        <p class="app-subtitle">
-          Plataforma de evaluación interactiva que contiene las <strong>278 preguntas</strong> del banco oficial. Practica a tu propio ritmo con barajado aleatorio en cada intento.
-        </p>
-
-        <div class="features-grid">
-          <div class="feature-box">
-            <div class="feature-icon">📚</div>
-            <div class="feature-title">278 Preguntas</div>
-            <div class="feature-desc">Banco íntegro verificado sin omisiones ni truncamientos.</div>
-          </div>
-          <div class="feature-box">
-            <div class="feature-icon">⚡</div>
-            <div class="feature-title">Sin Límite de Tiempo</div>
-            <div class="feature-desc">Avanza a tu propio ritmo y reflexiona cada respuesta.</div>
-          </div>
-          <div class="feature-box">
-            <div class="feature-icon">🎲</div>
-            <div class="feature-title">Aleatorización Total</div>
-            <div class="feature-desc">Algoritmo Fisher-Yates para un orden único en cada intento.</div>
-          </div>
-          <div class="feature-box">
-            <div class="feature-icon">📊</div>
-            <div class="feature-title">Revisión y Desglose</div>
-            <div class="feature-desc">Análisis detallado de aciertos, fallos y respuestas correctas.</div>
-          </div>
-        </div>
-
-        <button id="start-quiz-btn" class="btn btn-primary btn-lg">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-            <polygon points="5 3 19 12 5 21 5 3"></polygon>
-          </svg>
-          Comenzar Evaluación
         </button>
       </div>
     </main>
@@ -115,11 +81,11 @@
         </div>
 
         <div class="nav-group-right">
-          <button id="next-btn" class="btn btn-primary">
-            Siguiente
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-              <polyline points="9 18 15 12 9 6"></polyline>
-            </svg>
+          <button id="skip-btn" class="btn btn-ghost" title="Omitir y responder más tarde">
+            Omitir
+          </button>
+          <button id="action-btn" class="btn btn-primary">
+            Verificar Respuesta
           </button>
         </div>
       </footer>
@@ -198,7 +164,8 @@
       <div class="modal-body">
         <div class="modal-legend">
           <div class="legend-item"><div class="legend-dot dot-current"></div> Actual</div>
-          <div class="legend-item"><div class="legend-dot dot-answered"></div> Respondida</div>
+          <div class="legend-item"><div class="legend-dot dot-correct"></div> Correcta</div>
+          <div class="legend-item"><div class="legend-dot dot-wrong"></div> Incorrecta</div>
           <div class="legend-item"><div class="legend-dot dot-flagged"></div> Marcada</div>
           <div class="legend-item"><div class="legend-dot dot-empty"></div> Pendiente</div>
         </div>

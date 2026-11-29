@@ -1,4 +1,4 @@
-// Dataset de 278 preguntas para el cuestionario interactivo
+// Dataset con 278 preguntas y justificaciones teóricas oficiales
 const QUESTIONS_DATA = [
   {
     "id": 1,
@@ -30,7 +30,12 @@ const QUESTIONS_DATA = [
         "text": "Equipos de proyectos pequeños y con alta motivación.",
         "isCorrect": true
       }
-    ]
+    ],
+    "theme": "Metodologías Ágiles: Manifiesto e Historias de Usuario",
+    "justification": {
+      "correct": "De acuerdo al Manifiesto Ágil, se busca la satisfacción del cliente mediante la entrega temprana y continua de software con valor de forma incremental. Se promueve la simplicidad general del diseño ('el arte de maximizar la cantidad de trabajo no realizado es esencial') y se confía en equipos de proyectos pequeños, altamente calificados y motivados.",
+      "incorrect": "El proceso de desarrollo dirigido por casos de uso caracteriza al Proceso Unificado (PUDS/RUP), no al movimiento ágil. El Manifiesto valora más el 'software funcionando que la documentación exhaustiva'. Equipos grandes compuestos exclusivamente por juniors dificultan la comunicación fluida y la autoorganización ágil."
+    }
   },
   {
     "id": 2,
@@ -54,7 +59,12 @@ const QUESTIONS_DATA = [
         "text": "El post-it de la Historia de Usuario que se utiliza como la especificación de requisitos.",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Metodologías Ágiles: Scrum Framework",
+    "justification": {
+      "correct": "La estructura 'Dado [contexto], Cuando [evento], Entonces [consecuencia esperada]' (técnica Gherkin) se utiliza específicamente para redactar los Criterios de Aceptación (fase de Confirmación en el modelo CCC). Permite definir objetivamente cuándo una Historia de Usuario está terminada y satisface la necesidad del negocio.",
+      "incorrect": "La conversación es el diálogo continuo entre desarrolladores y el Product Owner/cliente; la descripción básica se ubica en el anverso con 'Como/Quiero/Para'; y la estimación de puntos de historia utiliza técnicas de consenso como Planning Poker."
+    }
   },
   {
     "id": 3,
@@ -78,7 +88,12 @@ const QUESTIONS_DATA = [
         "text": "Escribir el criterio de aceptación.",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Metodologías Ágiles: Manifiesto e Historias de Usuario",
+    "justification": {
+      "correct": "El formato estándar 'Como [rol], quiero [funcionalidad], para [beneficio]' se escribe en el anverso de la tarjeta (Card) como la descripción sintética y visible de la Historia de Usuario.",
+      "incorrect": "En el reverso de la tarjeta se documentan los criterios de aceptación y las notas de confirmación de las pruebas."
+    }
   },
   {
     "id": 4,
@@ -102,7 +117,12 @@ const QUESTIONS_DATA = [
         "text": "Estimar los puntos de Historia de Usuario",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Metodologías Ágiles: Manifiesto e Historias de Usuario",
+    "justification": {
+      "correct": "La estructura 'Dado [contexto], Cuando [evento], Entonces [consecuencia esperada]' (técnica Gherkin) se utiliza específicamente para redactar los Criterios de Aceptación (fase de Confirmación en el modelo CCC). Permite definir objetivamente cuándo una Historia de Usuario está terminada y satisface la necesidad del negocio.",
+      "incorrect": "La conversación es el diálogo continuo entre desarrolladores y el Product Owner/cliente; la descripción básica se ubica en el anverso con 'Como/Quiero/Para'; y la estimación de puntos de historia utiliza técnicas de consenso como Planning Poker."
+    }
   },
   {
     "id": 5,
@@ -126,7 +146,12 @@ const QUESTIONS_DATA = [
         "text": "Escribir lo que determina que se ha completado con éxito la HU",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Metodologías Ágiles: Manifiesto e Historias de Usuario",
+    "justification": {
+      "correct": "El modelo INVEST (Independent, Negotiable, Valuable, Estimable, Small, Testable) establece las seis características de calidad que debe cumplir una Historia de Usuario para considerarse lista para el desarrollo.",
+      "incorrect": "No es un algoritmo para estimar puntos de historia (como Fibonacci), ni define la redacción física del reverso ni los criterios de éxito puntuales de aceptación."
+    }
   },
   {
     "id": 6,
@@ -150,7 +175,12 @@ const QUESTIONS_DATA = [
         "text": "Tema, Epics e Historia de Usuario",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Metodologías Ágiles: Manifiesto e Historias de Usuario",
+    "justification": {
+      "correct": "El modelo de Ron Jeffries define que las partes de una Historia de Usuario son las 3 C: Tarjeta (Card), Conversación (Conversation) y Confirmación (Confirmation).",
+      "incorrect": "Opciones que reemplazan 'Conversación' o 'Confirmación' por 'descripción', 'estimación' o 'valor' alteran la tríada original del modelo CCC."
+    }
   },
   {
     "id": 7,
@@ -174,7 +204,12 @@ const QUESTIONS_DATA = [
         "text": "Una descripción priorizada de todo lo que tiene que hacer el software.",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Metodologías Ágiles: Manifiesto e Historias de Usuario",
+    "justification": {
+      "correct": "Una Historia de Usuario es una descripción breve, en lenguaje de negocio, de una funcionalidad del software tal como la percibe el usuario final, y funciona como un recordatorio para mantener una conversación detallada entre el equipo y el cliente.",
+      "incorrect": "No es una especificación exhaustiva de requisitos tradicional ni un contrato cerrado. El post-it es simplemente el medio físico donde se anota."
+    }
   },
   {
     "id": 8,
@@ -198,7 +233,12 @@ const QUESTIONS_DATA = [
         "text": "Algo que el sistema sí o sí debe hacer o cumplir.",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Metodologías Ágiles: Manifiesto e Historias de Usuario",
+    "justification": {
+      "correct": "Una Historia de Usuario es una descripción breve, en lenguaje de negocio, de una funcionalidad del software tal como la percibe el usuario final, y funciona como un recordatorio para mantener una conversación detallada entre el equipo y el cliente.",
+      "incorrect": "No es una especificación exhaustiva de requisitos tradicional ni un contrato cerrado. El post-it es simplemente el medio físico donde se anota."
+    }
   },
   {
     "id": 9,
@@ -222,7 +262,12 @@ const QUESTIONS_DATA = [
         "text": "Una descripción priorizada de todo lo que tiene que hacer el software.",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Metodologías Ágiles: Manifiesto e Historias de Usuario",
+    "justification": {
+      "correct": "Una Historia de Usuario es una descripción breve, en lenguaje de negocio, de una funcionalidad del software tal como la percibe el usuario final, y funciona como un recordatorio para mantener una conversación detallada entre el equipo y el cliente.",
+      "incorrect": "No es una especificación exhaustiva de requisitos tradicional ni un contrato cerrado. El post-it es simplemente el medio físico donde se anota."
+    }
   },
   {
     "id": 10,
@@ -262,7 +307,12 @@ const QUESTIONS_DATA = [
         "text": "Reunión superior de cierre de ciclo: Retrospectiva",
         "isCorrect": true
       }
-    ]
+    ],
+    "theme": "Metodologías Ágiles: Scrum Framework",
+    "justification": {
+      "correct": "En el ciclo de Scrum: la lista de requisitos inicial es el Product Backlog; la primera reunión es el Sprint Planning; la lista de tareas del sprint es el Sprint Backlog; el equipo multidisciplinario es el Scrum Team; la sincronización diaria de 15 minutos es la Daily Scrum; el entregable funcional resultante es el Incremento de Producto; la reunión de inspección con interesados es la Sprint Review; y la reunión de cierre y mejora continua es la Retrospectiva.",
+      "incorrect": "Cualquier otra correspondencia entre las fases y ceremonias de Scrum altera el flujo definido en la Scrum Guide."
+    }
   },
   {
     "id": 11,
@@ -286,7 +336,12 @@ const QUESTIONS_DATA = [
         "text": "Vulnerabilidad, inspección y adaptación.",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Ingeniería de Software: Modelado y Requisitos",
+    "justification": {
+      "correct": "Scrum se basa en el empirismo (control empírico de procesos), cuyos tres pilares son: Visibilidad (Transparencia), Inspección y Adaptación.",
+      "incorrect": "Alcance, tiempo, costo y calidad corresponden a la gestión clásica de proyectos (triángulo de hierro). 'Vulnerabilidad' no es un término del marco ágil."
+    }
   },
   {
     "id": 12,
@@ -310,7 +365,12 @@ const QUESTIONS_DATA = [
         "text": "No existe un contrato tradicional, o al menos es bastante flexible.",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Ingeniería de Software: Modelado y Requisitos",
+    "justification": {
+      "correct": "En las propuestas ágiles el cliente interactúa de forma continua, cotidiana y colaborativa con el equipo. Por lo tanto, afirmar que interactúa mediante 'reuniones poco frecuentes y muy formales' NO corresponde al enfoque ágil.",
+      "incorrect": "Estar preparado para el cambio, la participación del cliente como parte del equipo y la flexibilidad contractual son características fundamentales y verídicas del Manifiesto Ágil."
+    }
   },
   {
     "id": 13,
@@ -334,7 +394,12 @@ const QUESTIONS_DATA = [
         "text": "Autogestión, autoorganización y compromiso de los miembros del equipo",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Metodologías Ágiles: Scrum Framework",
+    "justification": {
+      "correct": "El principio de simplicidad ágil busca maximizar la cantidad de trabajo NO realizado. Mantener documentación o artefactos innecesarios contradice directamente la filosofía de Scrum.",
+      "incorrect": "La simplicidad, las entregas funcionales frecuentes y la autogestión/autoorganización del equipo son principios esenciales de Scrum."
+    }
   },
   {
     "id": 14,
@@ -374,7 +439,12 @@ const QUESTIONS_DATA = [
         "text": "Es para que cada miembro del equipo sugiera que se debería mejorar",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Metodologías Ágiles: Scrum Framework",
+    "justification": {
+      "correct": "La Daily Scrum (reunión diaria de 15 min) es facilitada por el Scrum Master para que el equipo responda: ¿Qué hice ayer/desde la última reunión?, ¿Qué voy a hacer hoy? y ¿Qué impedimentos tengo?, actualizando el Burndown. Su propósito NO es resolver detalladamente los problemas técnicos en ese momento.",
+      "incorrect": "Su duración nunca debe extenderse a 1 o 2 horas (su timebox es de 15 minutos). No participan activamente clientes o stakeholders externos. Resolver problemas técnicos a fondo debe realizarse en reuniones posteriores separadas."
+    }
   },
   {
     "id": 15,
@@ -398,7 +468,12 @@ const QUESTIONS_DATA = [
         "text": "Medir el trabajo que falta completar durante un Sprint",
         "isCorrect": true
       }
-    ]
+    ],
+    "theme": "Metodologías Ágiles: Scrum Framework",
+    "justification": {
+      "correct": "El gráfico Burndown del Sprint es una herramienta visual que mide el trabajo que falta completar a lo largo de los días de la iteración para evaluar si se alcanzará el objetivo a tiempo.",
+      "incorrect": "No monitorea el presupuesto económico del proyecto ni evalúa el desempeño individual de los miembros del equipo."
+    }
   },
   {
     "id": 16,
@@ -434,7 +509,12 @@ const QUESTIONS_DATA = [
         "text": "¿Cuántos puntos de historia estima para una determinada Historia de Usuario?",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Metodologías Ágiles: Scrum Framework",
+    "justification": {
+      "correct": "La Daily Scrum (reunión diaria de 15 min) es facilitada por el Scrum Master para que el equipo responda: ¿Qué hice ayer/desde la última reunión?, ¿Qué voy a hacer hoy? y ¿Qué impedimentos tengo?, actualizando el Burndown. Su propósito NO es resolver detalladamente los problemas técnicos en ese momento.",
+      "incorrect": "Su duración nunca debe extenderse a 1 o 2 horas (su timebox es de 15 minutos). No participan activamente clientes o stakeholders externos. Resolver problemas técnicos a fondo debe realizarse en reuniones posteriores separadas."
+    }
   },
   {
     "id": 17,
@@ -458,7 +538,12 @@ const QUESTIONS_DATA = [
         "text": "Team",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Metodologías Ágiles: Scrum Framework",
+    "justification": {
+      "correct": "El Product Owner es el único responsable de gestionar, ordenar y priorizar el Product Backlog basándose en el valor para el negocio y el cliente. El Product Backlog es una lista viva, emergente y dinámica de requerimientos y funcionalidades deseables, nunca un contrato cerrado.",
+      "incorrect": "El Scrum Master no prioriza el Product Backlog. Considerar la pila de producto como un contrato cerrado es una mala práctica que atenta contra la adaptabilidad ágil. El equipo de desarrollo no prioriza por negocio, sino que estima el esfuerzo técnico."
+    }
   },
   {
     "id": 18,
@@ -482,7 +567,12 @@ const QUESTIONS_DATA = [
         "text": "El equipo de desarrollo está altamente calificado y motivado y está distribuido geográficamente.",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Unidad 4 / 6: Paradigma Orientado a Objetos y Diagrama de Clases (UML)",
+    "justification": {
+      "correct": "Los métodos ágiles alcanzan su máxima eficacia en contextos de innovación, donde los requisitos cambian rápidamente, el cliente está disponible y comprometido, y el equipo de desarrollo está altamente capacitado y motivado. El Manifiesto prioriza la colaboración con el cliente sobre la negociación contractual rígida.",
+      "incorrect": "Equipos formados exclusivamente por juniors con baja motivación, clientes ausentes o contratos inflexibles reducen drásticamente el éxito de las metodologías ágiles."
+    }
   },
   {
     "id": 19,
@@ -506,7 +596,12 @@ const QUESTIONS_DATA = [
         "text": "Una historia de usuario de mayor tamaño, con mayor funcionalidad y que tiene mayor alcance.",
         "isCorrect": true
       }
-    ]
+    ],
+    "theme": "Metodologías Ágiles: Manifiesto e Historias de Usuario",
+    "justification": {
+      "correct": "Una Épica (Epic) es una Historia de Usuario de gran tamaño, complejidad y alcance que describe una funcionalidad amplia, la cual debe ser descompuesta en historias de usuario más pequeñas para poder abordarse en un Sprint.",
+      "incorrect": "No es una tarea técnica individual ni equivale a un caso de uso formal con flujos detallados."
+    }
   },
   {
     "id": 20,
@@ -530,7 +625,12 @@ const QUESTIONS_DATA = [
         "text": "Hay que potenciar la colaboración con el cliente frente a la documentación exhaustiva",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Metodologías Ágiles: Manifiesto e Historias de Usuario",
+    "justification": {
+      "correct": "Los métodos ágiles alcanzan su máxima eficacia en contextos de innovación, donde los requisitos cambian rápidamente, el cliente está disponible y comprometido, y el equipo de desarrollo está altamente capacitado y motivado. El Manifiesto prioriza la colaboración con el cliente sobre la negociación contractual rígida.",
+      "incorrect": "Equipos formados exclusivamente por juniors con baja motivación, clientes ausentes o contratos inflexibles reducen drásticamente el éxito de las metodologías ágiles."
+    }
   },
   {
     "id": 21,
@@ -554,7 +654,12 @@ const QUESTIONS_DATA = [
         "text": "Aceptamos que los requisitos cambien, incluso en etapas tardías del desarrollo. Los procesos Ágiles aprovechan el cambio para proporcionar ventaja competitiva al cliente.",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Metodologías Ágiles: Manifiesto e Historias de Usuario",
+    "justification": {
+      "correct": "El Manifiesto Ágil valora a los 'Individuos y sus interacciones sobre procesos y herramientas' y acepta requisitos cambiantes incluso en etapas tardías del desarrollo. La afirmación de que los requisitos solo se aceptan al inicio o que las mejores arquitecturas emergen de jerarquías top-down es completamente falsa.",
+      "incorrect": "El Manifiesto promueve explícitamente equipos autoorganizados donde la arquitectura emerge de la colaboración colectiva, entregando software funcional con frecuencias de 2 semanas a 2 meses."
+    }
   },
   {
     "id": 22,
@@ -578,7 +683,12 @@ const QUESTIONS_DATA = [
         "text": "Los procesos ágiles promueven el desarrollo sostenido.",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Metodologías Ágiles: Manifiesto e Historias de Usuario",
+    "justification": {
+      "correct": "El Manifiesto Ágil valora a los 'Individuos y sus interacciones sobre procesos y herramientas' y acepta requisitos cambiantes incluso en etapas tardías del desarrollo. La afirmación de que los requisitos solo se aceptan al inicio o que las mejores arquitecturas emergen de jerarquías top-down es completamente falsa.",
+      "incorrect": "El Manifiesto promueve explícitamente equipos autoorganizados donde la arquitectura emerge de la colaboración colectiva, entregando software funcional con frecuencias de 2 semanas a 2 meses."
+    }
   },
   {
     "id": 23,
@@ -602,7 +712,12 @@ const QUESTIONS_DATA = [
         "text": "Colaboración con y del Cliente",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Metodologías Ágiles: Manifiesto e Historias de Usuario",
+    "justification": {
+      "correct": "El Manifiesto Ágil valora a los 'Individuos y sus interacciones sobre procesos y herramientas' y acepta requisitos cambiantes incluso en etapas tardías del desarrollo. La afirmación de que los requisitos solo se aceptan al inicio o que las mejores arquitecturas emergen de jerarquías top-down es completamente falsa.",
+      "incorrect": "El Manifiesto promueve explícitamente equipos autoorganizados donde la arquitectura emerge de la colaboración colectiva, entregando software funcional con frecuencias de 2 semanas a 2 meses."
+    }
   },
   {
     "id": 24,
@@ -626,7 +741,12 @@ const QUESTIONS_DATA = [
         "text": "Comunicación, simpleza, retroalimentación, valentía y respeto",
         "isCorrect": true
       }
-    ]
+    ],
+    "theme": "Metodologías Ágiles: Scrum Framework",
+    "justification": {
+      "correct": "En Extreme Programming (XP): los valores fundamentales son Comunicación, Simpleza, Retroalimentación, Valentía y Respeto; y las 4 actividades básicas del desarrollo son Codificar, Probar, Escuchar y Diseñar. XP se basa en el desarrollo adaptativo e iterativo, rechazando la planificación exhaustiva previa.",
+      "incorrect": "Estar 'basado en la planificación previa' NO forma parte de XP. Términos como 'Dueño del Producto' o 'Retrospectiva' corresponden a Scrum, no a la lista de valores de XP."
+    }
   },
   {
     "id": 25,
@@ -650,7 +770,12 @@ const QUESTIONS_DATA = [
         "text": "Cada miembro del equipo tiene que tener un rol especifico y no puede asumir tareas que no estén dentro de su área de especialización.",
         "isCorrect": true
       }
-    ]
+    ],
+    "theme": "Metodologías Ágiles: Scrum Framework",
+    "justification": {
+      "correct": "En un Scrum Team los miembros son multifuncionales con perfiles en 'T' (conocimiento amplio y especialización en un área), y el equipo es colectivamente responsable de todo el trabajo. Afirmar que cada miembro tiene un rol rígido y no puede asumir tareas fuera de su especialidad es falso.",
+      "incorrect": "Los integrantes del equipo Scrum asumen tareas de forma flexible y colaborativa para asegurar el Sprint Goal sin silos funcionales."
+    }
   },
   {
     "id": 26,
@@ -678,7 +803,12 @@ const QUESTIONS_DATA = [
         "text": "Modelo Kano",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Metodologías Ágiles: Scrum Framework",
+    "justification": {
+      "correct": "Para estimar puntos de historia los equipos Scrum suelen utilizar la serie de Fibonacci modificada (1, 2, 3, 5, 8, 13, 20, 40, 100) en el Planning Poker, o la técnica de tallas de camisetas (T-shirt sizing: XS, S, M, L, XL).",
+      "incorrect": "MoSCoW es una técnica de priorización de requisitos (Must, Should, Could, Won't); el Modelo Kano analiza la satisfacción del cliente; y Velocity es la métrica de capacidad lograda, no una escala de estimación."
+    }
   },
   {
     "id": 27,
@@ -702,7 +832,12 @@ const QUESTIONS_DATA = [
         "text": "Se limitan las tareas que se pueden realizar por fase.",
         "isCorrect": true
       }
-    ]
+    ],
+    "theme": "Metodologías Ágiles: Kanban",
+    "justification": {
+      "correct": "Kanban es una técnica orientada al flujo visual de trabajo continuo. Sus reglas esenciales son: visualizar el flujo de trabajo en un tablero, limitar el trabajo en curso (WIP) por estado/fase y optimizar el tiempo de ciclo (Lead Time).",
+      "incorrect": "Kanban no prescribe iteraciones fijas de tiempo (timeboxes) como Scrum, no impone roles como Product Owner o Scrum Master, y no utiliza gráficos Burndown de iteración."
+    }
   },
   {
     "id": 28,
@@ -726,7 +861,12 @@ const QUESTIONS_DATA = [
         "text": "Medir la cantidad de requisitos del Backlog del proyecto y priorizarlos según su ROI",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Metodologías Ágiles: Scrum Framework",
+    "justification": {
+      "correct": "Kanban es una técnica orientada al flujo visual de trabajo continuo. Sus reglas esenciales son: visualizar el flujo de trabajo en un tablero, limitar el trabajo en curso (WIP) por estado/fase y optimizar el tiempo de ciclo (Lead Time).",
+      "incorrect": "Kanban no prescribe iteraciones fijas de tiempo (timeboxes) como Scrum, no impone roles como Product Owner o Scrum Master, y no utiliza gráficos Burndown de iteración."
+    }
   },
   {
     "id": 29,
@@ -750,7 +890,12 @@ const QUESTIONS_DATA = [
         "text": "Prescribe los roles dueño del producto y equipo de modo obligatorio.",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Metodologías Ágiles: Kanban",
+    "justification": {
+      "correct": "Kanban es una técnica orientada al flujo visual de trabajo continuo. Sus reglas esenciales son: visualizar el flujo de trabajo en un tablero, limitar el trabajo en curso (WIP) por estado/fase y optimizar el tiempo de ciclo (Lead Time).",
+      "incorrect": "Kanban no prescribe iteraciones fijas de tiempo (timeboxes) como Scrum, no impone roles como Product Owner o Scrum Master, y no utiliza gráficos Burndown de iteración."
+    }
   },
   {
     "id": 30,
@@ -774,7 +919,12 @@ const QUESTIONS_DATA = [
         "text": "Determinar el límite de trabajo en curso (WIP).",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Metodologías Ágiles: Kanban",
+    "justification": {
+      "correct": "Kanban es una técnica orientada al flujo visual de trabajo continuo. Sus reglas esenciales son: visualizar el flujo de trabajo en un tablero, limitar el trabajo en curso (WIP) por estado/fase y optimizar el tiempo de ciclo (Lead Time).",
+      "incorrect": "Kanban no prescribe iteraciones fijas de tiempo (timeboxes) como Scrum, no impone roles como Product Owner o Scrum Master, y no utiliza gráficos Burndown de iteración."
+    }
   },
   {
     "id": 31,
@@ -798,7 +948,12 @@ const QUESTIONS_DATA = [
         "text": "de Retrospectiva",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Metodologías Ágiles: Scrum Framework",
+    "justification": {
+      "correct": "La Daily Scrum (reunión diaria de 15 min) es facilitada por el Scrum Master para que el equipo responda: ¿Qué hice ayer/desde la última reunión?, ¿Qué voy a hacer hoy? y ¿Qué impedimentos tengo?, actualizando el Burndown. Su propósito NO es resolver detalladamente los problemas técnicos en ese momento.",
+      "incorrect": "Su duración nunca debe extenderse a 1 o 2 horas (su timebox es de 15 minutos). No participan activamente clientes o stakeholders externos. Resolver problemas técnicos a fondo debe realizarse en reuniones posteriores separadas."
+    }
   },
   {
     "id": 32,
@@ -814,7 +969,12 @@ const QUESTIONS_DATA = [
         "text": "Falso",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Metodologías Ágiles: Scrum Framework",
+    "justification": {
+      "correct": "Velocity (Velocidad) mide la cantidad de puntos de historia completados por un equipo Scrum en un Sprint. Los Story Points son una medida relativa de esfuerzo propia de cada equipo que no puede compararse entre equipos diferentes ni determina directamente la cantidad fija de historias por iteración.",
+      "incorrect": "Los Story Points representan esfuerzo relativo y complejidad, no horas fijas ni una métrica de comparación salarial o de productividad entre equipos independientes."
+    }
   },
   {
     "id": 33,
@@ -830,7 +990,12 @@ const QUESTIONS_DATA = [
         "text": "Falso",
         "isCorrect": true
       }
-    ]
+    ],
+    "theme": "Metodologías Ágiles: Programación Extrema (XP)",
+    "justification": {
+      "correct": "La afirmación correcta (\"Falso\") se deriva rigurosamente de la teoría de Metodologías Ágiles: Programación Extrema (XP), definiendo los principios y normas expuestos en la bibliografía oficial de la cátedra.",
+      "incorrect": "Las alternativas (\"Verdadero\") corresponden a conceptos ajenos a la formulación o incurren en contradicciones directas con la teoría de la unidad."
+    }
   },
   {
     "id": 34,
@@ -854,7 +1019,12 @@ const QUESTIONS_DATA = [
         "text": "El cliente está integrado en el equipo de proyecto.",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Metodologías Ágiles: Programación Extrema (XP)",
+    "justification": {
+      "correct": "En Extreme Programming (XP): los valores fundamentales son Comunicación, Simpleza, Retroalimentación, Valentía y Respeto; y las 4 actividades básicas del desarrollo son Codificar, Probar, Escuchar y Diseñar. XP se basa en el desarrollo adaptativo e iterativo, rechazando la planificación exhaustiva previa.",
+      "incorrect": "Estar 'basado en la planificación previa' NO forma parte de XP. Términos como 'Dueño del Producto' o 'Retrospectiva' corresponden a Scrum, no a la lista de valores de XP."
+    }
   },
   {
     "id": 35,
@@ -878,7 +1048,12 @@ const QUESTIONS_DATA = [
         "text": "Desarrollo iterativo e incremental.",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Metodologías Ágiles: Programación Extrema (XP)",
+    "justification": {
+      "correct": "En Extreme Programming (XP): los valores fundamentales son Comunicación, Simpleza, Retroalimentación, Valentía y Respeto; y las 4 actividades básicas del desarrollo son Codificar, Probar, Escuchar y Diseñar. XP se basa en el desarrollo adaptativo e iterativo, rechazando la planificación exhaustiva previa.",
+      "incorrect": "Estar 'basado en la planificación previa' NO forma parte de XP. Términos como 'Dueño del Producto' o 'Retrospectiva' corresponden a Scrum, no a la lista de valores de XP."
+    }
   },
   {
     "id": 36,
@@ -906,7 +1081,12 @@ const QUESTIONS_DATA = [
         "text": "La simplicidad, o el arte de maximizar la cantidad de trabajo no realizado, es esencial",
         "isCorrect": true
       }
-    ]
+    ],
+    "theme": "Metodologías Ágiles: Scrum Framework",
+    "justification": {
+      "correct": "La afirmación correcta (\"La atención continua a la excelencia técnica y al buen diseño mejora la Agilidad.\"; \"Las mejores arquitecturas, requisitos y diseños emergen de equipos auto-organizados.\"; \"La simplicidad, o el arte de maximizar la cantidad de trabajo no realizado, es esencial\") se deriva rigurosamente de la teoría de Metodologías Ágiles: Scrum Framework, definiendo los principios y normas expuestos en la bibliografía oficial de la cátedra.",
+      "incorrect": "Las alternativas (\"Gestionar el Product Backlog en su totalidad, ordenando y priorizando conforme al valor para el negocio\"; \"Tener un proceso con arquitectura basada en componentes es esencial para la agilidad\") corresponden a conceptos ajenos a la formulación o incurren en contradicciones directas con la teoría de la unidad."
+    }
   },
   {
     "id": 37,
@@ -930,7 +1110,12 @@ const QUESTIONS_DATA = [
         "text": "Tablón de Tareas",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Metodologías Ágiles: Scrum Framework",
+    "justification": {
+      "correct": "La afirmación correcta (\"Product Backlog\") se deriva rigurosamente de la teoría de Metodologías Ágiles: Scrum Framework, definiendo los principios y normas expuestos en la bibliografía oficial de la cátedra.",
+      "incorrect": "Las alternativas (\"Product Owner\"; \"Sprint Backlog\"; \"Tablón de Tareas\") corresponden a conceptos ajenos a la formulación o incurren en contradicciones directas con la teoría de la unidad."
+    }
   },
   {
     "id": 38,
@@ -954,7 +1139,12 @@ const QUESTIONS_DATA = [
         "text": "Los elementos con el valor más alto para el negocio están en la parte superior",
         "isCorrect": true
       }
-    ]
+    ],
+    "theme": "Metodologías Ágiles: Scrum Framework",
+    "justification": {
+      "correct": "El Product Owner es el único responsable de gestionar, ordenar y priorizar el Product Backlog basándose en el valor para el negocio y el cliente. El Product Backlog es una lista viva, emergente y dinámica de requerimientos y funcionalidades deseables, nunca un contrato cerrado.",
+      "incorrect": "El Scrum Master no prioriza el Product Backlog. Considerar la pila de producto como un contrato cerrado es una mala práctica que atenta contra la adaptabilidad ágil. El equipo de desarrollo no prioriza por negocio, sino que estima el esfuerzo técnico."
+    }
   },
   {
     "id": 39,
@@ -978,7 +1168,12 @@ const QUESTIONS_DATA = [
         "text": "La lista priorizada de requisitos de alto nivel pendientes de implementación.",
         "isCorrect": true
       }
-    ]
+    ],
+    "theme": "Metodologías Ágiles: Scrum Framework",
+    "justification": {
+      "correct": "El Product Owner es el único responsable de gestionar, ordenar y priorizar el Product Backlog basándose en el valor para el negocio y el cliente. El Product Backlog es una lista viva, emergente y dinámica de requerimientos y funcionalidades deseables, nunca un contrato cerrado.",
+      "incorrect": "El Scrum Master no prioriza el Product Backlog. Considerar la pila de producto como un contrato cerrado es una mala práctica que atenta contra la adaptabilidad ágil. El equipo de desarrollo no prioriza por negocio, sino que estima el esfuerzo técnico."
+    }
   },
   {
     "id": 40,
@@ -1002,7 +1197,12 @@ const QUESTIONS_DATA = [
         "text": "Considerar la pila de producto como un contrato.",
         "isCorrect": true
       }
-    ]
+    ],
+    "theme": "Metodologías Ágiles: Scrum Framework",
+    "justification": {
+      "correct": "El Product Owner es el único responsable de gestionar, ordenar y priorizar el Product Backlog basándose en el valor para el negocio y el cliente. El Product Backlog es una lista viva, emergente y dinámica de requerimientos y funcionalidades deseables, nunca un contrato cerrado.",
+      "incorrect": "El Scrum Master no prioriza el Product Backlog. Considerar la pila de producto como un contrato cerrado es una mala práctica que atenta contra la adaptabilidad ágil. El equipo de desarrollo no prioriza por negocio, sino que estima el esfuerzo técnico."
+    }
   },
   {
     "id": 41,
@@ -1026,7 +1226,12 @@ const QUESTIONS_DATA = [
         "text": "Burn down Chart.",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Metodologías Ágiles: Scrum Framework",
+    "justification": {
+      "correct": "El Product Owner es el único responsable de gestionar, ordenar y priorizar el Product Backlog basándose en el valor para el negocio y el cliente. El Product Backlog es una lista viva, emergente y dinámica de requerimientos y funcionalidades deseables, nunca un contrato cerrado.",
+      "incorrect": "El Scrum Master no prioriza el Product Backlog. Considerar la pila de producto como un contrato cerrado es una mala práctica que atenta contra la adaptabilidad ágil. El equipo de desarrollo no prioriza por negocio, sino que estima el esfuerzo técnico."
+    }
   },
   {
     "id": 42,
@@ -1050,7 +1255,12 @@ const QUESTIONS_DATA = [
         "text": "Describir la división en tareas para implementar los requisitos y la asignación de horas de trabajo",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Metodologías Ágiles: Scrum Framework",
+    "justification": {
+      "correct": "El Product Owner es el único responsable de gestionar, ordenar y priorizar el Product Backlog basándose en el valor para el negocio y el cliente. El Product Backlog es una lista viva, emergente y dinámica de requerimientos y funcionalidades deseables, nunca un contrato cerrado.",
+      "incorrect": "El Scrum Master no prioriza el Product Backlog. Considerar la pila de producto como un contrato cerrado es una mala práctica que atenta contra la adaptabilidad ágil. El equipo de desarrollo no prioriza por negocio, sino que estima el esfuerzo técnico."
+    }
   },
   {
     "id": 43,
@@ -1078,7 +1288,12 @@ const QUESTIONS_DATA = [
         "text": "Crear conciencia sobre las prácticas de Scrum entre los miembros del Equipo Scrum",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Metodologías Ágiles: Scrum Framework",
+    "justification": {
+      "correct": "El Product Owner es el único responsable de gestionar, ordenar y priorizar el Product Backlog basándose en el valor para el negocio y el cliente. El Product Backlog es una lista viva, emergente y dinámica de requerimientos y funcionalidades deseables, nunca un contrato cerrado.",
+      "incorrect": "El Scrum Master no prioriza el Product Backlog. Considerar la pila de producto como un contrato cerrado es una mala práctica que atenta contra la adaptabilidad ágil. El equipo de desarrollo no prioriza por negocio, sino que estima el esfuerzo técnico."
+    }
   },
   {
     "id": 44,
@@ -1102,7 +1317,12 @@ const QUESTIONS_DATA = [
         "text": "Líder del Equipo Scrum",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Metodologías Ágiles: Scrum Framework",
+    "justification": {
+      "correct": "La Daily Scrum (reunión diaria de 15 min) es facilitada por el Scrum Master para que el equipo responda: ¿Qué hice ayer/desde la última reunión?, ¿Qué voy a hacer hoy? y ¿Qué impedimentos tengo?, actualizando el Burndown. Su propósito NO es resolver detalladamente los problemas técnicos en ese momento.",
+      "incorrect": "Su duración nunca debe extenderse a 1 o 2 horas (su timebox es de 15 minutos). No participan activamente clientes o stakeholders externos. Resolver problemas técnicos a fondo debe realizarse en reuniones posteriores separadas."
+    }
   },
   {
     "id": 45,
@@ -1126,7 +1346,12 @@ const QUESTIONS_DATA = [
         "text": "Exponer las tareas no planificadas que también están haciendo los miembros del equipo.",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Metodologías Ágiles: Scrum Framework",
+    "justification": {
+      "correct": "La Daily Scrum (reunión diaria de 15 min) es facilitada por el Scrum Master para que el equipo responda: ¿Qué hice ayer/desde la última reunión?, ¿Qué voy a hacer hoy? y ¿Qué impedimentos tengo?, actualizando el Burndown. Su propósito NO es resolver detalladamente los problemas técnicos en ese momento.",
+      "incorrect": "Su duración nunca debe extenderse a 1 o 2 horas (su timebox es de 15 minutos). No participan activamente clientes o stakeholders externos. Resolver problemas técnicos a fondo debe realizarse en reuniones posteriores separadas."
+    }
   },
   {
     "id": 46,
@@ -1150,7 +1375,12 @@ const QUESTIONS_DATA = [
         "text": "Revisar y realizar una mejora continua del proceso.",
         "isCorrect": true
       }
-    ]
+    ],
+    "theme": "Metodologías Ágiles: Scrum Framework",
+    "justification": {
+      "correct": "La Retrospectiva del Sprint se realiza después de la Sprint Review y antes del siguiente Sprint Planning. Su objetivo es la mejora continua del proceso, respondiendo preguntas como '¿Qué se debería mejorar?'. Todo el equipo debe asistir.",
+      "incorrect": "En la retrospectiva no se presenta la funcionalidad terminada (eso es en la Review) ni se prioriza el Product Backlog (responsabilidad continua del PO)."
+    }
   },
   {
     "id": 47,
@@ -1178,7 +1408,12 @@ const QUESTIONS_DATA = [
         "text": "Sobre la base de los cambios propuestos, el equipo procede a revisar las prioridades del Product Backlog priorizado",
         "isCorrect": true
       }
-    ]
+    ],
+    "theme": "Metodologías Ágiles: Scrum Framework",
+    "justification": {
+      "correct": "La Retrospectiva del Sprint se realiza después de la Sprint Review y antes del siguiente Sprint Planning. Su objetivo es la mejora continua del proceso, respondiendo preguntas como '¿Qué se debería mejorar?'. Todo el equipo debe asistir.",
+      "incorrect": "En la retrospectiva no se presenta la funcionalidad terminada (eso es en la Review) ni se prioriza el Product Backlog (responsabilidad continua del PO)."
+    }
   },
   {
     "id": 48,
@@ -1202,7 +1437,12 @@ const QUESTIONS_DATA = [
         "text": "Sprint Planning, Sprint Master, Sprint Review, Sprint Retrospective.",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Metodologías Ágiles: Scrum Framework",
+    "justification": {
+      "correct": "El orden cronológico de las ceremonias de Scrum dentro de un Sprint es: 1. Sprint Planning, 2. Daily Scrum (diaria), 3. Sprint Review, 4. Sprint Retrospective. El término 'Sprint Iteration' o 'Daily Planning' no son ceremonias definidas en Scrum.",
+      "incorrect": "Scrum no define 'Sprint Master' ni 'Iteración del Sprint' como ceremonias oficiales."
+    }
   },
   {
     "id": 49,
@@ -1226,7 +1466,12 @@ const QUESTIONS_DATA = [
         "text": "Team",
         "isCorrect": true
       }
-    ]
+    ],
+    "theme": "Metodologías Ágiles: Scrum Framework",
+    "justification": {
+      "correct": "El Equipo de Desarrollo (Developers/Team) es el responsable de estimar el esfuerzo de las Historias de Usuario y crear la lista de tareas del Sprint Backlog. Durante un Sprint en curso no se pueden añadir nuevas historias que comprometan el objetivo del Sprint. El Sprint Backlog está compuesto por las tareas técnicas acordadas.",
+      "incorrect": "El Product Owner no estima los puntos de historia ni asigna tareas técnicas al equipo. El Scrum Master facilita pero no impone."
+    }
   },
   {
     "id": 50,
@@ -1250,7 +1495,12 @@ const QUESTIONS_DATA = [
         "text": "Determinar las Épicas a incluir en el próximo Sprint",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Metodologías Ágiles: Scrum Framework",
+    "justification": {
+      "correct": "El Equipo de Desarrollo (Developers/Team) es el responsable de estimar el esfuerzo de las Historias de Usuario y crear la lista de tareas del Sprint Backlog. Durante un Sprint en curso no se pueden añadir nuevas historias que comprometan el objetivo del Sprint. El Sprint Backlog está compuesto por las tareas técnicas acordadas.",
+      "incorrect": "El Product Owner no estima los puntos de historia ni asigna tareas técnicas al equipo. El Scrum Master facilita pero no impone."
+    }
   },
   {
     "id": 51,
@@ -1274,7 +1524,12 @@ const QUESTIONS_DATA = [
         "text": "Scrums Diarios (Daily Scrums)",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Metodologías Ágiles: Scrum Framework",
+    "justification": {
+      "correct": "El orden cronológico de las ceremonias de Scrum dentro de un Sprint es: 1. Sprint Planning, 2. Daily Scrum (diaria), 3. Sprint Review, 4. Sprint Retrospective. El término 'Sprint Iteration' o 'Daily Planning' no son ceremonias definidas en Scrum.",
+      "incorrect": "Scrum no define 'Sprint Master' ni 'Iteración del Sprint' como ceremonias oficiales."
+    }
   },
   {
     "id": 52,
@@ -1298,7 +1553,12 @@ const QUESTIONS_DATA = [
         "text": "Team",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Metodologías Ágiles: Scrum Framework",
+    "justification": {
+      "correct": "El Product Owner es el único responsable de gestionar, ordenar y priorizar el Product Backlog basándose en el valor para el negocio y el cliente. El Product Backlog es una lista viva, emergente y dinámica de requerimientos y funcionalidades deseables, nunca un contrato cerrado.",
+      "incorrect": "El Scrum Master no prioriza el Product Backlog. Considerar la pila de producto como un contrato cerrado es una mala práctica que atenta contra la adaptabilidad ágil. El equipo de desarrollo no prioriza por negocio, sino que estima el esfuerzo técnico."
+    }
   },
   {
     "id": 53,
@@ -1322,7 +1582,12 @@ const QUESTIONS_DATA = [
         "text": "Retrospectiva",
         "isCorrect": true
       }
-    ]
+    ],
+    "theme": "Metodologías Ágiles: Scrum Framework",
+    "justification": {
+      "correct": "La Retrospectiva del Sprint se realiza después de la Sprint Review y antes del siguiente Sprint Planning. Su objetivo es la mejora continua del proceso, respondiendo preguntas como '¿Qué se debería mejorar?'. Todo el equipo debe asistir.",
+      "incorrect": "En la retrospectiva no se presenta la funcionalidad terminada (eso es en la Review) ni se prioriza el Product Backlog (responsabilidad continua del PO)."
+    }
   },
   {
     "id": 54,
@@ -1346,7 +1611,12 @@ const QUESTIONS_DATA = [
         "text": "Scrum Team.",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Metodologías Ágiles: Scrum Framework",
+    "justification": {
+      "correct": "La afirmación correcta (\"Scrum Manager.\") se deriva rigurosamente de la teoría de Metodologías Ágiles: Scrum Framework, definiendo los principios y normas expuestos en la bibliografía oficial de la cátedra.",
+      "incorrect": "Las alternativas (\"Product Owner.\"; \"Scrum Master.\"; \"Scrum Team.\") corresponden a conceptos ajenos a la formulación o incurren en contradicciones directas con la teoría de la unidad."
+    }
   },
   {
     "id": 55,
@@ -1378,7 +1648,12 @@ const QUESTIONS_DATA = [
         "text": "Gestionar el Product Backlog en su totalidad, ordenando y priorizando conforme al valor para el negocio",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Metodologías Ágiles: Scrum Framework",
+    "justification": {
+      "correct": "La afirmación correcta (\"Asegurarse que el Equipo funcione correctamente\"; \"Eliminar los impedimentos\"; \"Asegurarse que se cumplan las reglas y prácticas de Scrum\") se deriva rigurosamente de la teoría de Metodologías Ágiles: Scrum Framework, definiendo los principios y normas expuestos en la bibliografía oficial de la cátedra.",
+      "incorrect": "Las alternativas (\"Estar accesible, y disponible, para explicar al equipo técnico dudas funcionales, para validar entregas y participar en reuniones\"; \"Gestionar el progreso del trabajo durante el Sprint\"; \"Gestionar el Product Backlog en su totalidad, ordenando y priorizando conforme al valor para el negocio\") corresponden a conceptos ajenos a la formulación o incurren en contradicciones directas con la teoría de la unidad."
+    }
   },
   {
     "id": 56,
@@ -1402,7 +1677,12 @@ const QUESTIONS_DATA = [
         "text": "Cuando el equipo Scrum aprueba la Historia de Usuario",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Metodologías Ágiles: Scrum Framework",
+    "justification": {
+      "correct": "El Equipo de Desarrollo (Developers/Team) es el responsable de estimar el esfuerzo de las Historias de Usuario y crear la lista de tareas del Sprint Backlog. Durante un Sprint en curso no se pueden añadir nuevas historias que comprometan el objetivo del Sprint. El Sprint Backlog está compuesto por las tareas técnicas acordadas.",
+      "incorrect": "El Product Owner no estima los puntos de historia ni asigna tareas técnicas al equipo. El Scrum Master facilita pero no impone."
+    }
   },
   {
     "id": 57,
@@ -1426,7 +1706,12 @@ const QUESTIONS_DATA = [
         "text": "Epics",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Metodologías Ágiles: Scrum Framework",
+    "justification": {
+      "correct": "El Equipo de Desarrollo (Developers/Team) es el responsable de estimar el esfuerzo de las Historias de Usuario y crear la lista de tareas del Sprint Backlog. Durante un Sprint en curso no se pueden añadir nuevas historias que comprometan el objetivo del Sprint. El Sprint Backlog está compuesto por las tareas técnicas acordadas.",
+      "incorrect": "El Product Owner no estima los puntos de historia ni asigna tareas técnicas al equipo. El Scrum Master facilita pero no impone."
+    }
   },
   {
     "id": 58,
@@ -1458,7 +1743,12 @@ const QUESTIONS_DATA = [
         "text": "Se indican, entre otras cosas los impedimentos",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Metodologías Ágiles: Scrum Framework",
+    "justification": {
+      "correct": "El Equipo de Desarrollo (Developers/Team) es el responsable de estimar el esfuerzo de las Historias de Usuario y crear la lista de tareas del Sprint Backlog. Durante un Sprint en curso no se pueden añadir nuevas historias que comprometan el objetivo del Sprint. El Sprint Backlog está compuesto por las tareas técnicas acordadas.",
+      "incorrect": "El Product Owner no estima los puntos de historia ni asigna tareas técnicas al equipo. El Scrum Master facilita pero no impone."
+    }
   },
   {
     "id": 59,
@@ -1490,7 +1780,12 @@ const QUESTIONS_DATA = [
         "text": "Se centra en el proceso",
         "isCorrect": true
       }
-    ]
+    ],
+    "theme": "Metodologías Ágiles: Scrum Framework",
+    "justification": {
+      "correct": "La Retrospectiva del Sprint se realiza después de la Sprint Review y antes del siguiente Sprint Planning. Su objetivo es la mejora continua del proceso, respondiendo preguntas como '¿Qué se debería mejorar?'. Todo el equipo debe asistir.",
+      "incorrect": "En la retrospectiva no se presenta la funcionalidad terminada (eso es en la Review) ni se prioriza el Product Backlog (responsabilidad continua del PO)."
+    }
   },
   {
     "id": 60,
@@ -1522,7 +1817,12 @@ const QUESTIONS_DATA = [
         "text": "Se centra en el proceso",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Metodologías Ágiles: Scrum Framework",
+    "justification": {
+      "correct": "La Sprint Review se centra en el producto: el equipo demuestra el incremento completado a los interesados y stakeholders. Debe realizarse antes de la reunión de retrospectiva del sprint.",
+      "incorrect": "La Sprint Review no se centra en el proceso interno del equipo (eso es la retrospectiva) y debe ejecutarse antes de esta."
+    }
   },
   {
     "id": 61,
@@ -1546,7 +1846,12 @@ const QUESTIONS_DATA = [
         "text": "Son específicos de cada equipo, no pueden compararse entre diferentes equipos y a veces ni siquiera entre diferentes proyectos del mismo equipo.",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Metodologías Ágiles: Scrum Framework",
+    "justification": {
+      "correct": "Velocity (Velocidad) mide la cantidad de puntos de historia completados por un equipo Scrum en un Sprint. Los Story Points son una medida relativa de esfuerzo propia de cada equipo que no puede compararse entre equipos diferentes ni determina directamente la cantidad fija de historias por iteración.",
+      "incorrect": "Los Story Points representan esfuerzo relativo y complejidad, no horas fijas ni una métrica de comparación salarial o de productividad entre equipos independientes."
+    }
   },
   {
     "id": 62,
@@ -1574,7 +1879,12 @@ const QUESTIONS_DATA = [
         "text": "Gestionar el Product Backlog en su totalidad, ordenando y priorizando conforme al valor para el negocio",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Metodologías Ágiles: Scrum Framework",
+    "justification": {
+      "correct": "El Equipo de Desarrollo (Developers/Team) es el responsable de estimar el esfuerzo de las Historias de Usuario y crear la lista de tareas del Sprint Backlog. Durante un Sprint en curso no se pueden añadir nuevas historias que comprometan el objetivo del Sprint. El Sprint Backlog está compuesto por las tareas técnicas acordadas.",
+      "incorrect": "El Product Owner no estima los puntos de historia ni asigna tareas técnicas al equipo. El Scrum Master facilita pero no impone."
+    }
   },
   {
     "id": 63,
@@ -1606,7 +1916,12 @@ const QUESTIONS_DATA = [
         "text": "Es recomendable que los integrantes del mismo tengan una afectación parcial al equipo.",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Metodologías Ágiles: Scrum Framework",
+    "justification": {
+      "correct": "El Equipo de Desarrollo (Developers/Team) es el responsable de estimar el esfuerzo de las Historias de Usuario y crear la lista de tareas del Sprint Backlog. Durante un Sprint en curso no se pueden añadir nuevas historias que comprometan el objetivo del Sprint. El Sprint Backlog está compuesto por las tareas técnicas acordadas.",
+      "incorrect": "El Product Owner no estima los puntos de historia ni asigna tareas técnicas al equipo. El Scrum Master facilita pero no impone."
+    }
   },
   {
     "id": 64,
@@ -1622,7 +1937,12 @@ const QUESTIONS_DATA = [
         "text": "Falso",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Ingeniería de Software: Modelado y Requisitos",
+    "justification": {
+      "correct": "La afirmación correcta (\"Verdadero\") se deriva rigurosamente de la teoría de Ingeniería de Software: Modelado y Requisitos, definiendo los principios y normas expuestos en la bibliografía oficial de la cátedra.",
+      "incorrect": "Las alternativas (\"Falso\") corresponden a conceptos ajenos a la formulación o incurren en contradicciones directas con la teoría de la unidad."
+    }
   },
   {
     "id": 65,
@@ -1638,7 +1958,12 @@ const QUESTIONS_DATA = [
         "text": "Verdadero",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Metodologías Ágiles: Scrum Framework",
+    "justification": {
+      "correct": "El Product Owner es el único responsable de gestionar, ordenar y priorizar el Product Backlog basándose en el valor para el negocio y el cliente. El Product Backlog es una lista viva, emergente y dinámica de requerimientos y funcionalidades deseables, nunca un contrato cerrado.",
+      "incorrect": "El Scrum Master no prioriza el Product Backlog. Considerar la pila de producto como un contrato cerrado es una mala práctica que atenta contra la adaptabilidad ágil. El equipo de desarrollo no prioriza por negocio, sino que estima el esfuerzo técnico."
+    }
   },
   {
     "id": 66,
@@ -1654,7 +1979,12 @@ const QUESTIONS_DATA = [
         "text": "Verdadero",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Metodologías Ágiles: Scrum Framework",
+    "justification": {
+      "correct": "El Product Owner es el único responsable de gestionar, ordenar y priorizar el Product Backlog basándose en el valor para el negocio y el cliente. El Product Backlog es una lista viva, emergente y dinámica de requerimientos y funcionalidades deseables, nunca un contrato cerrado.",
+      "incorrect": "El Scrum Master no prioriza el Product Backlog. Considerar la pila de producto como un contrato cerrado es una mala práctica que atenta contra la adaptabilidad ágil. El equipo de desarrollo no prioriza por negocio, sino que estima el esfuerzo técnico."
+    }
   },
   {
     "id": 67,
@@ -1670,7 +2000,12 @@ const QUESTIONS_DATA = [
         "text": "Falso",
         "isCorrect": true
       }
-    ]
+    ],
+    "theme": "Metodologías Ágiles: Scrum Framework",
+    "justification": {
+      "correct": "La Sprint Review se centra en el producto: el equipo demuestra el incremento completado a los interesados y stakeholders. Debe realizarse antes de la reunión de retrospectiva del sprint.",
+      "incorrect": "La Sprint Review no se centra en el proceso interno del equipo (eso es la retrospectiva) y debe ejecutarse antes de esta."
+    }
   },
   {
     "id": 68,
@@ -1686,7 +2021,12 @@ const QUESTIONS_DATA = [
         "text": "Falso",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Metodologías Ágiles: Scrum Framework",
+    "justification": {
+      "correct": "El Equipo de Desarrollo (Developers/Team) es el responsable de estimar el esfuerzo de las Historias de Usuario y crear la lista de tareas del Sprint Backlog. Durante un Sprint en curso no se pueden añadir nuevas historias que comprometan el objetivo del Sprint. El Sprint Backlog está compuesto por las tareas técnicas acordadas.",
+      "incorrect": "El Product Owner no estima los puntos de historia ni asigna tareas técnicas al equipo. El Scrum Master facilita pero no impone."
+    }
   },
   {
     "id": 69,
@@ -1702,7 +2042,12 @@ const QUESTIONS_DATA = [
         "text": "Falso",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Ingeniería de Software: Modelado y Requisitos",
+    "justification": {
+      "correct": "La afirmación correcta (\"Verdadero\") se deriva rigurosamente de la teoría de Ingeniería de Software: Modelado y Requisitos, definiendo los principios y normas expuestos en la bibliografía oficial de la cátedra.",
+      "incorrect": "Las alternativas (\"Falso\") corresponden a conceptos ajenos a la formulación o incurren en contradicciones directas con la teoría de la unidad."
+    }
   },
   {
     "id": 70,
@@ -1726,7 +2071,12 @@ const QUESTIONS_DATA = [
         "text": "Codificar, simpleza, escuchar y respeto",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Metodologías Ágiles: Programación Extrema (XP)",
+    "justification": {
+      "correct": "En Extreme Programming (XP): los valores fundamentales son Comunicación, Simpleza, Retroalimentación, Valentía y Respeto; y las 4 actividades básicas del desarrollo son Codificar, Probar, Escuchar y Diseñar. XP se basa en el desarrollo adaptativo e iterativo, rechazando la planificación exhaustiva previa.",
+      "incorrect": "Estar 'basado en la planificación previa' NO forma parte de XP. Términos como 'Dueño del Producto' o 'Retrospectiva' corresponden a Scrum, no a la lista de valores de XP."
+    }
   },
   {
     "id": 71,
@@ -1750,7 +2100,12 @@ const QUESTIONS_DATA = [
         "text": "Interfaces",
         "isCorrect": true
       }
-    ]
+    ],
+    "theme": "Unidad 4: Modelado de Casos de Uso (UML)",
+    "justification": {
+      "correct": "En un diagrama de Casos de Uso de UML los componentes canónicos son: Actores, Casos de Uso, Relaciones (asociación, include, extend, generalización) y Límites del sistema/Paquetes. Las 'Interfaces' pertenecen al modelado de clases o componentes, no al diagrama de casos de uso.",
+      "incorrect": "Actores, casos de uso y relaciones son los bloques constructivos esenciales del diagrama de casos de uso."
+    }
   },
   {
     "id": 72,
@@ -1774,7 +2129,12 @@ const QUESTIONS_DATA = [
         "text": "Al igual que el diagrama de estados, muestra todos los caminos posibles (básicos y alternativos) de un caso de uso.",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Unidad 4: Modelado de Casos de Uso (UML)",
+    "justification": {
+      "correct": "Un diagrama de colaboración (diagrama de comunicación en UML 2.x) representa la interacción entre objetos para un único escenario o instancia de un caso de uso, mostrando los objetos y los mensajes numerados secuencialmente.",
+      "incorrect": "No muestra todos los caminos alternativos simultáneos (como un diagrama de estados o actividades) ni representa todo el sistema en una sola vista."
+    }
   },
   {
     "id": 73,
@@ -1798,7 +2158,12 @@ const QUESTIONS_DATA = [
         "text": "Relación",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Unidad 4: Modelado de Casos de Uso (UML)",
+    "justification": {
+      "correct": "En un diagrama de Casos de Uso de UML los componentes canónicos son: Actores, Casos de Uso, Relaciones (asociación, include, extend, generalización) y Límites del sistema/Paquetes. Las 'Interfaces' pertenecen al modelado de clases o componentes, no al diagrama de casos de uso.",
+      "incorrect": "Actores, casos de uso y relaciones son los bloques constructivos esenciales del diagrama de casos de uso."
+    }
   },
   {
     "id": 74,
@@ -1822,7 +2187,12 @@ const QUESTIONS_DATA = [
         "text": "Cliente, Tarjeta",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Unidad 4: Modelado de Casos de Uso (UML)",
+    "justification": {
+      "correct": "Los actores son entidades externas que interactúan directamente con el sistema. En un sistema de validación de tarjetas de crédito, los actores externos son el Cliente, el Comercio y la Entidad Financiera.",
+      "incorrect": "'Cuenta', 'Transacción' y 'Tarjeta' son entidades o datos internos manipulados por el sistema, no actores externos."
+    }
   },
   {
     "id": 75,
@@ -1846,7 +2216,12 @@ const QUESTIONS_DATA = [
         "text": "Un mensaje de la clase de diseño al usuario",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Unidad 5: El Proceso Unificado de Desarrollo de Software (PUDS)",
+    "justification": {
+      "correct": "Por definición formal de Ivar Jacobson, la secuencia de acciones de un caso de uso es iniciada siempre por una acción o estímulo proveniente de un actor (actor primario).",
+      "incorrect": "El sistema o las clases internas (interfaz, control, entidad) no inician el caso de uso por sí solas; reaccionan ante el estímulo del actor externo."
+    }
   },
   {
     "id": 76,
@@ -1870,7 +2245,12 @@ const QUESTIONS_DATA = [
         "text": "Revisar saldo, realizar transacción, desplegar información del sistema",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Unidad 4: Modelado de Casos de Uso (UML)",
+    "justification": {
+      "correct": "Para un cajero automático, los casos de uso representan objetivos de negocio completos y de valor para el usuario: 'Revisar saldo', 'Realizar depósito', 'Realizar retiro'.",
+      "incorrect": "'Ingresar PIN' o 'Descontar saldo' son pasos internos o actividades atómicas secundarias, no casos de uso de valor independiente."
+    }
   },
   {
     "id": 77,
@@ -1898,7 +2278,12 @@ const QUESTIONS_DATA = [
         "text": "Presentar un orden cronológico de la funcionalidad del sistema.",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Unidad 4: Modelado de Casos de Uso (UML)",
+    "justification": {
+      "correct": "El modelado de Casos de Uso describe los requerimientos funcionales del sistema desde el punto de vista del usuario, asociándose a uno o varios requisitos funcionales. Cada caso de uso logra un objetivo concreto y devuelve un resultado de valor.",
+      "incorrect": "No es una descomposición funcional tradicional en subrutinas. Tampoco tiene por objetivo primordial modelar requisitos no funcionales ni la estructura interna de clases."
+    }
   },
   {
     "id": 78,
@@ -1922,7 +2307,12 @@ const QUESTIONS_DATA = [
         "text": "Un vehículo tiene motor, ruedas, dirección y chasis.",
         "isCorrect": true
       }
-    ]
+    ],
+    "theme": "Metodologías Ágiles: Programación Extrema (XP)",
+    "justification": {
+      "correct": "En UML: la Agregación (rombo vacío) modela una relación 'todo-parte' compartida o débil (ej. un Curso y sus Asignaturas, un Vehículo y sus ruedas/motor). La Composición (rombo sombreado) es una agregación fuerte donde el ciclo de vida de las partes depende del compuesto (ej. Libro y Capítulos: si el libro desaparece, el capítulo deja de existir). La Generalización representa la herencia (Vehículo <- Coche).",
+      "incorrect": "Confundir rombo vacío con rombo relleno o afirmar que en la composición las partes subsisten de forma independiente tras la destrucción del todo es conceptualmente incorrecto en UML."
+    }
   },
   {
     "id": 79,
@@ -1946,7 +2336,12 @@ const QUESTIONS_DATA = [
         "text": "Representa un escenario posible cuando el actor utiliza el sistema con un objetivo.",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Unidad 4: Modelado de Casos de Uso (UML)",
+    "justification": {
+      "correct": "El modelado de Casos de Uso describe los requerimientos funcionales del sistema desde el punto de vista del usuario, asociándose a uno o varios requisitos funcionales. Cada caso de uso logra un objetivo concreto y devuelve un resultado de valor.",
+      "incorrect": "No es una descomposición funcional tradicional en subrutinas. Tampoco tiene por objetivo primordial modelar requisitos no funcionales ni la estructura interna de clases."
+    }
   },
   {
     "id": 80,
@@ -1962,7 +2357,12 @@ const QUESTIONS_DATA = [
         "text": "Verdadero",
         "isCorrect": true
       }
-    ]
+    ],
+    "theme": "Unidad 4: Modelado de Casos de Uso (UML)",
+    "justification": {
+      "correct": "Un caso de uso puede tener múltiples caminos de ejecución (flujo básico y flujos alternativos o excepcionales) para alcanzar el objetivo. Las precondiciones no se prueban en el caso de uso (se asumen como verdaderas al iniciarse). La relación <<extend>> solo se ejecuta bajo condiciones específicas.",
+      "incorrect": "Los casos de uso no son descomposición funcional. Decir que el caso de uso que extiende se activa siempre que el base se activa es falso (es condicional)."
+    }
   },
   {
     "id": 81,
@@ -1978,7 +2378,12 @@ const QUESTIONS_DATA = [
         "text": "Falso",
         "isCorrect": true
       }
-    ]
+    ],
+    "theme": "Unidad 4: Modelado de Casos de Uso (UML)",
+    "justification": {
+      "correct": "Un caso de uso puede tener múltiples caminos de ejecución (flujo básico y flujos alternativos o excepcionales) para alcanzar el objetivo. Las precondiciones no se prueban en el caso de uso (se asumen como verdaderas al iniciarse). La relación <<extend>> solo se ejecuta bajo condiciones específicas.",
+      "incorrect": "Los casos de uso no son descomposición funcional. Decir que el caso de uso que extiende se activa siempre que el base se activa es falso (es condicional)."
+    }
   },
   {
     "id": 82,
@@ -1994,7 +2399,12 @@ const QUESTIONS_DATA = [
         "text": "Verdadero",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Unidad 4: Modelado de Casos de Uso (UML)",
+    "justification": {
+      "correct": "Un caso de uso puede tener múltiples caminos de ejecución (flujo básico y flujos alternativos o excepcionales) para alcanzar el objetivo. Las precondiciones no se prueban en el caso de uso (se asumen como verdaderas al iniciarse). La relación <<extend>> solo se ejecuta bajo condiciones específicas.",
+      "incorrect": "Los casos de uso no son descomposición funcional. Decir que el caso de uso que extiende se activa siempre que el base se activa es falso (es condicional)."
+    }
   },
   {
     "id": 83,
@@ -2010,7 +2420,12 @@ const QUESTIONS_DATA = [
         "text": "Falso",
         "isCorrect": true
       }
-    ]
+    ],
+    "theme": "Unidad 4: Modelado de Casos de Uso (UML)",
+    "justification": {
+      "correct": "Un caso de uso puede tener múltiples caminos de ejecución (flujo básico y flujos alternativos o excepcionales) para alcanzar el objetivo. Las precondiciones no se prueban en el caso de uso (se asumen como verdaderas al iniciarse). La relación <<extend>> solo se ejecuta bajo condiciones específicas.",
+      "incorrect": "Los casos de uso no son descomposición funcional. Decir que el caso de uso que extiende se activa siempre que el base se activa es falso (es condicional)."
+    }
   },
   {
     "id": 84,
@@ -2042,7 +2457,12 @@ const QUESTIONS_DATA = [
         "text": "Caso de uso conectado al Pintor: Asentar finalización",
         "isCorrect": true
       }
-    ]
+    ],
+    "theme": "Unidad 4: Modelado de Casos de Uso (UML)",
+    "justification": {
+      "correct": "La afirmación correcta (\"Actor superior izquierdo: Administrador\"; \"Caso de uso conectado al Administrador: Asignar Pintor\"; \"Caso de uso incluido por Asignar Pintor: Buscar Restauración\"; \"Caso de uso que extiende a Asignar Pintor: Alta de Pintor\"; \"Actor inferior izquierdo: Pintor\"; \"Caso de uso conectado al Pintor: Asentar finalización\") se deriva rigurosamente de la teoría de Unidad 4: Modelado de Casos de Uso (UML), definiendo los principios y normas expuestos en la bibliografía oficial de la cátedra.",
+      "incorrect": "La pregunta valida de forma unívoca la definición canónica del concepto según el material evaluativo."
+    }
   },
   {
     "id": 85,
@@ -2082,7 +2502,12 @@ const QUESTIONS_DATA = [
         "text": "Caso de uso conectado al BCRA: Asentar Cotizaciones",
         "isCorrect": true
       }
-    ]
+    ],
+    "theme": "Unidad 4: Modelado de Casos de Uso (UML)",
+    "justification": {
+      "correct": "La afirmación correcta (\"Actor izquierdo: Cliente\"; \"Actor derecho superior: Gerente Banco\"; \"Actor derecho inferior: BCRA\"; \"Caso de uso entre Cliente y Gerente Banco: Abrir Cuenta\"; \"Caso de uso conectado al Cliente (medio): Depositar Dinero\"; \"Caso de uso que extiende a Depositar Dinero: Hacer Plazo Fijo\"; \"Caso de uso conectado al Cliente (inferior): Retirar Dinero\"; \"Caso de uso conectado al BCRA: Asentar Cotizaciones\") se deriva rigurosamente de la teoría de Unidad 4: Modelado de Casos de Uso (UML), definiendo los principios y normas expuestos en la bibliografía oficial de la cátedra.",
+      "incorrect": "La pregunta valida de forma unívoca la definición canónica del concepto según el material evaluativo."
+    }
   },
   {
     "id": 86,
@@ -2094,7 +2519,12 @@ const QUESTIONS_DATA = [
         "text": "\"Un caso de uso es una secuencia de acciones entre un sistema y alguien o algo que usa alguno de sus servicios que produce un resultado de Valor. Son siempre iniciados por un actor y deben ser escritos desde el punto de vista del usuario.\"",
         "isCorrect": true
       }
-    ]
+    ],
+    "theme": "Unidad 4: Modelado de Casos de Uso (UML)",
+    "justification": {
+      "correct": "La afirmación correcta (\"\"Un caso de uso es una secuencia de acciones entre un sistema y alguien o algo que usa alguno de sus servicios que produce un resultado de Valor. Son siempre iniciados por un actor y deben ser escritos desde el punto de vista del usuario.\"\") se deriva rigurosamente de la teoría de Unidad 4: Modelado de Casos de Uso (UML), definiendo los principios y normas expuestos en la bibliografía oficial de la cátedra.",
+      "incorrect": "La pregunta valida de forma unívoca la definición canónica del concepto según el material evaluativo."
+    }
   },
   {
     "id": 87,
@@ -2126,7 +2556,12 @@ const QUESTIONS_DATA = [
         "text": "Conjunto de escenarios en los que el usuario busca un mismo Objetivo → Caso de Uso",
         "isCorrect": true
       }
-    ]
+    ],
+    "theme": "Unidad 4: Modelado de Casos de Uso (UML)",
+    "justification": {
+      "correct": "Ivar Jacobson inventó la técnica de Casos de Uso en 1986. Un Escenario es una instancia concreta de un caso de uso; la Postcondición describe el estado en que debe quedar el sistema tras completarse con éxito; y un Actor modela un rol (humano, dispositivo, tiempo o subsistema externo) que interactúa con el sistema.",
+      "incorrect": "James Rumbaugh, Grady Booch y Kent Beck son coautores de UML y creadores de OMT y XP respectivamente, pero Jacobson concibió específicamente los Casos de Uso."
+    }
   },
   {
     "id": 88,
@@ -2154,7 +2589,12 @@ const QUESTIONS_DATA = [
         "text": "Devuelve algo de valor para el usuario.",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Unidad 4: Modelado de Casos de Uso (UML)",
+    "justification": {
+      "correct": "El modelado de Casos de Uso describe los requerimientos funcionales del sistema desde el punto de vista del usuario, asociándose a uno o varios requisitos funcionales. Cada caso de uso logra un objetivo concreto y devuelve un resultado de valor.",
+      "incorrect": "No es una descomposición funcional tradicional en subrutinas. Tampoco tiene por objetivo primordial modelar requisitos no funcionales ni la estructura interna de clases."
+    }
   },
   {
     "id": 89,
@@ -2182,7 +2622,12 @@ const QUESTIONS_DATA = [
         "text": "puede modelar a una persona y un subsistema pero no a un dispositivo ni el tiempo",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Unidad 4: Modelado de Casos de Uso (UML)",
+    "justification": {
+      "correct": "Ivar Jacobson inventó la técnica de Casos de Uso en 1986. Un Escenario es una instancia concreta de un caso de uso; la Postcondición describe el estado en que debe quedar el sistema tras completarse con éxito; y un Actor modela un rol (humano, dispositivo, tiempo o subsistema externo) que interactúa con el sistema.",
+      "incorrect": "James Rumbaugh, Grady Booch y Kent Beck son coautores de UML y creadores de OMT y XP respectivamente, pero Jacobson concibió específicamente los Casos de Uso."
+    }
   },
   {
     "id": 90,
@@ -2206,7 +2651,12 @@ const QUESTIONS_DATA = [
         "text": "En el caso de Uso Realizar Pedido al Proveedor el Actor Depart. Compras es Secundario",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Unidad 4: Modelado de Casos de Uso (UML)",
+    "justification": {
+      "correct": "La afirmación correcta (\"Identificar situación del Almacén es un caso de Uso Abstracto\") se deriva rigurosamente de la teoría de Unidad 4: Modelado de Casos de Uso (UML), definiendo los principios y normas expuestos en la bibliografía oficial de la cátedra.",
+      "incorrect": "Las alternativas (\"El caso de Uso Realizar Pedido al Proveedor es iniciado por el Actor Proveedor\"; \"Los 3 (tres) casos de Uso son \"Base\"\"; \"En el caso de Uso Realizar Pedido al Proveedor el Actor Depart. Compras es Secundario\") corresponden a conceptos ajenos a la formulación o incurren en contradicciones directas con la teoría de la unidad."
+    }
   },
   {
     "id": 91,
@@ -2230,7 +2680,12 @@ const QUESTIONS_DATA = [
         "text": "Ivar JACOBSON",
         "isCorrect": true
       }
-    ]
+    ],
+    "theme": "Unidad 4: Modelado de Casos de Uso (UML)",
+    "justification": {
+      "correct": "Ivar Jacobson inventó la técnica de Casos de Uso en 1986. Un Escenario es una instancia concreta de un caso de uso; la Postcondición describe el estado en que debe quedar el sistema tras completarse con éxito; y un Actor modela un rol (humano, dispositivo, tiempo o subsistema externo) que interactúa con el sistema.",
+      "incorrect": "James Rumbaugh, Grady Booch y Kent Beck son coautores de UML y creadores de OMT y XP respectivamente, pero Jacobson concibió específicamente los Casos de Uso."
+    }
   },
   {
     "id": 92,
@@ -2254,7 +2709,12 @@ const QUESTIONS_DATA = [
         "text": "Ivar Jacobson.",
         "isCorrect": true
       }
-    ]
+    ],
+    "theme": "Unidad 4: Modelado de Casos de Uso (UML)",
+    "justification": {
+      "correct": "Ivar Jacobson inventó la técnica de Casos de Uso en 1986. Un Escenario es una instancia concreta de un caso de uso; la Postcondición describe el estado en que debe quedar el sistema tras completarse con éxito; y un Actor modela un rol (humano, dispositivo, tiempo o subsistema externo) que interactúa con el sistema.",
+      "incorrect": "James Rumbaugh, Grady Booch y Kent Beck son coautores de UML y creadores de OMT y XP respectivamente, pero Jacobson concibió específicamente los Casos de Uso."
+    }
   },
   {
     "id": 93,
@@ -2266,7 +2726,12 @@ const QUESTIONS_DATA = [
         "text": "Diagrama con generalización de actores hacia un actor padre A3 conectado a UC1 y UC3; A1 heredando de A3 y conectado a UC2; A2 heredando de A3 y conectado a UC4.",
         "isCorrect": true
       }
-    ]
+    ],
+    "theme": "Unidad 4: Modelado de Casos de Uso (UML)",
+    "justification": {
+      "correct": "La afirmación correcta (\"Diagrama con generalización de actores hacia un actor padre A3 conectado a UC1 y UC3; A1 heredando de A3 y conectado a UC2; A2 heredando de A3 y conectado a UC4.\") se deriva rigurosamente de la teoría de Unidad 4: Modelado de Casos de Uso (UML), definiendo los principios y normas expuestos en la bibliografía oficial de la cátedra.",
+      "incorrect": "La pregunta valida de forma unívoca la definición canónica del concepto según el material evaluativo."
+    }
   },
   {
     "id": 94,
@@ -2290,7 +2755,12 @@ const QUESTIONS_DATA = [
         "text": "<<extend>>",
         "isCorrect": true
       }
-    ]
+    ],
+    "theme": "Unidad 4: Modelado de Casos de Uso (UML)",
+    "justification": {
+      "correct": "En UML: la relación <<include>> denota una inclusión obligatoria de funcionalidad común requerida para completar el caso de uso base. La relación <<extend>> señala una extensión condicional u opcional que incrementa el comportamiento del caso base bajo ciertas circunstancias (ej. Tarjeta caducada al solicitar préstamo).",
+      "incorrect": "La asociación conecta actores con casos de uso; la generalización modela relaciones de subtipo o herencia."
+    }
   },
   {
     "id": 95,
@@ -2314,7 +2784,12 @@ const QUESTIONS_DATA = [
         "text": "Registrar Nuevo Usuario Incluye Iniciar sesión",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Unidad 4: Modelado de Casos de Uso (UML)",
+    "justification": {
+      "correct": "En UML: la relación <<include>> denota una inclusión obligatoria de funcionalidad común requerida para completar el caso de uso base. La relación <<extend>> señala una extensión condicional u opcional que incrementa el comportamiento del caso base bajo ciertas circunstancias (ej. Tarjeta caducada al solicitar préstamo).",
+      "incorrect": "La asociación conecta actores con casos de uso; la generalización modela relaciones de subtipo o herencia."
+    }
   },
   {
     "id": 96,
@@ -2338,7 +2813,12 @@ const QUESTIONS_DATA = [
         "text": "Una relación de extensión.",
         "isCorrect": true
       }
-    ]
+    ],
+    "theme": "Unidad 4: Modelado de Casos de Uso (UML)",
+    "justification": {
+      "correct": "En UML: la relación <<include>> denota una inclusión obligatoria de funcionalidad común requerida para completar el caso de uso base. La relación <<extend>> señala una extensión condicional u opcional que incrementa el comportamiento del caso base bajo ciertas circunstancias (ej. Tarjeta caducada al solicitar préstamo).",
+      "incorrect": "La asociación conecta actores con casos de uso; la generalización modela relaciones de subtipo o herencia."
+    }
   },
   {
     "id": 97,
@@ -2362,7 +2842,12 @@ const QUESTIONS_DATA = [
         "text": "<<Include>>",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Unidad 4: Modelado de Casos de Uso (UML)",
+    "justification": {
+      "correct": "En UML: la relación <<include>> denota una inclusión obligatoria de funcionalidad común requerida para completar el caso de uso base. La relación <<extend>> señala una extensión condicional u opcional que incrementa el comportamiento del caso base bajo ciertas circunstancias (ej. Tarjeta caducada al solicitar préstamo).",
+      "incorrect": "La asociación conecta actores con casos de uso; la generalización modela relaciones de subtipo o herencia."
+    }
   },
   {
     "id": 98,
@@ -2386,7 +2871,12 @@ const QUESTIONS_DATA = [
         "text": "El CU.1 es una especialización de los CU.2 y CU.3",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Unidad 4: Modelado de Casos de Uso (UML)",
+    "justification": {
+      "correct": "La afirmación correcta (\"El CU.1 es una generalización de los CU.2 y CU.3\") se deriva rigurosamente de la teoría de Unidad 4: Modelado de Casos de Uso (UML), definiendo los principios y normas expuestos en la bibliografía oficial de la cátedra.",
+      "incorrect": "Las alternativas (\"El CU.1 está incluido tanto por el CU.2 como por el CU.3\"; \"El CU.1 es una extensión de los CU.2 y CU.3\"; \"El CU.1 es una especialización de los CU.2 y CU.3\") corresponden a conceptos ajenos a la formulación o incurren en contradicciones directas con la teoría de la unidad."
+    }
   },
   {
     "id": 99,
@@ -2410,7 +2900,12 @@ const QUESTIONS_DATA = [
         "text": "Pagar es una especialización de Pagar con tarjeta de crédito y Pagar en efectivo",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Unidad 4: Modelado de Casos de Uso (UML)",
+    "justification": {
+      "correct": "La afirmación correcta (\"Pagar con tarjeta de crédito y Pagar en efectivo son especializaciones de Pagar\") se deriva rigurosamente de la teoría de Unidad 4: Modelado de Casos de Uso (UML), definiendo los principios y normas expuestos en la bibliografía oficial de la cátedra.",
+      "incorrect": "Las alternativas (\"Pagar Extiende a Pagar con tarjeta de crédito y Pagar en efectivo\"; \"Pagar con tarjeta de crédito y Pagar en efectivo Incluyen Pagar\"; \"Pagar es una especialización de Pagar con tarjeta de crédito y Pagar en efectivo\") corresponden a conceptos ajenos a la formulación o incurren en contradicciones directas con la teoría de la unidad."
+    }
   },
   {
     "id": 100,
@@ -2434,7 +2929,12 @@ const QUESTIONS_DATA = [
         "text": "Solo Y y X",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Unidad 4: Modelado de Casos de Uso (UML)",
+    "justification": {
+      "correct": "La afirmación correcta (\"Y, Z y W\") se deriva rigurosamente de la teoría de Unidad 4: Modelado de Casos de Uso (UML), definiendo los principios y normas expuestos en la bibliografía oficial de la cátedra.",
+      "incorrect": "Las alternativas (\"Y, Z, X y W\"; \"Y, Z y X\"; \"Solo Y y X\") corresponden a conceptos ajenos a la formulación o incurren en contradicciones directas con la teoría de la unidad."
+    }
   },
   {
     "id": 101,
@@ -2458,7 +2958,12 @@ const QUESTIONS_DATA = [
         "text": "C y D",
         "isCorrect": true
       }
-    ]
+    ],
+    "theme": "Unidad 4: Modelado de Casos de Uso (UML)",
+    "justification": {
+      "correct": "En UML: la relación <<include>> denota una inclusión obligatoria de funcionalidad común requerida para completar el caso de uso base. La relación <<extend>> señala una extensión condicional u opcional que incrementa el comportamiento del caso base bajo ciertas circunstancias (ej. Tarjeta caducada al solicitar préstamo).",
+      "incorrect": "La asociación conecta actores con casos de uso; la generalización modela relaciones de subtipo o herencia."
+    }
   },
   {
     "id": 102,
@@ -2482,7 +2987,12 @@ const QUESTIONS_DATA = [
         "text": "<<Include>>",
         "isCorrect": true
       }
-    ]
+    ],
+    "theme": "Unidad 4: Modelado de Casos de Uso (UML)",
+    "justification": {
+      "correct": "En UML: la relación <<include>> denota una inclusión obligatoria de funcionalidad común requerida para completar el caso de uso base. La relación <<extend>> señala una extensión condicional u opcional que incrementa el comportamiento del caso base bajo ciertas circunstancias (ej. Tarjeta caducada al solicitar préstamo).",
+      "incorrect": "La asociación conecta actores con casos de uso; la generalización modela relaciones de subtipo o herencia."
+    }
   },
   {
     "id": 103,
@@ -2506,7 +3016,12 @@ const QUESTIONS_DATA = [
         "text": "<<Extend>>",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Unidad 4: Modelado de Casos de Uso (UML)",
+    "justification": {
+      "correct": "En UML: la relación <<include>> denota una inclusión obligatoria de funcionalidad común requerida para completar el caso de uso base. La relación <<extend>> señala una extensión condicional u opcional que incrementa el comportamiento del caso base bajo ciertas circunstancias (ej. Tarjeta caducada al solicitar préstamo).",
+      "incorrect": "La asociación conecta actores con casos de uso; la generalización modela relaciones de subtipo o herencia."
+    }
   },
   {
     "id": 104,
@@ -2530,7 +3045,12 @@ const QUESTIONS_DATA = [
         "text": "El actor Invitado se comunica con \"Navegar por el periódico\" y \"Registrarse\".",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Unidad 4: Modelado de Casos de Uso (UML)",
+    "justification": {
+      "correct": "La afirmación correcta (\"El actor \"Supervisor\" sólo puede \"Publicar noticias\"\") se deriva rigurosamente de la teoría de Unidad 4: Modelado de Casos de Uso (UML), definiendo los principios y normas expuestos en la bibliografía oficial de la cátedra.",
+      "incorrect": "Las alternativas (\"El \"Editor\" puede Crear/Recuperar/Modificar/Eliminar Noticias requiriéndose en cualquier caso incluir el caso de uso \"Autenticarse\".\"; \"El caso de uso \"Autenticarse\" puede ser invocado por el actor \"Usuario\".\"; \"El actor Invitado se comunica con \"Navegar por el periódico\" y \"Registrarse\".\") corresponden a conceptos ajenos a la formulación o incurren en contradicciones directas con la teoría de la unidad."
+    }
   },
   {
     "id": 105,
@@ -2546,7 +3066,12 @@ const QUESTIONS_DATA = [
         "text": "Verdadero",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Unidad 4: Fundamentos del Modelado de Sistemas",
+    "justification": {
+      "correct": "La afirmación correcta (\"Falso\") se deriva rigurosamente de la teoría de Unidad 4: Fundamentos del Modelado de Sistemas, definiendo los principios y normas expuestos en la bibliografía oficial de la cátedra.",
+      "incorrect": "Las alternativas (\"Verdadero\") corresponden a conceptos ajenos a la formulación o incurren en contradicciones directas con la teoría de la unidad."
+    }
   },
   {
     "id": 106,
@@ -2574,7 +3099,12 @@ const QUESTIONS_DATA = [
         "text": "Discutir las propuestas de diseño y documentar el sistema para la implementación.",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Metodologías Ágiles: Programación Extrema (XP)",
+    "justification": {
+      "correct": "La afirmación correcta (\"Utilizarlo durante la ingeniería de requisitos ya que conducen a los requisitos para el nuevo sistema\"; \"Utilizar como base para discutir sus fortalezas y debilidades\"; \"Entenderlo y aclarar lo que hace el sistema existente\") se deriva rigurosamente de la teoría de Metodologías Ágiles: Programación Extrema (XP), definiendo los principios y normas expuestos en la bibliografía oficial de la cátedra.",
+      "incorrect": "Las alternativas (\"Explicar los requisitos propuestos a otros participantes del sistema\"; \"Discutir las propuestas de diseño y documentar el sistema para la implementación.\") corresponden a conceptos ajenos a la formulación o incurren en contradicciones directas con la teoría de la unidad."
+    }
   },
   {
     "id": 107,
@@ -2590,7 +3120,12 @@ const QUESTIONS_DATA = [
         "text": "Falso",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Unidad 4: Fundamentos del Modelado de Sistemas",
+    "justification": {
+      "correct": "La afirmación correcta (\"Verdadero\") se deriva rigurosamente de la teoría de Unidad 4: Fundamentos del Modelado de Sistemas, definiendo los principios y normas expuestos en la bibliografía oficial de la cátedra.",
+      "incorrect": "Las alternativas (\"Falso\") corresponden a conceptos ajenos a la formulación o incurren en contradicciones directas con la teoría de la unidad."
+    }
   },
   {
     "id": 108,
@@ -2602,7 +3137,12 @@ const QUESTIONS_DATA = [
         "text": "Abstracción",
         "isCorrect": true
       }
-    ]
+    ],
+    "theme": "Unidad 4: Fundamentos del Modelado de Sistemas",
+    "justification": {
+      "correct": "En el modelado se emplean tres procesos cognitivos esenciales: Abstracción (aislar lo fundamental dejando de lado detalles irrelevantes), Conceptualización (agrupar propiedades comunes bajo un concepto) y Simbolización (asignar una representación gráfica o formal). Un Modelo es una representación simplificada y analógica de la realidad para un propósito y público específico.",
+      "incorrect": "La abstracción no busca una réplica exacta de la realidad (eso sería inmanejable), sino una simplificación intencional orientada a resolver un problema."
+    }
   },
   {
     "id": 109,
@@ -2626,7 +3166,12 @@ const QUESTIONS_DATA = [
         "text": "Abstracción",
         "isCorrect": true
       }
-    ]
+    ],
+    "theme": "Unidad 4: Diagramas de Actividades (UML)",
+    "justification": {
+      "correct": "En el modelado se emplean tres procesos cognitivos esenciales: Abstracción (aislar lo fundamental dejando de lado detalles irrelevantes), Conceptualización (agrupar propiedades comunes bajo un concepto) y Simbolización (asignar una representación gráfica o formal). Un Modelo es una representación simplificada y analógica de la realidad para un propósito y público específico.",
+      "incorrect": "La abstracción no busca una réplica exacta de la realidad (eso sería inmanejable), sino una simplificación intencional orientada a resolver un problema."
+    }
   },
   {
     "id": 110,
@@ -2638,7 +3183,12 @@ const QUESTIONS_DATA = [
         "text": "Modelo",
         "isCorrect": true
       }
-    ]
+    ],
+    "theme": "Unidad 4: Fundamentos del Modelado de Sistemas",
+    "justification": {
+      "correct": "En el modelado se emplean tres procesos cognitivos esenciales: Abstracción (aislar lo fundamental dejando de lado detalles irrelevantes), Conceptualización (agrupar propiedades comunes bajo un concepto) y Simbolización (asignar una representación gráfica o formal). Un Modelo es una representación simplificada y analógica de la realidad para un propósito y público específico.",
+      "incorrect": "La abstracción no busca una réplica exacta de la realidad (eso sería inmanejable), sino una simplificación intencional orientada a resolver un problema."
+    }
   },
   {
     "id": 111,
@@ -2662,7 +3212,12 @@ const QUESTIONS_DATA = [
         "text": "Nivel 0: \"Documentar\" (a posteriori)",
         "isCorrect": true
       }
-    ]
+    ],
+    "theme": "Unidad 5: El Proceso Unificado de Desarrollo de Software (PUDS)",
+    "justification": {
+      "correct": "La afirmación correcta (\"Nivel 3: Generar parcial o totalmente una implementación a partir de los modelos\"; \"Nivel 2: Tomar decisiones de análisis/diseño que condicionen la implementación\"; \"Nivel 1: Comunicar ideas y estudiar alternativas\"; \"Nivel 0: \"Documentar\" (a posteriori)\") se deriva rigurosamente de la teoría de Unidad 5: El Proceso Unificado de Desarrollo de Software (PUDS), definiendo los principios y normas expuestos en la bibliografía oficial de la cátedra.",
+      "incorrect": "La pregunta valida de forma unívoca la definición canónica del concepto según el material evaluativo."
+    }
   },
   {
     "id": 112,
@@ -2674,7 +3229,12 @@ const QUESTIONS_DATA = [
         "text": "Verdadero",
         "isCorrect": true
       }
-    ]
+    ],
+    "theme": "Unidad 4: Fundamentos del Modelado de Sistemas",
+    "justification": {
+      "correct": "La afirmación correcta (\"Verdadero\") se deriva rigurosamente de la teoría de Unidad 4: Fundamentos del Modelado de Sistemas, definiendo los principios y normas expuestos en la bibliografía oficial de la cátedra.",
+      "incorrect": "La pregunta valida de forma unívoca la definición canónica del concepto según el material evaluativo."
+    }
   },
   {
     "id": 113,
@@ -2706,7 +3266,12 @@ const QUESTIONS_DATA = [
         "text": "Debe estar acorde a la explotación que se va hacer de los modelos",
         "isCorrect": true
       }
-    ]
+    ],
+    "theme": "Metodologías Ágiles: Programación Extrema (XP)",
+    "justification": {
+      "correct": "La afirmación correcta (\"Depende de la envergadura y/o complejidad del software a desarrollar\"; \"Debe estar acorde a la explotación que se va hacer de los modelos\") se deriva rigurosamente de la teoría de Metodologías Ágiles: Programación Extrema (XP), definiendo los principios y normas expuestos en la bibliografía oficial de la cátedra.",
+      "incorrect": "Las alternativas (\"Nunca es necesario modelar y menos con rigurosidad.\"; \"Depende de la experiencia que tiene el jefe de proyectos y su equipo.\"; \"Siempre debe modelarse y con rigurosidad.\") corresponden a conceptos ajenos a la formulación o incurren en contradicciones directas con la teoría de la unidad."
+    }
   },
   {
     "id": 114,
@@ -2738,7 +3303,12 @@ const QUESTIONS_DATA = [
         "text": "El modelo que construimos una descripción analógica de una realidad",
         "isCorrect": true
       }
-    ]
+    ],
+    "theme": "Unidad 5: El Proceso Unificado de Desarrollo de Software (PUDS)",
+    "justification": {
+      "correct": "En el modelado se emplean tres procesos cognitivos esenciales: Abstracción (aislar lo fundamental dejando de lado detalles irrelevantes), Conceptualización (agrupar propiedades comunes bajo un concepto) y Simbolización (asignar una representación gráfica o formal). Un Modelo es una representación simplificada y analógica de la realidad para un propósito y público específico.",
+      "incorrect": "La abstracción no busca una réplica exacta de la realidad (eso sería inmanejable), sino una simplificación intencional orientada a resolver un problema."
+    }
   },
   {
     "id": 115,
@@ -2774,7 +3344,12 @@ const QUESTIONS_DATA = [
         "text": "ser gráfica con el mismo nivel de detalle",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Unidad 4 / 6: Paradigma Orientado a Objetos y Diagrama de Clases (UML)",
+    "justification": {
+      "correct": "La afirmación correcta (\"tener redundancia mínima\"; \"ser transparente para quien lo utilice\"; \"permitir que el sistema sea visto en segmentos en forma descendente\"; \"ser gráfica con detalles textuales de apoyo\") se deriva rigurosamente de la teoría de Unidad 4 / 6: Paradigma Orientado a Objetos y Diagrama de Clases (UML), definiendo los principios y normas expuestos en la bibliografía oficial de la cátedra.",
+      "incorrect": "Las alternativas (\"permitir representar la totalidad en una sola hoja\"; \"ser Orientada a Objetos\"; \"ser gráfica con el mismo nivel de detalle\") corresponden a conceptos ajenos a la formulación o incurren en contradicciones directas con la teoría de la unidad."
+    }
   },
   {
     "id": 116,
@@ -2798,7 +3373,12 @@ const QUESTIONS_DATA = [
         "text": "Símbolo",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Unidad 4 / 6: Paradigma Orientado a Objetos y Diagrama de Clases (UML)",
+    "justification": {
+      "correct": "En el modelado se emplean tres procesos cognitivos esenciales: Abstracción (aislar lo fundamental dejando de lado detalles irrelevantes), Conceptualización (agrupar propiedades comunes bajo un concepto) y Simbolización (asignar una representación gráfica o formal). Un Modelo es una representación simplificada y analógica de la realidad para un propósito y público específico.",
+      "incorrect": "La abstracción no busca una réplica exacta de la realidad (eso sería inmanejable), sino una simplificación intencional orientada a resolver un problema."
+    }
   },
   {
     "id": 117,
@@ -2826,7 +3406,12 @@ const QUESTIONS_DATA = [
         "text": "La explotación que se haga de los modelos.",
         "isCorrect": true
       }
-    ]
+    ],
+    "theme": "Metodologías Ágiles: Programación Extrema (XP)",
+    "justification": {
+      "correct": "La afirmación correcta (\"La envergadura y/o complejidad del producto o sistema a construir.\"; \"La explotación que se haga de los modelos.\") se deriva rigurosamente de la teoría de Metodologías Ágiles: Programación Extrema (XP), definiendo los principios y normas expuestos en la bibliografía oficial de la cátedra.",
+      "incorrect": "Las alternativas (\"La herramienta de modelado que se utilice\"; \"No es necesario evaluar o considerar nada, siempre se debe utilizar herramientas sofisticadas y modelar de manera precisa.\"; \"No es necesario evaluar o considerar nada, siempre se debe utilizar herramientas simples y modelar mínimamente.\") corresponden a conceptos ajenos a la formulación o incurren en contradicciones directas con la teoría de la unidad."
+    }
   },
   {
     "id": 118,
@@ -2858,7 +3443,12 @@ const QUESTIONS_DATA = [
         "text": "La aproximación gradual al producto",
         "isCorrect": true
       }
-    ]
+    ],
+    "theme": "Unidad 4: Fundamentos del Modelado de Sistemas",
+    "justification": {
+      "correct": "En el modelado se emplean tres procesos cognitivos esenciales: Abstracción (aislar lo fundamental dejando de lado detalles irrelevantes), Conceptualización (agrupar propiedades comunes bajo un concepto) y Simbolización (asignar una representación gráfica o formal). Un Modelo es una representación simplificada y analógica de la realidad para un propósito y público específico.",
+      "incorrect": "La abstracción no busca una réplica exacta de la realidad (eso sería inmanejable), sino una simplificación intencional orientada a resolver un problema."
+    }
   },
   {
     "id": 119,
@@ -2882,7 +3472,12 @@ const QUESTIONS_DATA = [
         "text": "Abstracción, Conceptualización y Simbolización",
         "isCorrect": true
       }
-    ]
+    ],
+    "theme": "Unidad 4: Diagramas de Actividades (UML)",
+    "justification": {
+      "correct": "En el modelado se emplean tres procesos cognitivos esenciales: Abstracción (aislar lo fundamental dejando de lado detalles irrelevantes), Conceptualización (agrupar propiedades comunes bajo un concepto) y Simbolización (asignar una representación gráfica o formal). Un Modelo es una representación simplificada y analógica de la realidad para un propósito y público específico.",
+      "incorrect": "La abstracción no busca una réplica exacta de la realidad (eso sería inmanejable), sino una simplificación intencional orientada a resolver un problema."
+    }
   },
   {
     "id": 120,
@@ -2906,7 +3501,12 @@ const QUESTIONS_DATA = [
         "text": "Diagrama de Colaboración",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Unidad 4: Modelado de Casos de Uso (UML)",
+    "justification": {
+      "correct": "En los Diagramas de Actividades de UML: las actividades se representan con rectángulos de bordes redondeados; las calles (swimlanes) asignan la responsabilidad de cada actividad a un rol u organización; la barra horizontal de bifurcación (fork) divide un flujo en múltiples flujos concurrentes; la barra de unión (join) sincroniza varios flujos concurrentes en uno solo; y el rombo indica una decisión/fusión con caminos excluyentes.",
+      "incorrect": "Un diagrama de actividades puede tener múltiples nodos finales (o ninguno en procesos continuos). El círculo sólido es el nodo inicial, no una actividad."
+    }
   },
   {
     "id": 121,
@@ -2930,7 +3530,12 @@ const QUESTIONS_DATA = [
         "text": "Casos de Uso del Negocio",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Unidad 4: Modelado de Casos de Uso (UML)",
+    "justification": {
+      "correct": "En el Modelado del Negocio: los Trabajadores del Negocio representan roles humanos o sistemas que operan internamente en la empresa; los Actores del Negocio son roles externos (ej. Cliente); las Entidades del Negocio son artefactos o documentos manipulados (ej. Boleta de Inscripción); y los Casos de Uso del Negocio son procesos de valor global. No es necesario modelar el negocio cuando los procesos ya están perfectamente documentados y comprendidos.",
+      "incorrect": "Los actores del negocio son roles externos al límite de la organización, no cargos internos del organigrama jerárquico."
+    }
   },
   {
     "id": 122,
@@ -2954,7 +3559,12 @@ const QUESTIONS_DATA = [
         "text": "Un Actor del Negocio",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Unidad 4: Modelado de Casos de Uso (UML)",
+    "justification": {
+      "correct": "En el Modelado del Negocio: los Trabajadores del Negocio representan roles humanos o sistemas que operan internamente en la empresa; los Actores del Negocio son roles externos (ej. Cliente); las Entidades del Negocio son artefactos o documentos manipulados (ej. Boleta de Inscripción); y los Casos de Uso del Negocio son procesos de valor global. No es necesario modelar el negocio cuando los procesos ya están perfectamente documentados y comprendidos.",
+      "incorrect": "Los actores del negocio son roles externos al límite de la organización, no cargos internos del organigrama jerárquico."
+    }
   },
   {
     "id": 123,
@@ -2978,7 +3588,12 @@ const QUESTIONS_DATA = [
         "text": "Las áreas funcionales involucradas en el negocio",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Ingeniería de Software: Modelado y Requisitos",
+    "justification": {
+      "correct": "La afirmación correcta (\"Los procesos involucrados en el negocio.\") se deriva rigurosamente de la teoría de Ingeniería de Software: Modelado y Requisitos, definiendo los principios y normas expuestos en la bibliografía oficial de la cátedra.",
+      "incorrect": "Las alternativas (\"Las personas que llevan a cabo las tareas\"; \"Las categorías de trabajo realizado, utilizando para ello una lista de categorías propuestas\"; \"Las áreas funcionales involucradas en el negocio\") corresponden a conceptos ajenos a la formulación o incurren en contradicciones directas con la teoría de la unidad."
+    }
   },
   {
     "id": 124,
@@ -3002,7 +3617,12 @@ const QUESTIONS_DATA = [
         "text": "Modelado de CU",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Unidad 4 / 6: Paradigma Orientado a Objetos y Diagrama de Clases (UML)",
+    "justification": {
+      "correct": "La afirmación correcta (\"Modelado del Negocio\") se deriva rigurosamente de la teoría de Unidad 4 / 6: Paradigma Orientado a Objetos y Diagrama de Clases (UML), definiendo los principios y normas expuestos en la bibliografía oficial de la cátedra.",
+      "incorrect": "Las alternativas (\"Modelado de Clases\"; \"Modelado del Dominio\"; \"Modelado de CU\") corresponden a conceptos ajenos a la formulación o incurren en contradicciones directas con la teoría de la unidad."
+    }
   },
   {
     "id": 125,
@@ -3034,7 +3654,12 @@ const QUESTIONS_DATA = [
         "text": "Mostrar a los clientes, usuarios finales, desarrolladores y otros roles cual es la solución de sistema propuesto.",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Unidad 4: Modelado del Negocio",
+    "justification": {
+      "correct": "La afirmación correcta (\"Asegurar que los clientes, usuarios finales, desarrolladores y otros roles tengan un entendimiento común de la organización (Visión compartida).\"; \"Comprender la estructura y la dinámica de la organización objetivo.\"; \"Comprender los problemas actuales de la organización (y su impacto) e identificar problemas potenciales.\") se deriva rigurosamente de la teoría de Unidad 4: Modelado del Negocio, definiendo los principios y normas expuestos en la bibliografía oficial de la cátedra.",
+      "incorrect": "Las alternativas (\"Descomponer el dominio del problema en unidades comprensibles (conceptos), para contribuir a esclarecer la terminología o nomenclatura.\"; \"Establecer con precisión o detalle las funcionalidades del software que se va a implementar ya que va a ser una copia del modelo actual de trabajo.\"; \"Mostrar a los clientes, usuarios finales, desarrolladores y otros roles cual es la solución de sistema propuesto.\") corresponden a conceptos ajenos a la formulación o incurren en contradicciones directas con la teoría de la unidad."
+    }
   },
   {
     "id": 126,
@@ -3058,7 +3683,12 @@ const QUESTIONS_DATA = [
         "text": "A los estudiantes que pagan de contado su matrícula se les efectúa un descuento del 10% sobre el importe de la misma",
         "isCorrect": true
       }
-    ]
+    ],
+    "theme": "Ingeniería de Software: Modelado y Requisitos",
+    "justification": {
+      "correct": "La afirmación correcta (\"A los estudiantes que pagan de contado su matrícula se les efectúa un descuento del 10% sobre el importe de la misma\") se deriva rigurosamente de la teoría de Ingeniería de Software: Modelado y Requisitos, definiendo los principios y normas expuestos en la bibliografía oficial de la cátedra.",
+      "incorrect": "Las alternativas (\"El Secretario Administrativo podrá actualizar el importe correspondiente a la matrícula para el ciclo lectivo.\"; \"Incrementar un 15% la cantidad de estudiantes en el próximo Ciclo Lectivo\"; \"Los estudiantes interesados podrán consultar el importe correspondiente a su matrícula.\") corresponden a conceptos ajenos a la formulación o incurren en contradicciones directas con la teoría de la unidad."
+    }
   },
   {
     "id": 127,
@@ -3082,7 +3712,12 @@ const QUESTIONS_DATA = [
         "text": "Actualizar los cursos que se dictan para adecuarlos a las nueva tecnologías.",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Ingeniería de Software: Modelado y Requisitos",
+    "justification": {
+      "correct": "La afirmación correcta (\"A los estudiantes que pagan de contado su matrícula se les aplica un 10% de descuento sobre el importe de la misma.\") se deriva rigurosamente de la teoría de Ingeniería de Software: Modelado y Requisitos, definiendo los principios y normas expuestos en la bibliografía oficial de la cátedra.",
+      "incorrect": "Las alternativas (\"Ofrecer descuento a los estudiantes en su matrícula conforme al período de tiempo en el que efectúe su inscripción\"; \"Incrementar la cantidad de estudiantes nuevos en un 15% en el próximo ciclo lectivo.\"; \"Actualizar los cursos que se dictan para adecuarlos a las nueva tecnologías.\") corresponden a conceptos ajenos a la formulación o incurren en contradicciones directas con la teoría de la unidad."
+    }
   },
   {
     "id": 128,
@@ -3106,7 +3741,12 @@ const QUESTIONS_DATA = [
         "text": "Fusión (merge node)",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Unidad 4: Diagramas de Actividades (UML)",
+    "justification": {
+      "correct": "En los Diagramas de Actividades de UML: las actividades se representan con rectángulos de bordes redondeados; las calles (swimlanes) asignan la responsabilidad de cada actividad a un rol u organización; la barra horizontal de bifurcación (fork) divide un flujo en múltiples flujos concurrentes; la barra de unión (join) sincroniza varios flujos concurrentes en uno solo; y el rombo indica una decisión/fusión con caminos excluyentes.",
+      "incorrect": "Un diagrama de actividades puede tener múltiples nodos finales (o ninguno en procesos continuos). El círculo sólido es el nodo inicial, no una actividad."
+    }
   },
   {
     "id": 129,
@@ -3130,7 +3770,12 @@ const QUESTIONS_DATA = [
         "text": "Un Caso de Uso del Negocio",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Unidad 4: Modelado de Casos de Uso (UML)",
+    "justification": {
+      "correct": "En el Modelado del Negocio: los Trabajadores del Negocio representan roles humanos o sistemas que operan internamente en la empresa; los Actores del Negocio son roles externos (ej. Cliente); las Entidades del Negocio son artefactos o documentos manipulados (ej. Boleta de Inscripción); y los Casos de Uso del Negocio son procesos de valor global. No es necesario modelar el negocio cuando los procesos ya están perfectamente documentados y comprendidos.",
+      "incorrect": "Los actores del negocio son roles externos al límite de la organización, no cargos internos del organigrama jerárquico."
+    }
   },
   {
     "id": 130,
@@ -3146,7 +3791,12 @@ const QUESTIONS_DATA = [
         "text": "Verdadero",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Ingeniería de Software: Modelado y Requisitos",
+    "justification": {
+      "correct": "En los Diagramas de Actividades de UML: las actividades se representan con rectángulos de bordes redondeados; las calles (swimlanes) asignan la responsabilidad de cada actividad a un rol u organización; la barra horizontal de bifurcación (fork) divide un flujo en múltiples flujos concurrentes; la barra de unión (join) sincroniza varios flujos concurrentes en uno solo; y el rombo indica una decisión/fusión con caminos excluyentes.",
+      "incorrect": "Un diagrama de actividades puede tener múltiples nodos finales (o ninguno en procesos continuos). El círculo sólido es el nodo inicial, no una actividad."
+    }
   },
   {
     "id": 131,
@@ -3170,7 +3820,12 @@ const QUESTIONS_DATA = [
         "text": "Los flujos de trabajo de la organización están bien documentados",
         "isCorrect": true
       }
-    ]
+    ],
+    "theme": "Unidad 4: Fundamentos del Modelado de Sistemas",
+    "justification": {
+      "correct": "En el Modelado del Negocio: los Trabajadores del Negocio representan roles humanos o sistemas que operan internamente en la empresa; los Actores del Negocio son roles externos (ej. Cliente); las Entidades del Negocio son artefactos o documentos manipulados (ej. Boleta de Inscripción); y los Casos de Uso del Negocio son procesos de valor global. No es necesario modelar el negocio cuando los procesos ya están perfectamente documentados y comprendidos.",
+      "incorrect": "Los actores del negocio son roles externos al límite de la organización, no cargos internos del organigrama jerárquico."
+    }
   },
   {
     "id": 132,
@@ -3194,7 +3849,12 @@ const QUESTIONS_DATA = [
         "text": "Se encuentran dentro del ambiente del negocio o campo de acción.",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Unidad 4: Modelado de Casos de Uso (UML)",
+    "justification": {
+      "correct": "En el Modelado del Negocio: los Trabajadores del Negocio representan roles humanos o sistemas que operan internamente en la empresa; los Actores del Negocio son roles externos (ej. Cliente); las Entidades del Negocio son artefactos o documentos manipulados (ej. Boleta de Inscripción); y los Casos de Uso del Negocio son procesos de valor global. No es necesario modelar el negocio cuando los procesos ya están perfectamente documentados y comprendidos.",
+      "incorrect": "Los actores del negocio son roles externos al límite de la organización, no cargos internos del organigrama jerárquico."
+    }
   },
   {
     "id": 133,
@@ -3218,7 +3878,12 @@ const QUESTIONS_DATA = [
         "text": "Un Actor del Sistema",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Unidad 4: Modelado de Casos de Uso (UML)",
+    "justification": {
+      "correct": "En el Modelado del Negocio: los Trabajadores del Negocio representan roles humanos o sistemas que operan internamente en la empresa; los Actores del Negocio son roles externos (ej. Cliente); las Entidades del Negocio son artefactos o documentos manipulados (ej. Boleta de Inscripción); y los Casos de Uso del Negocio son procesos de valor global. No es necesario modelar el negocio cuando los procesos ya están perfectamente documentados y comprendidos.",
+      "incorrect": "Los actores del negocio son roles externos al límite de la organización, no cargos internos del organigrama jerárquico."
+    }
   },
   {
     "id": 134,
@@ -3242,7 +3907,12 @@ const QUESTIONS_DATA = [
         "text": "Un Caso de Uso del Sistema",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Unidad 5: El Proceso Unificado de Desarrollo de Software (PUDS)",
+    "justification": {
+      "correct": "En el Modelado del Negocio: los Trabajadores del Negocio representan roles humanos o sistemas que operan internamente en la empresa; los Actores del Negocio son roles externos (ej. Cliente); las Entidades del Negocio son artefactos o documentos manipulados (ej. Boleta de Inscripción); y los Casos de Uso del Negocio son procesos de valor global. No es necesario modelar el negocio cuando los procesos ya están perfectamente documentados y comprendidos.",
+      "incorrect": "Los actores del negocio son roles externos al límite de la organización, no cargos internos del organigrama jerárquico."
+    }
   },
   {
     "id": 135,
@@ -3266,7 +3936,12 @@ const QUESTIONS_DATA = [
         "text": "Círculo final",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Unidad 4: Diagramas de Actividades (UML)",
+    "justification": {
+      "correct": "En los Diagramas de Actividades de UML: las actividades se representan con rectángulos de bordes redondeados; las calles (swimlanes) asignan la responsabilidad de cada actividad a un rol u organización; la barra horizontal de bifurcación (fork) divide un flujo en múltiples flujos concurrentes; la barra de unión (join) sincroniza varios flujos concurrentes en uno solo; y el rombo indica una decisión/fusión con caminos excluyentes.",
+      "incorrect": "Un diagrama de actividades puede tener múltiples nodos finales (o ninguno en procesos continuos). El círculo sólido es el nodo inicial, no una actividad."
+    }
   },
   {
     "id": 136,
@@ -3290,7 +3965,12 @@ const QUESTIONS_DATA = [
         "text": "El estado final de una actividad y representa la conclusión de todos los flujos de un proceso",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Unidad 4: Diagramas de Actividades (UML)",
+    "justification": {
+      "correct": "En los Diagramas de Actividades de UML: las actividades se representan con rectángulos de bordes redondeados; las calles (swimlanes) asignan la responsabilidad de cada actividad a un rol u organización; la barra horizontal de bifurcación (fork) divide un flujo en múltiples flujos concurrentes; la barra de unión (join) sincroniza varios flujos concurrentes en uno solo; y el rombo indica una decisión/fusión con caminos excluyentes.",
+      "incorrect": "Un diagrama de actividades puede tener múltiples nodos finales (o ninguno en procesos continuos). El círculo sólido es el nodo inicial, no una actividad."
+    }
   },
   {
     "id": 137,
@@ -3314,7 +3994,12 @@ const QUESTIONS_DATA = [
         "text": "Bifurcación, divide el flujo de una sola actividad en dos actividades simultáneas.",
         "isCorrect": true
       }
-    ]
+    ],
+    "theme": "Unidad 4: Diagramas de Actividades (UML)",
+    "justification": {
+      "correct": "En los Diagramas de Actividades de UML: las actividades se representan con rectángulos de bordes redondeados; las calles (swimlanes) asignan la responsabilidad de cada actividad a un rol u organización; la barra horizontal de bifurcación (fork) divide un flujo en múltiples flujos concurrentes; la barra de unión (join) sincroniza varios flujos concurrentes en uno solo; y el rombo indica una decisión/fusión con caminos excluyentes.",
+      "incorrect": "Un diagrama de actividades puede tener múltiples nodos finales (o ninguno en procesos continuos). El círculo sólido es el nodo inicial, no una actividad."
+    }
   },
   {
     "id": 138,
@@ -3338,7 +4023,12 @@ const QUESTIONS_DATA = [
         "text": "Una decisión y siempre tiene, al menos, dos caminos que se separan.",
         "isCorrect": true
       }
-    ]
+    ],
+    "theme": "Unidad 4: Diagramas de Actividades (UML)",
+    "justification": {
+      "correct": "En los Diagramas de Actividades de UML: las actividades se representan con rectángulos de bordes redondeados; las calles (swimlanes) asignan la responsabilidad de cada actividad a un rol u organización; la barra horizontal de bifurcación (fork) divide un flujo en múltiples flujos concurrentes; la barra de unión (join) sincroniza varios flujos concurrentes en uno solo; y el rombo indica una decisión/fusión con caminos excluyentes.",
+      "incorrect": "Un diagrama de actividades puede tener múltiples nodos finales (o ninguno en procesos continuos). El círculo sólido es el nodo inicial, no una actividad."
+    }
   },
   {
     "id": 139,
@@ -3362,7 +4052,12 @@ const QUESTIONS_DATA = [
         "text": "Indicar como cambia el estado de los objetos al realizar determinadas acciones",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Unidad 4 / 6: Paradigma Orientado a Objetos y Diagrama de Clases (UML)",
+    "justification": {
+      "correct": "En los Diagramas de Actividades de UML: las actividades se representan con rectángulos de bordes redondeados; las calles (swimlanes) asignan la responsabilidad de cada actividad a un rol u organización; la barra horizontal de bifurcación (fork) divide un flujo en múltiples flujos concurrentes; la barra de unión (join) sincroniza varios flujos concurrentes en uno solo; y el rombo indica una decisión/fusión con caminos excluyentes.",
+      "incorrect": "Un diagrama de actividades puede tener múltiples nodos finales (o ninguno en procesos continuos). El círculo sólido es el nodo inicial, no una actividad."
+    }
   },
   {
     "id": 140,
@@ -3386,7 +4081,12 @@ const QUESTIONS_DATA = [
         "text": "Un enlace estático se resuelve en tiempo de compilación",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Unidad 4 / 6: Paradigma Orientado a Objetos y Diagrama de Clases (UML)",
+    "justification": {
+      "correct": "En el Paradigma Orientado a Objetos: una Clase es la plantilla que define atributos y comportamientos; un Objeto es una Instancia concreta de una clase caracterizada por Identidad, Estado y Comportamiento. El Encapsulamiento oculta la estructura interna permitiendo acceso solo por su interfaz; el Polimorfismo permite responder de distinta forma a un mismo mensaje; y una Clase Abstracta NO puede ser instanciada directamente.",
+      "incorrect": "Afirmar que se pueden crear instancias de una clase abstracta es una incorrección clásica en POO. Las nuevas clases heredan de otras clases (superclases), no de 'objetos padre'. La independencia no es una propiedad fundamental de objetos ya que estos colaboran enviándose mensajes."
+    }
   },
   {
     "id": 141,
@@ -3418,7 +4118,12 @@ const QUESTIONS_DATA = [
         "text": "Casos de Uso",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Unidad 4: Modelado de Casos de Uso (UML)",
+    "justification": {
+      "correct": "La afirmación correcta (\"Multiplicidad\"; \"Asociaciones\") se deriva rigurosamente de la teoría de Unidad 4: Modelado de Casos de Uso (UML), definiendo los principios y normas expuestos en la bibliografía oficial de la cátedra.",
+      "incorrect": "Las alternativas (\"Actores\"; \"Roles\"; \"Inclusión\") corresponden a conceptos ajenos a la formulación o incurren en contradicciones directas con la teoría de la unidad."
+    }
   },
   {
     "id": 142,
@@ -3442,7 +4147,12 @@ const QUESTIONS_DATA = [
         "text": "Reusabilidad",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Metodologías Ágiles: Programación Extrema (XP)",
+    "justification": {
+      "correct": "En el Paradigma Orientado a Objetos: una Clase es la plantilla que define atributos y comportamientos; un Objeto es una Instancia concreta de una clase caracterizada por Identidad, Estado y Comportamiento. El Encapsulamiento oculta la estructura interna permitiendo acceso solo por su interfaz; el Polimorfismo permite responder de distinta forma a un mismo mensaje; y una Clase Abstracta NO puede ser instanciada directamente.",
+      "incorrect": "Afirmar que se pueden crear instancias de una clase abstracta es una incorrección clásica en POO. Las nuevas clases heredan de otras clases (superclases), no de 'objetos padre'. La independencia no es una propiedad fundamental de objetos ya que estos colaboran enviándose mensajes."
+    }
   },
   {
     "id": 143,
@@ -3466,7 +4176,12 @@ const QUESTIONS_DATA = [
         "text": "Encapsulamiento",
         "isCorrect": true
       }
-    ]
+    ],
+    "theme": "Unidad 4 / 6: Paradigma Orientado a Objetos y Diagrama de Clases (UML)",
+    "justification": {
+      "correct": "En el Paradigma Orientado a Objetos: una Clase es la plantilla que define atributos y comportamientos; un Objeto es una Instancia concreta de una clase caracterizada por Identidad, Estado y Comportamiento. El Encapsulamiento oculta la estructura interna permitiendo acceso solo por su interfaz; el Polimorfismo permite responder de distinta forma a un mismo mensaje; y una Clase Abstracta NO puede ser instanciada directamente.",
+      "incorrect": "Afirmar que se pueden crear instancias de una clase abstracta es una incorrección clásica en POO. Las nuevas clases heredan de otras clases (superclases), no de 'objetos padre'. La independencia no es una propiedad fundamental de objetos ya que estos colaboran enviándose mensajes."
+    }
   },
   {
     "id": 144,
@@ -3490,7 +4205,12 @@ const QUESTIONS_DATA = [
         "text": "Agregación",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Unidad 4 / 6: Paradigma Orientado a Objetos y Diagrama de Clases (UML)",
+    "justification": {
+      "correct": "En UML: la Agregación (rombo vacío) modela una relación 'todo-parte' compartida o débil (ej. un Curso y sus Asignaturas, un Vehículo y sus ruedas/motor). La Composición (rombo sombreado) es una agregación fuerte donde el ciclo de vida de las partes depende del compuesto (ej. Libro y Capítulos: si el libro desaparece, el capítulo deja de existir). La Generalización representa la herencia (Vehículo <- Coche).",
+      "incorrect": "Confundir rombo vacío con rombo relleno o afirmar que en la composición las partes subsisten de forma independiente tras la destrucción del todo es conceptualmente incorrecto en UML."
+    }
   },
   {
     "id": 145,
@@ -3514,7 +4234,12 @@ const QUESTIONS_DATA = [
         "text": "Herencia",
         "isCorrect": true
       }
-    ]
+    ],
+    "theme": "Unidad 4 / 6: Paradigma Orientado a Objetos y Diagrama de Clases (UML)",
+    "justification": {
+      "correct": "En el Paradigma Orientado a Objetos: una Clase es la plantilla que define atributos y comportamientos; un Objeto es una Instancia concreta de una clase caracterizada por Identidad, Estado y Comportamiento. El Encapsulamiento oculta la estructura interna permitiendo acceso solo por su interfaz; el Polimorfismo permite responder de distinta forma a un mismo mensaje; y una Clase Abstracta NO puede ser instanciada directamente.",
+      "incorrect": "Afirmar que se pueden crear instancias de una clase abstracta es una incorrección clásica en POO. Las nuevas clases heredan de otras clases (superclases), no de 'objetos padre'. La independencia no es una propiedad fundamental de objetos ya que estos colaboran enviándose mensajes."
+    }
   },
   {
     "id": 146,
@@ -3538,7 +4263,12 @@ const QUESTIONS_DATA = [
         "text": "El pase de propiedades de una subclase a una clase",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Unidad 4 / 6: Paradigma Orientado a Objetos y Diagrama de Clases (UML)",
+    "justification": {
+      "correct": "En el Paradigma Orientado a Objetos: una Clase es la plantilla que define atributos y comportamientos; un Objeto es una Instancia concreta de una clase caracterizada por Identidad, Estado y Comportamiento. El Encapsulamiento oculta la estructura interna permitiendo acceso solo por su interfaz; el Polimorfismo permite responder de distinta forma a un mismo mensaje; y una Clase Abstracta NO puede ser instanciada directamente.",
+      "incorrect": "Afirmar que se pueden crear instancias de una clase abstracta es una incorrección clásica en POO. Las nuevas clases heredan de otras clases (superclases), no de 'objetos padre'. La independencia no es una propiedad fundamental de objetos ya que estos colaboran enviándose mensajes."
+    }
   },
   {
     "id": 147,
@@ -3562,7 +4292,12 @@ const QUESTIONS_DATA = [
         "text": "Crear un objeto a partir de la clase",
         "isCorrect": true
       }
-    ]
+    ],
+    "theme": "Unidad 4 / 6: Paradigma Orientado a Objetos y Diagrama de Clases (UML)",
+    "justification": {
+      "correct": "En el Paradigma Orientado a Objetos: una Clase es la plantilla que define atributos y comportamientos; un Objeto es una Instancia concreta de una clase caracterizada por Identidad, Estado y Comportamiento. El Encapsulamiento oculta la estructura interna permitiendo acceso solo por su interfaz; el Polimorfismo permite responder de distinta forma a un mismo mensaje; y una Clase Abstracta NO puede ser instanciada directamente.",
+      "incorrect": "Afirmar que se pueden crear instancias de una clase abstracta es una incorrección clásica en POO. Las nuevas clases heredan de otras clases (superclases), no de 'objetos padre'. La independencia no es una propiedad fundamental de objetos ya que estos colaboran enviándose mensajes."
+    }
   },
   {
     "id": 148,
@@ -3586,7 +4321,12 @@ const QUESTIONS_DATA = [
         "text": "Creamos un objeto a partir de la clase.",
         "isCorrect": true
       }
-    ]
+    ],
+    "theme": "Unidad 4 / 6: Paradigma Orientado a Objetos y Diagrama de Clases (UML)",
+    "justification": {
+      "correct": "En el Paradigma Orientado a Objetos: una Clase es la plantilla que define atributos y comportamientos; un Objeto es una Instancia concreta de una clase caracterizada por Identidad, Estado y Comportamiento. El Encapsulamiento oculta la estructura interna permitiendo acceso solo por su interfaz; el Polimorfismo permite responder de distinta forma a un mismo mensaje; y una Clase Abstracta NO puede ser instanciada directamente.",
+      "incorrect": "Afirmar que se pueden crear instancias de una clase abstracta es una incorrección clásica en POO. Las nuevas clases heredan de otras clases (superclases), no de 'objetos padre'. La independencia no es una propiedad fundamental de objetos ya que estos colaboran enviándose mensajes."
+    }
   },
   {
     "id": 149,
@@ -3614,7 +4354,12 @@ const QUESTIONS_DATA = [
         "text": "Un Mensaje es el Algoritmo asociado a un objeto (o a una clase de objetos) y cuya ejecución se desencadena tras la recepción de un método.",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Unidad 4 / 6: Paradigma Orientado a Objetos y Diagrama de Clases (UML)",
+    "justification": {
+      "correct": "La afirmación correcta (\"Los objetos colaboran e interactúan entre sí por medio de mensajes\") se deriva rigurosamente de la teoría de Unidad 4 / 6: Paradigma Orientado a Objetos y Diagrama de Clases (UML), definiendo los principios y normas expuestos en la bibliografía oficial de la cátedra.",
+      "incorrect": "Las alternativas (\"Sólo cuando recibe un mensaje, el objeto ejecuta una acción\"; \"Los objetos responden a los mensajes mediante los atributos que tiene definidos\"; \"Siempre que un objeto envíe mensajes sintácticamente iguales a objetos de distinto tipo, todos ellos ejecutan la misma acción.\") corresponden a conceptos ajenos a la formulación o incurren en contradicciones directas con la teoría de la unidad."
+    }
   },
   {
     "id": 150,
@@ -3642,7 +4387,12 @@ const QUESTIONS_DATA = [
         "text": "Los Objetos se analizan desde lo particular a lo general.",
         "isCorrect": true
       }
-    ]
+    ],
+    "theme": "Unidad 4 / 6: Paradigma Orientado a Objetos y Diagrama de Clases (UML)",
+    "justification": {
+      "correct": "La afirmación correcta (\"Se ven a los sistemas como un conjunto de objetos que colaboran entre sí.\"; \"Los Objetos se analizan desde lo particular a lo general.\") se deriva rigurosamente de la teoría de Unidad 4 / 6: Paradigma Orientado a Objetos y Diagrama de Clases (UML), definiendo los principios y normas expuestos en la bibliografía oficial de la cátedra.",
+      "incorrect": "Las alternativas (\"Las Propiedades del Objeto se representan en sus métodos.\"; \"Los Objetos se analizan desde lo general a lo particular.\"; \"Cualquiera de las clases se puede instanciar.\") corresponden a conceptos ajenos a la formulación o incurren en contradicciones directas con la teoría de la unidad."
+    }
   },
   {
     "id": 151,
@@ -3666,7 +4416,12 @@ const QUESTIONS_DATA = [
         "text": "Asociación",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Unidad 4 / 6: Paradigma Orientado a Objetos y Diagrama de Clases (UML)",
+    "justification": {
+      "correct": "En UML: la Agregación (rombo vacío) modela una relación 'todo-parte' compartida o débil (ej. un Curso y sus Asignaturas, un Vehículo y sus ruedas/motor). La Composición (rombo sombreado) es una agregación fuerte donde el ciclo de vida de las partes depende del compuesto (ej. Libro y Capítulos: si el libro desaparece, el capítulo deja de existir). La Generalización representa la herencia (Vehículo <- Coche).",
+      "incorrect": "Confundir rombo vacío con rombo relleno o afirmar que en la composición las partes subsisten de forma independiente tras la destrucción del todo es conceptualmente incorrecto en UML."
+    }
   },
   {
     "id": 152,
@@ -3690,7 +4445,12 @@ const QUESTIONS_DATA = [
         "text": "Asociación",
         "isCorrect": true
       }
-    ]
+    ],
+    "theme": "Unidad 4 / 6: Paradigma Orientado a Objetos y Diagrama de Clases (UML)",
+    "justification": {
+      "correct": "En UML: la Agregación (rombo vacío) modela una relación 'todo-parte' compartida o débil (ej. un Curso y sus Asignaturas, un Vehículo y sus ruedas/motor). La Composición (rombo sombreado) es una agregación fuerte donde el ciclo de vida de las partes depende del compuesto (ej. Libro y Capítulos: si el libro desaparece, el capítulo deja de existir). La Generalización representa la herencia (Vehículo <- Coche).",
+      "incorrect": "Confundir rombo vacío con rombo relleno o afirmar que en la composición las partes subsisten de forma independiente tras la destrucción del todo es conceptualmente incorrecto en UML."
+    }
   },
   {
     "id": 153,
@@ -3714,7 +4474,12 @@ const QUESTIONS_DATA = [
         "text": "Agregación",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Unidad 4 / 6: Paradigma Orientado a Objetos y Diagrama de Clases (UML)",
+    "justification": {
+      "correct": "En UML: la Agregación (rombo vacío) modela una relación 'todo-parte' compartida o débil (ej. un Curso y sus Asignaturas, un Vehículo y sus ruedas/motor). La Composición (rombo sombreado) es una agregación fuerte donde el ciclo de vida de las partes depende del compuesto (ej. Libro y Capítulos: si el libro desaparece, el capítulo deja de existir). La Generalización representa la herencia (Vehículo <- Coche).",
+      "incorrect": "Confundir rombo vacío con rombo relleno o afirmar que en la composición las partes subsisten de forma independiente tras la destrucción del todo es conceptualmente incorrecto en UML."
+    }
   },
   {
     "id": 154,
@@ -3738,7 +4503,12 @@ const QUESTIONS_DATA = [
         "text": "Una instancia de un Objeto",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Unidad 4 / 6: Paradigma Orientado a Objetos y Diagrama de Clases (UML)",
+    "justification": {
+      "correct": "En el Paradigma Orientado a Objetos: una Clase es la plantilla que define atributos y comportamientos; un Objeto es una Instancia concreta de una clase caracterizada por Identidad, Estado y Comportamiento. El Encapsulamiento oculta la estructura interna permitiendo acceso solo por su interfaz; el Polimorfismo permite responder de distinta forma a un mismo mensaje; y una Clase Abstracta NO puede ser instanciada directamente.",
+      "incorrect": "Afirmar que se pueden crear instancias de una clase abstracta es una incorrección clásica en POO. Las nuevas clases heredan de otras clases (superclases), no de 'objetos padre'. La independencia no es una propiedad fundamental de objetos ya que estos colaboran enviándose mensajes."
+    }
   },
   {
     "id": 155,
@@ -3762,7 +4532,12 @@ const QUESTIONS_DATA = [
         "text": "Un objeto es una instancia de una metaclase.",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Unidad 5: El Proceso Unificado de Desarrollo de Software (PUDS)",
+    "justification": {
+      "correct": "En el Paradigma Orientado a Objetos: una Clase es la plantilla que define atributos y comportamientos; un Objeto es una Instancia concreta de una clase caracterizada por Identidad, Estado y Comportamiento. El Encapsulamiento oculta la estructura interna permitiendo acceso solo por su interfaz; el Polimorfismo permite responder de distinta forma a un mismo mensaje; y una Clase Abstracta NO puede ser instanciada directamente.",
+      "incorrect": "Afirmar que se pueden crear instancias de una clase abstracta es una incorrección clásica en POO. Las nuevas clases heredan de otras clases (superclases), no de 'objetos padre'. La independencia no es una propiedad fundamental de objetos ya que estos colaboran enviándose mensajes."
+    }
   },
   {
     "id": 156,
@@ -3786,7 +4561,12 @@ const QUESTIONS_DATA = [
         "text": "Instancia",
         "isCorrect": true
       }
-    ]
+    ],
+    "theme": "Unidad 4 / 6: Paradigma Orientado a Objetos y Diagrama de Clases (UML)",
+    "justification": {
+      "correct": "En el Paradigma Orientado a Objetos: una Clase es la plantilla que define atributos y comportamientos; un Objeto es una Instancia concreta de una clase caracterizada por Identidad, Estado y Comportamiento. El Encapsulamiento oculta la estructura interna permitiendo acceso solo por su interfaz; el Polimorfismo permite responder de distinta forma a un mismo mensaje; y una Clase Abstracta NO puede ser instanciada directamente.",
+      "incorrect": "Afirmar que se pueden crear instancias de una clase abstracta es una incorrección clásica en POO. Las nuevas clases heredan de otras clases (superclases), no de 'objetos padre'. La independencia no es una propiedad fundamental de objetos ya que estos colaboran enviándose mensajes."
+    }
   },
   {
     "id": 157,
@@ -3810,7 +4590,12 @@ const QUESTIONS_DATA = [
         "text": "Herencia",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Unidad 4 / 6: Paradigma Orientado a Objetos y Diagrama de Clases (UML)",
+    "justification": {
+      "correct": "En el Paradigma Orientado a Objetos: una Clase es la plantilla que define atributos y comportamientos; un Objeto es una Instancia concreta de una clase caracterizada por Identidad, Estado y Comportamiento. El Encapsulamiento oculta la estructura interna permitiendo acceso solo por su interfaz; el Polimorfismo permite responder de distinta forma a un mismo mensaje; y una Clase Abstracta NO puede ser instanciada directamente.",
+      "incorrect": "Afirmar que se pueden crear instancias de una clase abstracta es una incorrección clásica en POO. Las nuevas clases heredan de otras clases (superclases), no de 'objetos padre'. La independencia no es una propiedad fundamental de objetos ya que estos colaboran enviándose mensajes."
+    }
   },
   {
     "id": 158,
@@ -3834,7 +4619,12 @@ const QUESTIONS_DATA = [
         "text": "Una de sus características es la reusabilidad.",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Unidad 4 / 6: Paradigma Orientado a Objetos y Diagrama de Clases (UML)",
+    "justification": {
+      "correct": "En el Paradigma Orientado a Objetos: una Clase es la plantilla que define atributos y comportamientos; un Objeto es una Instancia concreta de una clase caracterizada por Identidad, Estado y Comportamiento. El Encapsulamiento oculta la estructura interna permitiendo acceso solo por su interfaz; el Polimorfismo permite responder de distinta forma a un mismo mensaje; y una Clase Abstracta NO puede ser instanciada directamente.",
+      "incorrect": "Afirmar que se pueden crear instancias de una clase abstracta es una incorrección clásica en POO. Las nuevas clases heredan de otras clases (superclases), no de 'objetos padre'. La independencia no es una propiedad fundamental de objetos ya que estos colaboran enviándose mensajes."
+    }
   },
   {
     "id": 159,
@@ -3858,7 +4648,12 @@ const QUESTIONS_DATA = [
         "text": "Reusabilidad",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Unidad 4 / 6: Paradigma Orientado a Objetos y Diagrama de Clases (UML)",
+    "justification": {
+      "correct": "En el Paradigma Orientado a Objetos: una Clase es la plantilla que define atributos y comportamientos; un Objeto es una Instancia concreta de una clase caracterizada por Identidad, Estado y Comportamiento. El Encapsulamiento oculta la estructura interna permitiendo acceso solo por su interfaz; el Polimorfismo permite responder de distinta forma a un mismo mensaje; y una Clase Abstracta NO puede ser instanciada directamente.",
+      "incorrect": "Afirmar que se pueden crear instancias de una clase abstracta es una incorrección clásica en POO. Las nuevas clases heredan de otras clases (superclases), no de 'objetos padre'. La independencia no es una propiedad fundamental de objetos ya que estos colaboran enviándose mensajes."
+    }
   },
   {
     "id": 160,
@@ -3890,7 +4685,12 @@ const QUESTIONS_DATA = [
         "text": "Agregación",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Unidad 4 / 6: Paradigma Orientado a Objetos y Diagrama de Clases (UML)",
+    "justification": {
+      "correct": "En el Paradigma Orientado a Objetos: una Clase es la plantilla que define atributos y comportamientos; un Objeto es una Instancia concreta de una clase caracterizada por Identidad, Estado y Comportamiento. El Encapsulamiento oculta la estructura interna permitiendo acceso solo por su interfaz; el Polimorfismo permite responder de distinta forma a un mismo mensaje; y una Clase Abstracta NO puede ser instanciada directamente.",
+      "incorrect": "Afirmar que se pueden crear instancias de una clase abstracta es una incorrección clásica en POO. Las nuevas clases heredan de otras clases (superclases), no de 'objetos padre'. La independencia no es una propiedad fundamental de objetos ya que estos colaboran enviándose mensajes."
+    }
   },
   {
     "id": 161,
@@ -3914,7 +4714,12 @@ const QUESTIONS_DATA = [
         "text": "Independencia",
         "isCorrect": true
       }
-    ]
+    ],
+    "theme": "Unidad 4 / 6: Paradigma Orientado a Objetos y Diagrama de Clases (UML)",
+    "justification": {
+      "correct": "En el Paradigma Orientado a Objetos: una Clase es la plantilla que define atributos y comportamientos; un Objeto es una Instancia concreta de una clase caracterizada por Identidad, Estado y Comportamiento. El Encapsulamiento oculta la estructura interna permitiendo acceso solo por su interfaz; el Polimorfismo permite responder de distinta forma a un mismo mensaje; y una Clase Abstracta NO puede ser instanciada directamente.",
+      "incorrect": "Afirmar que se pueden crear instancias de una clase abstracta es una incorrección clásica en POO. Las nuevas clases heredan de otras clases (superclases), no de 'objetos padre'. La independencia no es una propiedad fundamental de objetos ya que estos colaboran enviándose mensajes."
+    }
   },
   {
     "id": 162,
@@ -3942,7 +4747,12 @@ const QUESTIONS_DATA = [
         "text": "El estado de un Objeto es totalmente independiente a su comportamiento.",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Unidad 4 / 6: Paradigma Orientado a Objetos y Diagrama de Clases (UML)",
+    "justification": {
+      "correct": "En el Paradigma Orientado a Objetos: una Clase es la plantilla que define atributos y comportamientos; un Objeto es una Instancia concreta de una clase caracterizada por Identidad, Estado y Comportamiento. El Encapsulamiento oculta la estructura interna permitiendo acceso solo por su interfaz; el Polimorfismo permite responder de distinta forma a un mismo mensaje; y una Clase Abstracta NO puede ser instanciada directamente.",
+      "incorrect": "Afirmar que se pueden crear instancias de una clase abstracta es una incorrección clásica en POO. Las nuevas clases heredan de otras clases (superclases), no de 'objetos padre'. La independencia no es una propiedad fundamental de objetos ya que estos colaboran enviándose mensajes."
+    }
   },
   {
     "id": 163,
@@ -3966,7 +4776,12 @@ const QUESTIONS_DATA = [
         "text": "Un vehículo tiene motor, ruedas, dirección y chasis.",
         "isCorrect": true
       }
-    ]
+    ],
+    "theme": "Metodologías Ágiles: Programación Extrema (XP)",
+    "justification": {
+      "correct": "En UML: la Agregación (rombo vacío) modela una relación 'todo-parte' compartida o débil (ej. un Curso y sus Asignaturas, un Vehículo y sus ruedas/motor). La Composición (rombo sombreado) es una agregación fuerte donde el ciclo de vida de las partes depende del compuesto (ej. Libro y Capítulos: si el libro desaparece, el capítulo deja de existir). La Generalización representa la herencia (Vehículo <- Coche).",
+      "incorrect": "Confundir rombo vacío con rombo relleno o afirmar que en la composición las partes subsisten de forma independiente tras la destrucción del todo es conceptualmente incorrecto en UML."
+    }
   },
   {
     "id": 164,
@@ -3990,7 +4805,12 @@ const QUESTIONS_DATA = [
         "text": "Al enviarle un Mensaje a un objeto, este responde activando el Método asociado al mismo.",
         "isCorrect": true
       }
-    ]
+    ],
+    "theme": "Unidad 4 / 6: Paradigma Orientado a Objetos y Diagrama de Clases (UML)",
+    "justification": {
+      "correct": "En el Paradigma Orientado a Objetos: una Clase es la plantilla que define atributos y comportamientos; un Objeto es una Instancia concreta de una clase caracterizada por Identidad, Estado y Comportamiento. El Encapsulamiento oculta la estructura interna permitiendo acceso solo por su interfaz; el Polimorfismo permite responder de distinta forma a un mismo mensaje; y una Clase Abstracta NO puede ser instanciada directamente.",
+      "incorrect": "Afirmar que se pueden crear instancias de una clase abstracta es una incorrección clásica en POO. Las nuevas clases heredan de otras clases (superclases), no de 'objetos padre'. La independencia no es una propiedad fundamental de objetos ya que estos colaboran enviándose mensajes."
+    }
   },
   {
     "id": 165,
@@ -4018,7 +4838,12 @@ const QUESTIONS_DATA = [
         "text": "Se utilizan para representar aquellas características propias del objeto y a los objetos con los que deberá colaborar a lo largo de su vida → Atributos",
         "isCorrect": true
       }
-    ]
+    ],
+    "theme": "Unidad 4 / 6: Paradigma Orientado a Objetos y Diagrama de Clases (UML)",
+    "justification": {
+      "correct": "En el Paradigma Orientado a Objetos: una Clase es la plantilla que define atributos y comportamientos; un Objeto es una Instancia concreta de una clase caracterizada por Identidad, Estado y Comportamiento. El Encapsulamiento oculta la estructura interna permitiendo acceso solo por su interfaz; el Polimorfismo permite responder de distinta forma a un mismo mensaje; y una Clase Abstracta NO puede ser instanciada directamente.",
+      "incorrect": "Afirmar que se pueden crear instancias de una clase abstracta es una incorrección clásica en POO. Las nuevas clases heredan de otras clases (superclases), no de 'objetos padre'. La independencia no es una propiedad fundamental de objetos ya que estos colaboran enviándose mensajes."
+    }
   },
   {
     "id": 166,
@@ -4046,7 +4871,12 @@ const QUESTIONS_DATA = [
         "text": "Cada átomo de comportamiento que se desencadena a consecuencia de un estímulo externo, representado en forma de mensaje enviado por otro objeto → Metodo",
         "isCorrect": true
       }
-    ]
+    ],
+    "theme": "Unidad 4 / 6: Paradigma Orientado a Objetos y Diagrama de Clases (UML)",
+    "justification": {
+      "correct": "En el Paradigma Orientado a Objetos: una Clase es la plantilla que define atributos y comportamientos; un Objeto es una Instancia concreta de una clase caracterizada por Identidad, Estado y Comportamiento. El Encapsulamiento oculta la estructura interna permitiendo acceso solo por su interfaz; el Polimorfismo permite responder de distinta forma a un mismo mensaje; y una Clase Abstracta NO puede ser instanciada directamente.",
+      "incorrect": "Afirmar que se pueden crear instancias de una clase abstracta es una incorrección clásica en POO. Las nuevas clases heredan de otras clases (superclases), no de 'objetos padre'. La independencia no es una propiedad fundamental de objetos ya que estos colaboran enviándose mensajes."
+    }
   },
   {
     "id": 167,
@@ -4070,7 +4900,12 @@ const QUESTIONS_DATA = [
         "text": "Un vehículo tiene motor, ruedas, dirección y chasis",
         "isCorrect": true
       }
-    ]
+    ],
+    "theme": "Metodologías Ágiles: Programación Extrema (XP)",
+    "justification": {
+      "correct": "En UML: la Agregación (rombo vacío) modela una relación 'todo-parte' compartida o débil (ej. un Curso y sus Asignaturas, un Vehículo y sus ruedas/motor). La Composición (rombo sombreado) es una agregación fuerte donde el ciclo de vida de las partes depende del compuesto (ej. Libro y Capítulos: si el libro desaparece, el capítulo deja de existir). La Generalización representa la herencia (Vehículo <- Coche).",
+      "incorrect": "Confundir rombo vacío con rombo relleno o afirmar que en la composición las partes subsisten de forma independiente tras la destrucción del todo es conceptualmente incorrecto en UML."
+    }
   },
   {
     "id": 168,
@@ -4098,7 +4933,12 @@ const QUESTIONS_DATA = [
         "text": "Es una forma fuerte de agregación",
         "isCorrect": true
       }
-    ]
+    ],
+    "theme": "Unidad 4 / 6: Paradigma Orientado a Objetos y Diagrama de Clases (UML)",
+    "justification": {
+      "correct": "En UML: la Agregación (rombo vacío) modela una relación 'todo-parte' compartida o débil (ej. un Curso y sus Asignaturas, un Vehículo y sus ruedas/motor). La Composición (rombo sombreado) es una agregación fuerte donde el ciclo de vida de las partes depende del compuesto (ej. Libro y Capítulos: si el libro desaparece, el capítulo deja de existir). La Generalización representa la herencia (Vehículo <- Coche).",
+      "incorrect": "Confundir rombo vacío con rombo relleno o afirmar que en la composición las partes subsisten de forma independiente tras la destrucción del todo es conceptualmente incorrecto en UML."
+    }
   },
   {
     "id": 169,
@@ -4110,7 +4950,12 @@ const QUESTIONS_DATA = [
         "text": "La b) y además, la agregación se representa en el diagrama de clases mediante una línea de asociación entre las clases implicadas, finalizada en un rombo vacío en el extremo del \"todo\" (siendo b: \"La agregación expresa una relación 'todo / parte' o 'forma parte de' entre los objetos implicados. La composición es una forma más fuerte de agregación, de forma que si el 'objeto compuesto' es eliminado o desaparece, el 'objeto componente' deja de existir.\")",
         "isCorrect": true
       }
-    ]
+    ],
+    "theme": "Metodologías Ágiles: Programación Extrema (XP)",
+    "justification": {
+      "correct": "En UML: la Agregación (rombo vacío) modela una relación 'todo-parte' compartida o débil (ej. un Curso y sus Asignaturas, un Vehículo y sus ruedas/motor). La Composición (rombo sombreado) es una agregación fuerte donde el ciclo de vida de las partes depende del compuesto (ej. Libro y Capítulos: si el libro desaparece, el capítulo deja de existir). La Generalización representa la herencia (Vehículo <- Coche).",
+      "incorrect": "Confundir rombo vacío con rombo relleno o afirmar que en la composición las partes subsisten de forma independiente tras la destrucción del todo es conceptualmente incorrecto en UML."
+    }
   },
   {
     "id": 170,
@@ -4134,7 +4979,12 @@ const QUESTIONS_DATA = [
         "text": "Agregación",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Unidad 4 / 6: Paradigma Orientado a Objetos y Diagrama de Clases (UML)",
+    "justification": {
+      "correct": "En UML: la Agregación (rombo vacío) modela una relación 'todo-parte' compartida o débil (ej. un Curso y sus Asignaturas, un Vehículo y sus ruedas/motor). La Composición (rombo sombreado) es una agregación fuerte donde el ciclo de vida de las partes depende del compuesto (ej. Libro y Capítulos: si el libro desaparece, el capítulo deja de existir). La Generalización representa la herencia (Vehículo <- Coche).",
+      "incorrect": "Confundir rombo vacío con rombo relleno o afirmar que en la composición las partes subsisten de forma independiente tras la destrucción del todo es conceptualmente incorrecto en UML."
+    }
   },
   {
     "id": 171,
@@ -4158,7 +5008,12 @@ const QUESTIONS_DATA = [
         "text": "Comportamiento",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Unidad 4 / 6: Paradigma Orientado a Objetos y Diagrama de Clases (UML)",
+    "justification": {
+      "correct": "En el Paradigma Orientado a Objetos: una Clase es la plantilla que define atributos y comportamientos; un Objeto es una Instancia concreta de una clase caracterizada por Identidad, Estado y Comportamiento. El Encapsulamiento oculta la estructura interna permitiendo acceso solo por su interfaz; el Polimorfismo permite responder de distinta forma a un mismo mensaje; y una Clase Abstracta NO puede ser instanciada directamente.",
+      "incorrect": "Afirmar que se pueden crear instancias de una clase abstracta es una incorrección clásica en POO. Las nuevas clases heredan de otras clases (superclases), no de 'objetos padre'. La independencia no es una propiedad fundamental de objetos ya que estos colaboran enviándose mensajes."
+    }
   },
   {
     "id": 172,
@@ -4182,7 +5037,12 @@ const QUESTIONS_DATA = [
         "text": "No existen clases sin instancias",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Unidad 4 / 6: Paradigma Orientado a Objetos y Diagrama de Clases (UML)",
+    "justification": {
+      "correct": "En el Paradigma Orientado a Objetos: una Clase es la plantilla que define atributos y comportamientos; un Objeto es una Instancia concreta de una clase caracterizada por Identidad, Estado y Comportamiento. El Encapsulamiento oculta la estructura interna permitiendo acceso solo por su interfaz; el Polimorfismo permite responder de distinta forma a un mismo mensaje; y una Clase Abstracta NO puede ser instanciada directamente.",
+      "incorrect": "Afirmar que se pueden crear instancias de una clase abstracta es una incorrección clásica en POO. Las nuevas clases heredan de otras clases (superclases), no de 'objetos padre'. La independencia no es una propiedad fundamental de objetos ya que estos colaboran enviándose mensajes."
+    }
   },
   {
     "id": 173,
@@ -4206,7 +5066,12 @@ const QUESTIONS_DATA = [
         "text": "Ser instanciada",
         "isCorrect": true
       }
-    ]
+    ],
+    "theme": "Unidad 4 / 6: Paradigma Orientado a Objetos y Diagrama de Clases (UML)",
+    "justification": {
+      "correct": "En el Paradigma Orientado a Objetos: una Clase es la plantilla que define atributos y comportamientos; un Objeto es una Instancia concreta de una clase caracterizada por Identidad, Estado y Comportamiento. El Encapsulamiento oculta la estructura interna permitiendo acceso solo por su interfaz; el Polimorfismo permite responder de distinta forma a un mismo mensaje; y una Clase Abstracta NO puede ser instanciada directamente.",
+      "incorrect": "Afirmar que se pueden crear instancias de una clase abstracta es una incorrección clásica en POO. Las nuevas clases heredan de otras clases (superclases), no de 'objetos padre'. La independencia no es una propiedad fundamental de objetos ya que estos colaboran enviándose mensajes."
+    }
   },
   {
     "id": 174,
@@ -4230,7 +5095,12 @@ const QUESTIONS_DATA = [
         "text": "Préstamo como Clase Asociación",
         "isCorrect": true
       }
-    ]
+    ],
+    "theme": "Unidad 4 / 6: Paradigma Orientado a Objetos y Diagrama de Clases (UML)",
+    "justification": {
+      "correct": "En UML, una Clase Asociación (ej. Préstamo conectada con línea punteada entre Alumno y Libro) se utiliza cuando la relación entre dos clases tiene atributos propios (como la fecha de préstamo) que dependen conjuntamente de ambas instancias.",
+      "incorrect": "No es una subclase ni una agregación; es una asociación dotada de propiedades de clase."
+    }
   },
   {
     "id": 175,
@@ -4254,7 +5124,12 @@ const QUESTIONS_DATA = [
         "text": "Clase",
         "isCorrect": true
       }
-    ]
+    ],
+    "theme": "Unidad 4 / 6: Paradigma Orientado a Objetos y Diagrama de Clases (UML)",
+    "justification": {
+      "correct": "La afirmación correcta (\"Clase\") se deriva rigurosamente de la teoría de Unidad 4 / 6: Paradigma Orientado a Objetos y Diagrama de Clases (UML), definiendo los principios y normas expuestos en la bibliografía oficial de la cátedra.",
+      "incorrect": "Las alternativas (\"Comportamiento del Objeto\"; \"Atributo\"; \"Instancias de Objeto\") corresponden a conceptos ajenos a la formulación o incurren en contradicciones directas con la teoría de la unidad."
+    }
   },
   {
     "id": 176,
@@ -4274,7 +5149,12 @@ const QUESTIONS_DATA = [
         "text": "Opción C",
         "isCorrect": true
       }
-    ]
+    ],
+    "theme": "Unidad 5: El Proceso Unificado de Desarrollo de Software (PUDS)",
+    "justification": {
+      "correct": "En el Proceso Unificado de Desarrollo de Software (PUDS): las 4 fases secuenciales son Inicio (viabilidad y riesgos críticos), Elaboración (establecer la línea base arquitectónica y detallar la mayoría de casos de uso), Construcción (desarrollo masivo del software en múltiples iteraciones) y Transición (puesta en marcha, versión beta, formación de usuarios y aprobación final). El PUDS es dirigido por casos de uso, centrado en la arquitectura, iterativo e incremental. La dimensión dinámica se expresa en ciclos, fases, iteraciones e hitos.",
+      "incorrect": "El PUDS no tiene una 5ta fase llamada 'Entrega'. Las iteraciones dentro de cada fase no dedican el mismo esfuerzo a los flujos: la fase de Elaboración concentra el análisis, mientras que la Construcción concentra la implementación."
+    }
   },
   {
     "id": 177,
@@ -4302,7 +5182,12 @@ const QUESTIONS_DATA = [
         "text": "Obtener una comprensión detallada de los requisitos especificando la mayoría de los Casos de Uso",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Unidad 5: El Proceso Unificado de Desarrollo de Software (PUDS)",
+    "justification": {
+      "correct": "En el Proceso Unificado de Desarrollo de Software (PUDS): las 4 fases secuenciales son Inicio (viabilidad y riesgos críticos), Elaboración (establecer la línea base arquitectónica y detallar la mayoría de casos de uso), Construcción (desarrollo masivo del software en múltiples iteraciones) y Transición (puesta en marcha, versión beta, formación de usuarios y aprobación final). El PUDS es dirigido por casos de uso, centrado en la arquitectura, iterativo e incremental. La dimensión dinámica se expresa en ciclos, fases, iteraciones e hitos.",
+      "incorrect": "El PUDS no tiene una 5ta fase llamada 'Entrega'. Las iteraciones dentro de cada fase no dedican el mismo esfuerzo a los flujos: la fase de Elaboración concentra el análisis, mientras que la Construcción concentra la implementación."
+    }
   },
   {
     "id": 178,
@@ -4326,7 +5211,12 @@ const QUESTIONS_DATA = [
         "text": "Inicio",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Unidad 5: El Proceso Unificado de Desarrollo de Software (PUDS)",
+    "justification": {
+      "correct": "En el Proceso Unificado de Desarrollo de Software (PUDS): las 4 fases secuenciales son Inicio (viabilidad y riesgos críticos), Elaboración (establecer la línea base arquitectónica y detallar la mayoría de casos de uso), Construcción (desarrollo masivo del software en múltiples iteraciones) y Transición (puesta en marcha, versión beta, formación de usuarios y aprobación final). El PUDS es dirigido por casos de uso, centrado en la arquitectura, iterativo e incremental. La dimensión dinámica se expresa en ciclos, fases, iteraciones e hitos.",
+      "incorrect": "El PUDS no tiene una 5ta fase llamada 'Entrega'. Las iteraciones dentro de cada fase no dedican el mismo esfuerzo a los flujos: la fase de Elaboración concentra el análisis, mientras que la Construcción concentra la implementación."
+    }
   },
   {
     "id": 179,
@@ -4350,7 +5240,12 @@ const QUESTIONS_DATA = [
         "text": "Elaboración",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Unidad 5: El Proceso Unificado de Desarrollo de Software (PUDS)",
+    "justification": {
+      "correct": "En el Proceso Unificado de Desarrollo de Software (PUDS): las 4 fases secuenciales son Inicio (viabilidad y riesgos críticos), Elaboración (establecer la línea base arquitectónica y detallar la mayoría de casos de uso), Construcción (desarrollo masivo del software en múltiples iteraciones) y Transición (puesta en marcha, versión beta, formación de usuarios y aprobación final). El PUDS es dirigido por casos de uso, centrado en la arquitectura, iterativo e incremental. La dimensión dinámica se expresa en ciclos, fases, iteraciones e hitos.",
+      "incorrect": "El PUDS no tiene una 5ta fase llamada 'Entrega'. Las iteraciones dentro de cada fase no dedican el mismo esfuerzo a los flujos: la fase de Elaboración concentra el análisis, mientras que la Construcción concentra la implementación."
+    }
   },
   {
     "id": 180,
@@ -4374,7 +5269,12 @@ const QUESTIONS_DATA = [
         "text": "Elaboración",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Unidad 5: El Proceso Unificado de Desarrollo de Software (PUDS)",
+    "justification": {
+      "correct": "En el Proceso Unificado de Desarrollo de Software (PUDS): las 4 fases secuenciales son Inicio (viabilidad y riesgos críticos), Elaboración (establecer la línea base arquitectónica y detallar la mayoría de casos de uso), Construcción (desarrollo masivo del software en múltiples iteraciones) y Transición (puesta en marcha, versión beta, formación de usuarios y aprobación final). El PUDS es dirigido por casos de uso, centrado en la arquitectura, iterativo e incremental. La dimensión dinámica se expresa en ciclos, fases, iteraciones e hitos.",
+      "incorrect": "El PUDS no tiene una 5ta fase llamada 'Entrega'. Las iteraciones dentro de cada fase no dedican el mismo esfuerzo a los flujos: la fase de Elaboración concentra el análisis, mientras que la Construcción concentra la implementación."
+    }
   },
   {
     "id": 181,
@@ -4414,7 +5314,12 @@ const QUESTIONS_DATA = [
         "text": "Implementación",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Unidad 5: El Proceso Unificado de Desarrollo de Software (PUDS)",
+    "justification": {
+      "correct": "En el Proceso Unificado de Desarrollo de Software (PUDS): las 4 fases secuenciales son Inicio (viabilidad y riesgos críticos), Elaboración (establecer la línea base arquitectónica y detallar la mayoría de casos de uso), Construcción (desarrollo masivo del software en múltiples iteraciones) y Transición (puesta en marcha, versión beta, formación de usuarios y aprobación final). El PUDS es dirigido por casos de uso, centrado en la arquitectura, iterativo e incremental. La dimensión dinámica se expresa en ciclos, fases, iteraciones e hitos.",
+      "incorrect": "El PUDS no tiene una 5ta fase llamada 'Entrega'. Las iteraciones dentro de cada fase no dedican el mismo esfuerzo a los flujos: la fase de Elaboración concentra el análisis, mientras que la Construcción concentra la implementación."
+    }
   },
   {
     "id": 182,
@@ -4438,7 +5343,12 @@ const QUESTIONS_DATA = [
         "text": "Requisitos, Análisis, Diseño, Implementación y Prueba",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Metodologías Ágiles: Manifiesto e Historias de Usuario",
+    "justification": {
+      "correct": "En el Proceso Unificado de Desarrollo de Software (PUDS): las 4 fases secuenciales son Inicio (viabilidad y riesgos críticos), Elaboración (establecer la línea base arquitectónica y detallar la mayoría de casos de uso), Construcción (desarrollo masivo del software en múltiples iteraciones) y Transición (puesta en marcha, versión beta, formación de usuarios y aprobación final). El PUDS es dirigido por casos de uso, centrado en la arquitectura, iterativo e incremental. La dimensión dinámica se expresa en ciclos, fases, iteraciones e hitos.",
+      "incorrect": "El PUDS no tiene una 5ta fase llamada 'Entrega'. Las iteraciones dentro de cada fase no dedican el mismo esfuerzo a los flujos: la fase de Elaboración concentra el análisis, mientras que la Construcción concentra la implementación."
+    }
   },
   {
     "id": 183,
@@ -4462,7 +5372,12 @@ const QUESTIONS_DATA = [
         "text": "Fase Inicio",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Unidad 5: El Proceso Unificado de Desarrollo de Software (PUDS)",
+    "justification": {
+      "correct": "En el Proceso Unificado de Desarrollo de Software (PUDS): las 4 fases secuenciales son Inicio (viabilidad y riesgos críticos), Elaboración (establecer la línea base arquitectónica y detallar la mayoría de casos de uso), Construcción (desarrollo masivo del software en múltiples iteraciones) y Transición (puesta en marcha, versión beta, formación de usuarios y aprobación final). El PUDS es dirigido por casos de uso, centrado en la arquitectura, iterativo e incremental. La dimensión dinámica se expresa en ciclos, fases, iteraciones e hitos.",
+      "incorrect": "El PUDS no tiene una 5ta fase llamada 'Entrega'. Las iteraciones dentro de cada fase no dedican el mismo esfuerzo a los flujos: la fase de Elaboración concentra el análisis, mientras que la Construcción concentra la implementación."
+    }
   },
   {
     "id": 184,
@@ -4486,7 +5401,12 @@ const QUESTIONS_DATA = [
         "text": "FA_Err",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Unidad 5: El Proceso Unificado de Desarrollo de Software (PUDS)",
+    "justification": {
+      "correct": "La afirmación correcta (\"FA_Corr\") se deriva rigurosamente de la teoría de Unidad 5: El Proceso Unificado de Desarrollo de Software (PUDS), definiendo los principios y normas expuestos en la bibliografía oficial de la cátedra.",
+      "incorrect": "Las alternativas (\"FA_Err2\"; \"FA_Err3\"; \"FA_Err\") corresponden a conceptos ajenos a la formulación o incurren en contradicciones directas con la teoría de la unidad."
+    }
   },
   {
     "id": 185,
@@ -4510,7 +5430,12 @@ const QUESTIONS_DATA = [
         "text": "Despliegue",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Unidad 5: El Proceso Unificado de Desarrollo de Software (PUDS)",
+    "justification": {
+      "correct": "En el PUDS: los flujos fundamentales de ingeniería son Requisitos, Análisis, Diseño, Implementación y Pruebas; los flujos de soporte son Gestión de Configuración y Cambio, Gestión del Proyecto y Entorno. En Análisis, los trabajadores clave son el Arquitecto, el Ingeniero de Casos de Uso y el Ingeniero de Componentes (responsable de analizar clases y paquetes de análisis). En Requisitos, el Analista elabora el Glosario de Términos y estructura el modelo de casos de uso.",
+      "incorrect": "El Entorno de desarrollo y la Gestión de configuración son flujos de soporte técnico, no flujos de proceso fundamentales. El Analista de Requisitos no analiza componentes ni define la arquitectura ejecutable."
+    }
   },
   {
     "id": 186,
@@ -4542,7 +5467,12 @@ const QUESTIONS_DATA = [
         "text": "Entorno de desarrollo",
         "isCorrect": true
       }
-    ]
+    ],
+    "theme": "Metodologías Ágiles: Scrum Framework",
+    "justification": {
+      "correct": "En el PUDS: los flujos fundamentales de ingeniería son Requisitos, Análisis, Diseño, Implementación y Pruebas; los flujos de soporte son Gestión de Configuración y Cambio, Gestión del Proyecto y Entorno. En Análisis, los trabajadores clave son el Arquitecto, el Ingeniero de Casos de Uso y el Ingeniero de Componentes (responsable de analizar clases y paquetes de análisis). En Requisitos, el Analista elabora el Glosario de Términos y estructura el modelo de casos de uso.",
+      "incorrect": "El Entorno de desarrollo y la Gestión de configuración son flujos de soporte técnico, no flujos de proceso fundamentales. El Analista de Requisitos no analiza componentes ni define la arquitectura ejecutable."
+    }
   },
   {
     "id": 187,
@@ -4574,7 +5504,12 @@ const QUESTIONS_DATA = [
         "text": "Entorno de desarrollo",
         "isCorrect": true
       }
-    ]
+    ],
+    "theme": "Metodologías Ágiles: Scrum Framework",
+    "justification": {
+      "correct": "En el PUDS: los flujos fundamentales de ingeniería son Requisitos, Análisis, Diseño, Implementación y Pruebas; los flujos de soporte son Gestión de Configuración y Cambio, Gestión del Proyecto y Entorno. En Análisis, los trabajadores clave son el Arquitecto, el Ingeniero de Casos de Uso y el Ingeniero de Componentes (responsable de analizar clases y paquetes de análisis). En Requisitos, el Analista elabora el Glosario de Términos y estructura el modelo de casos de uso.",
+      "incorrect": "El Entorno de desarrollo y la Gestión de configuración son flujos de soporte técnico, no flujos de proceso fundamentales. El Analista de Requisitos no analiza componentes ni define la arquitectura ejecutable."
+    }
   },
   {
     "id": 188,
@@ -4610,7 +5545,12 @@ const QUESTIONS_DATA = [
         "text": "Arquitectura",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Unidad 5: El Proceso Unificado de Desarrollo de Software (PUDS)",
+    "justification": {
+      "correct": "En el PUDS: los flujos fundamentales de ingeniería son Requisitos, Análisis, Diseño, Implementación y Pruebas; los flujos de soporte son Gestión de Configuración y Cambio, Gestión del Proyecto y Entorno. En Análisis, los trabajadores clave son el Arquitecto, el Ingeniero de Casos de Uso y el Ingeniero de Componentes (responsable de analizar clases y paquetes de análisis). En Requisitos, el Analista elabora el Glosario de Términos y estructura el modelo de casos de uso.",
+      "incorrect": "El Entorno de desarrollo y la Gestión de configuración son flujos de soporte técnico, no flujos de proceso fundamentales. El Analista de Requisitos no analiza componentes ni define la arquitectura ejecutable."
+    }
   },
   {
     "id": 189,
@@ -4646,7 +5586,12 @@ const QUESTIONS_DATA = [
         "text": "Construcción",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Unidad 5: El Proceso Unificado de Desarrollo de Software (PUDS)",
+    "justification": {
+      "correct": "En el PUDS: los flujos fundamentales de ingeniería son Requisitos, Análisis, Diseño, Implementación y Pruebas; los flujos de soporte son Gestión de Configuración y Cambio, Gestión del Proyecto y Entorno. En Análisis, los trabajadores clave son el Arquitecto, el Ingeniero de Casos de Uso y el Ingeniero de Componentes (responsable de analizar clases y paquetes de análisis). En Requisitos, el Analista elabora el Glosario de Términos y estructura el modelo de casos de uso.",
+      "incorrect": "El Entorno de desarrollo y la Gestión de configuración son flujos de soporte técnico, no flujos de proceso fundamentales. El Analista de Requisitos no analiza componentes ni define la arquitectura ejecutable."
+    }
   },
   {
     "id": 190,
@@ -4670,7 +5615,12 @@ const QUESTIONS_DATA = [
         "text": "Dentro de cada fase se puede, a su vez, descomponer el trabajo en iteraciones con sus incrementos resultantes.",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Unidad 5: El Proceso Unificado de Desarrollo de Software (PUDS)",
+    "justification": {
+      "correct": "En el Proceso Unificado de Desarrollo de Software (PUDS): las 4 fases secuenciales son Inicio (viabilidad y riesgos críticos), Elaboración (establecer la línea base arquitectónica y detallar la mayoría de casos de uso), Construcción (desarrollo masivo del software en múltiples iteraciones) y Transición (puesta en marcha, versión beta, formación de usuarios y aprobación final). El PUDS es dirigido por casos de uso, centrado en la arquitectura, iterativo e incremental. La dimensión dinámica se expresa en ciclos, fases, iteraciones e hitos.",
+      "incorrect": "El PUDS no tiene una 5ta fase llamada 'Entrega'. Las iteraciones dentro de cada fase no dedican el mismo esfuerzo a los flujos: la fase de Elaboración concentra el análisis, mientras que la Construcción concentra la implementación."
+    }
   },
   {
     "id": 191,
@@ -4694,7 +5644,12 @@ const QUESTIONS_DATA = [
         "text": "Fase de Inicio",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Unidad 5: El Proceso Unificado de Desarrollo de Software (PUDS)",
+    "justification": {
+      "correct": "En el Proceso Unificado de Desarrollo de Software (PUDS): las 4 fases secuenciales son Inicio (viabilidad y riesgos críticos), Elaboración (establecer la línea base arquitectónica y detallar la mayoría de casos de uso), Construcción (desarrollo masivo del software en múltiples iteraciones) y Transición (puesta en marcha, versión beta, formación de usuarios y aprobación final). El PUDS es dirigido por casos de uso, centrado en la arquitectura, iterativo e incremental. La dimensión dinámica se expresa en ciclos, fases, iteraciones e hitos.",
+      "incorrect": "El PUDS no tiene una 5ta fase llamada 'Entrega'. Las iteraciones dentro de cada fase no dedican el mismo esfuerzo a los flujos: la fase de Elaboración concentra el análisis, mientras que la Construcción concentra la implementación."
+    }
   },
   {
     "id": 192,
@@ -4718,7 +5673,12 @@ const QUESTIONS_DATA = [
         "text": "Un Ciclo",
         "isCorrect": true
       }
-    ]
+    ],
+    "theme": "Unidad 5: El Proceso Unificado de Desarrollo de Software (PUDS)",
+    "justification": {
+      "correct": "En el Proceso Unificado de Desarrollo de Software (PUDS): las 4 fases secuenciales son Inicio (viabilidad y riesgos críticos), Elaboración (establecer la línea base arquitectónica y detallar la mayoría de casos de uso), Construcción (desarrollo masivo del software en múltiples iteraciones) y Transición (puesta en marcha, versión beta, formación de usuarios y aprobación final). El PUDS es dirigido por casos de uso, centrado en la arquitectura, iterativo e incremental. La dimensión dinámica se expresa en ciclos, fases, iteraciones e hitos.",
+      "incorrect": "El PUDS no tiene una 5ta fase llamada 'Entrega'. Las iteraciones dentro de cada fase no dedican el mismo esfuerzo a los flujos: la fase de Elaboración concentra el análisis, mientras que la Construcción concentra la implementación."
+    }
   },
   {
     "id": 193,
@@ -4742,7 +5702,12 @@ const QUESTIONS_DATA = [
         "text": "Representan la información de larga vida en el sistema.",
         "isCorrect": true
       }
-    ]
+    ],
+    "theme": "Unidad 5: El Proceso Unificado de Desarrollo de Software (PUDS)",
+    "justification": {
+      "correct": "En el Análisis del PUDS, los estereotipos de clases de análisis son: Clases de Interfaz (modelan la interacción entre el actor y el sistema), Clases de Control (coordinan las reglas de negocio y flujos de un caso de uso, con flecha circular) y Clases de Entidad (representan la información persistente o de larga vida del sistema, con círculo y línea inferior). Los paquetes de análisis agrupan clases fuertemente cohesionadas con acoplamiento débil hacia el exterior y pueden anidarse.",
+      "incorrect": "Las clases entidad no modelan pantallas o botones (eso es interfaz) ni gestionan el flujo temporal (eso es control)."
+    }
   },
   {
     "id": 194,
@@ -4766,7 +5731,12 @@ const QUESTIONS_DATA = [
         "text": "Casos de uso concretos",
         "isCorrect": true
       }
-    ]
+    ],
+    "theme": "Unidad 4: Modelado de Casos de Uso (UML)",
+    "justification": {
+      "correct": "La afirmación correcta (\"Lista de requisitos adicionales\"; \"Casos de uso concretos\") se deriva rigurosamente de la teoría de Unidad 4: Modelado de Casos de Uso (UML), definiendo los principios y normas expuestos en la bibliografía oficial de la cátedra.",
+      "incorrect": "Las alternativas (\"Lista de características\"; \"Modelo del Dominio\") corresponden a conceptos ajenos a la formulación o incurren en contradicciones directas con la teoría de la unidad."
+    }
   },
   {
     "id": 195,
@@ -4790,7 +5760,12 @@ const QUESTIONS_DATA = [
         "text": "En la dimensión estática, cada ciclo se compone de cuatro fases secuenciales (inicio, elaboración, construcción y transición)",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Metodologías Ágiles: Programación Extrema (XP)",
+    "justification": {
+      "correct": "En el Proceso Unificado de Desarrollo de Software (PUDS): las 4 fases secuenciales son Inicio (viabilidad y riesgos críticos), Elaboración (establecer la línea base arquitectónica y detallar la mayoría de casos de uso), Construcción (desarrollo masivo del software en múltiples iteraciones) y Transición (puesta en marcha, versión beta, formación de usuarios y aprobación final). El PUDS es dirigido por casos de uso, centrado en la arquitectura, iterativo e incremental. La dimensión dinámica se expresa en ciclos, fases, iteraciones e hitos.",
+      "incorrect": "El PUDS no tiene una 5ta fase llamada 'Entrega'. Las iteraciones dentro de cada fase no dedican el mismo esfuerzo a los flujos: la fase de Elaboración concentra el análisis, mientras que la Construcción concentra la implementación."
+    }
   },
   {
     "id": 196,
@@ -4814,7 +5789,12 @@ const QUESTIONS_DATA = [
         "text": "Facilitan el razonamiento sobre el sistema ya que permiten agrupar en un solo paquete todas las clases de análisis que están débilmente cohesionadas",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Unidad 4: Modelado de Casos de Uso (UML)",
+    "justification": {
+      "correct": "En el Análisis del PUDS, los estereotipos de clases de análisis son: Clases de Interfaz (modelan la interacción entre el actor y el sistema), Clases de Control (coordinan las reglas de negocio y flujos de un caso de uso, con flecha circular) y Clases de Entidad (representan la información persistente o de larga vida del sistema, con círculo y línea inferior). Los paquetes de análisis agrupan clases fuertemente cohesionadas con acoplamiento débil hacia el exterior y pueden anidarse.",
+      "incorrect": "Las clases entidad no modelan pantallas o botones (eso es interfaz) ni gestionan el flujo temporal (eso es control)."
+    }
   },
   {
     "id": 197,
@@ -4838,7 +5818,12 @@ const QUESTIONS_DATA = [
         "text": "El Flujo Elaboración",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Unidad 5: El Proceso Unificado de Desarrollo de Software (PUDS)",
+    "justification": {
+      "correct": "En el Proceso Unificado de Desarrollo de Software (PUDS): las 4 fases secuenciales son Inicio (viabilidad y riesgos críticos), Elaboración (establecer la línea base arquitectónica y detallar la mayoría de casos de uso), Construcción (desarrollo masivo del software en múltiples iteraciones) y Transición (puesta en marcha, versión beta, formación de usuarios y aprobación final). El PUDS es dirigido por casos de uso, centrado en la arquitectura, iterativo e incremental. La dimensión dinámica se expresa en ciclos, fases, iteraciones e hitos.",
+      "incorrect": "El PUDS no tiene una 5ta fase llamada 'Entrega'. Las iteraciones dentro de cada fase no dedican el mismo esfuerzo a los flujos: la fase de Elaboración concentra el análisis, mientras que la Construcción concentra la implementación."
+    }
   },
   {
     "id": 198,
@@ -4870,7 +5855,12 @@ const QUESTIONS_DATA = [
         "text": "Centrado en la arquitectura",
         "isCorrect": true
       }
-    ]
+    ],
+    "theme": "Unidad 5: El Proceso Unificado de Desarrollo de Software (PUDS)",
+    "justification": {
+      "correct": "En el Proceso Unificado de Desarrollo de Software (PUDS): las 4 fases secuenciales son Inicio (viabilidad y riesgos críticos), Elaboración (establecer la línea base arquitectónica y detallar la mayoría de casos de uso), Construcción (desarrollo masivo del software en múltiples iteraciones) y Transición (puesta en marcha, versión beta, formación de usuarios y aprobación final). El PUDS es dirigido por casos de uso, centrado en la arquitectura, iterativo e incremental. La dimensión dinámica se expresa en ciclos, fases, iteraciones e hitos.",
+      "incorrect": "El PUDS no tiene una 5ta fase llamada 'Entrega'. Las iteraciones dentro de cada fase no dedican el mismo esfuerzo a los flujos: la fase de Elaboración concentra el análisis, mientras que la Construcción concentra la implementación."
+    }
   },
   {
     "id": 199,
@@ -4902,7 +5892,12 @@ const QUESTIONS_DATA = [
         "text": "Es un estándar para desarrollar software de Calidad",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Unidad 5: El Proceso Unificado de Desarrollo de Software (PUDS)",
+    "justification": {
+      "correct": "En el Proceso Unificado de Desarrollo de Software (PUDS): las 4 fases secuenciales son Inicio (viabilidad y riesgos críticos), Elaboración (establecer la línea base arquitectónica y detallar la mayoría de casos de uso), Construcción (desarrollo masivo del software en múltiples iteraciones) y Transición (puesta en marcha, versión beta, formación de usuarios y aprobación final). El PUDS es dirigido por casos de uso, centrado en la arquitectura, iterativo e incremental. La dimensión dinámica se expresa en ciclos, fases, iteraciones e hitos.",
+      "incorrect": "El PUDS no tiene una 5ta fase llamada 'Entrega'. Las iteraciones dentro de cada fase no dedican el mismo esfuerzo a los flujos: la fase de Elaboración concentra el análisis, mientras que la Construcción concentra la implementación."
+    }
   },
   {
     "id": 200,
@@ -4930,7 +5925,12 @@ const QUESTIONS_DATA = [
         "text": "Usar Arquitecturas Basadas en Componentes",
         "isCorrect": true
       }
-    ]
+    ],
+    "theme": "Unidad 5: El Proceso Unificado de Desarrollo de Software (PUDS)",
+    "justification": {
+      "correct": "En el Proceso Unificado de Desarrollo de Software (PUDS): las 4 fases secuenciales son Inicio (viabilidad y riesgos críticos), Elaboración (establecer la línea base arquitectónica y detallar la mayoría de casos de uso), Construcción (desarrollo masivo del software en múltiples iteraciones) y Transición (puesta en marcha, versión beta, formación de usuarios y aprobación final). El PUDS es dirigido por casos de uso, centrado en la arquitectura, iterativo e incremental. La dimensión dinámica se expresa en ciclos, fases, iteraciones e hitos.",
+      "incorrect": "El PUDS no tiene una 5ta fase llamada 'Entrega'. Las iteraciones dentro de cada fase no dedican el mismo esfuerzo a los flujos: la fase de Elaboración concentra el análisis, mientras que la Construcción concentra la implementación."
+    }
   },
   {
     "id": 201,
@@ -4946,7 +5946,12 @@ const QUESTIONS_DATA = [
         "text": "Verdadero",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Unidad 5: El Proceso Unificado de Desarrollo de Software (PUDS)",
+    "justification": {
+      "correct": "En el Proceso Unificado de Desarrollo de Software (PUDS): las 4 fases secuenciales son Inicio (viabilidad y riesgos críticos), Elaboración (establecer la línea base arquitectónica y detallar la mayoría de casos de uso), Construcción (desarrollo masivo del software en múltiples iteraciones) y Transición (puesta en marcha, versión beta, formación de usuarios y aprobación final). El PUDS es dirigido por casos de uso, centrado en la arquitectura, iterativo e incremental. La dimensión dinámica se expresa en ciclos, fases, iteraciones e hitos.",
+      "incorrect": "El PUDS no tiene una 5ta fase llamada 'Entrega'. Las iteraciones dentro de cada fase no dedican el mismo esfuerzo a los flujos: la fase de Elaboración concentra el análisis, mientras que la Construcción concentra la implementación."
+    }
   },
   {
     "id": 202,
@@ -4962,7 +5967,12 @@ const QUESTIONS_DATA = [
         "text": "Falso",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Ingeniería de Software: Modelado y Requisitos",
+    "justification": {
+      "correct": "En el Proceso Unificado de Desarrollo de Software (PUDS): las 4 fases secuenciales son Inicio (viabilidad y riesgos críticos), Elaboración (establecer la línea base arquitectónica y detallar la mayoría de casos de uso), Construcción (desarrollo masivo del software en múltiples iteraciones) y Transición (puesta en marcha, versión beta, formación de usuarios y aprobación final). El PUDS es dirigido por casos de uso, centrado en la arquitectura, iterativo e incremental. La dimensión dinámica se expresa en ciclos, fases, iteraciones e hitos.",
+      "incorrect": "El PUDS no tiene una 5ta fase llamada 'Entrega'. Las iteraciones dentro de cada fase no dedican el mismo esfuerzo a los flujos: la fase de Elaboración concentra el análisis, mientras que la Construcción concentra la implementación."
+    }
   },
   {
     "id": 203,
@@ -4978,7 +5988,12 @@ const QUESTIONS_DATA = [
         "text": "Verdadero",
         "isCorrect": true
       }
-    ]
+    ],
+    "theme": "Unidad 5: El Proceso Unificado de Desarrollo de Software (PUDS)",
+    "justification": {
+      "correct": "En el Análisis del PUDS, los estereotipos de clases de análisis son: Clases de Interfaz (modelan la interacción entre el actor y el sistema), Clases de Control (coordinan las reglas de negocio y flujos de un caso de uso, con flecha circular) y Clases de Entidad (representan la información persistente o de larga vida del sistema, con círculo y línea inferior). Los paquetes de análisis agrupan clases fuertemente cohesionadas con acoplamiento débil hacia el exterior y pueden anidarse.",
+      "incorrect": "Las clases entidad no modelan pantallas o botones (eso es interfaz) ni gestionan el flujo temporal (eso es control)."
+    }
   },
   {
     "id": 204,
@@ -4990,7 +6005,12 @@ const QUESTIONS_DATA = [
         "text": "Casos de Uso",
         "isCorrect": true
       }
-    ]
+    ],
+    "theme": "Unidad 5: El Proceso Unificado de Desarrollo de Software (PUDS)",
+    "justification": {
+      "correct": "En el Proceso Unificado de Desarrollo de Software (PUDS): las 4 fases secuenciales son Inicio (viabilidad y riesgos críticos), Elaboración (establecer la línea base arquitectónica y detallar la mayoría de casos de uso), Construcción (desarrollo masivo del software en múltiples iteraciones) y Transición (puesta en marcha, versión beta, formación de usuarios y aprobación final). El PUDS es dirigido por casos de uso, centrado en la arquitectura, iterativo e incremental. La dimensión dinámica se expresa en ciclos, fases, iteraciones e hitos.",
+      "incorrect": "El PUDS no tiene una 5ta fase llamada 'Entrega'. Las iteraciones dentro de cada fase no dedican el mismo esfuerzo a los flujos: la fase de Elaboración concentra el análisis, mientras que la Construcción concentra la implementación."
+    }
   },
   {
     "id": 205,
@@ -5002,7 +6022,12 @@ const QUESTIONS_DATA = [
         "text": "Herramientas",
         "isCorrect": true
       }
-    ]
+    ],
+    "theme": "Ingeniería de Software: Modelado y Requisitos",
+    "justification": {
+      "correct": "En los fundamentos de procesos de ingeniería de software del PUDS: 'Las Herramientas son software que se utiliza para automatizar las actividades definidas en el proceso' y 'los Proyectos construyen el producto' al instanciar el proceso organizativo.",
+      "incorrect": "El producto es el resultado entregable del proyecto, no quien lo construye."
+    }
   },
   {
     "id": 206,
@@ -5014,7 +6039,12 @@ const QUESTIONS_DATA = [
         "text": "Proyectos",
         "isCorrect": true
       }
-    ]
+    ],
+    "theme": "Unidad 5: El Proceso Unificado de Desarrollo de Software (PUDS)",
+    "justification": {
+      "correct": "En los fundamentos de procesos de ingeniería de software del PUDS: 'Las Herramientas son software que se utiliza para automatizar las actividades definidas en el proceso' y 'los Proyectos construyen el producto' al instanciar el proceso organizativo.",
+      "incorrect": "El producto es el resultado entregable del proyecto, no quien lo construye."
+    }
   },
   {
     "id": 207,
@@ -5038,7 +6068,12 @@ const QUESTIONS_DATA = [
         "text": "Actividad derecha: Analizar un paquete",
         "isCorrect": true
       }
-    ]
+    ],
+    "theme": "Unidad 5: El Proceso Unificado de Desarrollo de Software (PUDS)",
+    "justification": {
+      "correct": "La afirmación correcta (\"Trabajador superior: Arquitecto\"; \"Actividad media: Analizar una clase\"; \"Trabajador inferior: Ingeniero de componentes\"; \"Actividad derecha: Analizar un paquete\") se deriva rigurosamente de la teoría de Unidad 5: El Proceso Unificado de Desarrollo de Software (PUDS), definiendo los principios y normas expuestos en la bibliografía oficial de la cátedra.",
+      "incorrect": "La pregunta valida de forma unívoca la definición canónica del concepto según el material evaluativo."
+    }
   },
   {
     "id": 208,
@@ -5066,7 +6101,12 @@ const QUESTIONS_DATA = [
         "text": "Actividad superior derecha: Estructurar el modelo de casos de uso",
         "isCorrect": true
       }
-    ]
+    ],
+    "theme": "Unidad 5: El Proceso Unificado de Desarrollo de Software (PUDS)",
+    "justification": {
+      "correct": "La afirmación correcta (\"Trabajador 1: Analista de Sistemas\"; \"Actividad 2: Priorizar los casos de uso\"; \"Actividad 3: Detallar un caso de uso\"; \"Trabajador 4: Diseñador de Interfaces de Usuarios\"; \"Actividad superior derecha: Estructurar el modelo de casos de uso\") se deriva rigurosamente de la teoría de Unidad 5: El Proceso Unificado de Desarrollo de Software (PUDS), definiendo los principios y normas expuestos en la bibliografía oficial de la cátedra.",
+      "incorrect": "La pregunta valida de forma unívoca la definición canónica del concepto según el material evaluativo."
+    }
   },
   {
     "id": 209,
@@ -5098,7 +6138,12 @@ const QUESTIONS_DATA = [
         "text": "Actividad inferior derecha: Prototipar la interfaz de usuario",
         "isCorrect": true
       }
-    ]
+    ],
+    "theme": "Unidad 5: El Proceso Unificado de Desarrollo de Software (PUDS)",
+    "justification": {
+      "correct": "La afirmación correcta (\"Trabajador 2: Arquitecto\"; \"Actividad 2: Priorizar los casos de uso\"; \"Trabajador 3: Especificador de Casos Uso\"; \"Actividad 3: Detallar un caso de uso\"; \"Actividad superior derecha: Estructurar el modelo de casos de uso\"; \"Actividad inferior derecha: Prototipar la interfaz de usuario\") se deriva rigurosamente de la teoría de Unidad 5: El Proceso Unificado de Desarrollo de Software (PUDS), definiendo los principios y normas expuestos en la bibliografía oficial de la cátedra.",
+      "incorrect": "La pregunta valida de forma unívoca la definición canónica del concepto según el material evaluativo."
+    }
   },
   {
     "id": 210,
@@ -5126,7 +6171,12 @@ const QUESTIONS_DATA = [
         "text": "Iteraciones: iter. #1, iter. #2, iter. #n, iter. #n+1, iter. #n+2, iter. #m+1",
         "isCorrect": true
       }
-    ]
+    ],
+    "theme": "Unidad 5: El Proceso Unificado de Desarrollo de Software (PUDS)",
+    "justification": {
+      "correct": "En el Proceso Unificado de Desarrollo de Software (PUDS): las 4 fases secuenciales son Inicio (viabilidad y riesgos críticos), Elaboración (establecer la línea base arquitectónica y detallar la mayoría de casos de uso), Construcción (desarrollo masivo del software en múltiples iteraciones) y Transición (puesta en marcha, versión beta, formación de usuarios y aprobación final). El PUDS es dirigido por casos de uso, centrado en la arquitectura, iterativo e incremental. La dimensión dinámica se expresa en ciclos, fases, iteraciones e hitos.",
+      "incorrect": "El PUDS no tiene una 5ta fase llamada 'Entrega'. Las iteraciones dentro de cada fase no dedican el mismo esfuerzo a los flujos: la fase de Elaboración concentra el análisis, mientras que la Construcción concentra la implementación."
+    }
   },
   {
     "id": 211,
@@ -5170,7 +6220,12 @@ const QUESTIONS_DATA = [
         "text": "Paso a través de las 4 fases principales → Ciclo o Miniproyecto",
         "isCorrect": true
       }
-    ]
+    ],
+    "theme": "Unidad 5: El Proceso Unificado de Desarrollo de Software (PUDS)",
+    "justification": {
+      "correct": "En el Proceso Unificado de Desarrollo de Software (PUDS): las 4 fases secuenciales son Inicio (viabilidad y riesgos críticos), Elaboración (establecer la línea base arquitectónica y detallar la mayoría de casos de uso), Construcción (desarrollo masivo del software en múltiples iteraciones) y Transición (puesta en marcha, versión beta, formación de usuarios y aprobación final). El PUDS es dirigido por casos de uso, centrado en la arquitectura, iterativo e incremental. La dimensión dinámica se expresa en ciclos, fases, iteraciones e hitos.",
+      "incorrect": "El PUDS no tiene una 5ta fase llamada 'Entrega'. Las iteraciones dentro de cada fase no dedican el mismo esfuerzo a los flujos: la fase de Elaboración concentra el análisis, mientras que la Construcción concentra la implementación."
+    }
   },
   {
     "id": 212,
@@ -5206,7 +6261,12 @@ const QUESTIONS_DATA = [
         "text": "Analizar la estructura del modelo de casos de uso",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Unidad 5: El Proceso Unificado de Desarrollo de Software (PUDS)",
+    "justification": {
+      "correct": "En el PUDS: los flujos fundamentales de ingeniería son Requisitos, Análisis, Diseño, Implementación y Pruebas; los flujos de soporte son Gestión de Configuración y Cambio, Gestión del Proyecto y Entorno. En Análisis, los trabajadores clave son el Arquitecto, el Ingeniero de Casos de Uso y el Ingeniero de Componentes (responsable de analizar clases y paquetes de análisis). En Requisitos, el Analista elabora el Glosario de Términos y estructura el modelo de casos de uso.",
+      "incorrect": "El Entorno de desarrollo y la Gestión de configuración son flujos de soporte técnico, no flujos de proceso fundamentales. El Analista de Requisitos no analiza componentes ni define la arquitectura ejecutable."
+    }
   },
   {
     "id": 213,
@@ -5230,7 +6290,12 @@ const QUESTIONS_DATA = [
         "text": "Analista",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Unidad 5: El Proceso Unificado de Desarrollo de Software (PUDS)",
+    "justification": {
+      "correct": "En el PUDS: los flujos fundamentales de ingeniería son Requisitos, Análisis, Diseño, Implementación y Pruebas; los flujos de soporte son Gestión de Configuración y Cambio, Gestión del Proyecto y Entorno. En Análisis, los trabajadores clave son el Arquitecto, el Ingeniero de Casos de Uso y el Ingeniero de Componentes (responsable de analizar clases y paquetes de análisis). En Requisitos, el Analista elabora el Glosario de Términos y estructura el modelo de casos de uso.",
+      "incorrect": "El Entorno de desarrollo y la Gestión de configuración son flujos de soporte técnico, no flujos de proceso fundamentales. El Analista de Requisitos no analiza componentes ni define la arquitectura ejecutable."
+    }
   },
   {
     "id": 214,
@@ -5254,7 +6319,12 @@ const QUESTIONS_DATA = [
         "text": "Arquitecto; Ingeniero de Casos de Uso; Analista de Clases de Análisis",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Unidad 5: El Proceso Unificado de Desarrollo de Software (PUDS)",
+    "justification": {
+      "correct": "En el PUDS: los flujos fundamentales de ingeniería son Requisitos, Análisis, Diseño, Implementación y Pruebas; los flujos de soporte son Gestión de Configuración y Cambio, Gestión del Proyecto y Entorno. En Análisis, los trabajadores clave son el Arquitecto, el Ingeniero de Casos de Uso y el Ingeniero de Componentes (responsable de analizar clases y paquetes de análisis). En Requisitos, el Analista elabora el Glosario de Términos y estructura el modelo de casos de uso.",
+      "incorrect": "El Entorno de desarrollo y la Gestión de configuración son flujos de soporte técnico, no flujos de proceso fundamentales. El Analista de Requisitos no analiza componentes ni define la arquitectura ejecutable."
+    }
   },
   {
     "id": 215,
@@ -5282,7 +6352,12 @@ const QUESTIONS_DATA = [
         "text": "Modelo de Casos de Uso",
         "isCorrect": true
       }
-    ]
+    ],
+    "theme": "Unidad 5: El Proceso Unificado de Desarrollo de Software (PUDS)",
+    "justification": {
+      "correct": "En el PUDS: los flujos fundamentales de ingeniería son Requisitos, Análisis, Diseño, Implementación y Pruebas; los flujos de soporte son Gestión de Configuración y Cambio, Gestión del Proyecto y Entorno. En Análisis, los trabajadores clave son el Arquitecto, el Ingeniero de Casos de Uso y el Ingeniero de Componentes (responsable de analizar clases y paquetes de análisis). En Requisitos, el Analista elabora el Glosario de Términos y estructura el modelo de casos de uso.",
+      "incorrect": "El Entorno de desarrollo y la Gestión de configuración son flujos de soporte técnico, no flujos de proceso fundamentales. El Analista de Requisitos no analiza componentes ni define la arquitectura ejecutable."
+    }
   },
   {
     "id": 216,
@@ -5306,7 +6381,12 @@ const QUESTIONS_DATA = [
         "text": "El modelo de Casos de Uso; Las Clases de Análisis; La descripción de los Actores; La descripción de la Arquitectura; El Glosario de términos y El Prototipo de Interfaz a Usuario.",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Unidad 5: El Proceso Unificado de Desarrollo de Software (PUDS)",
+    "justification": {
+      "correct": "En el PUDS: los flujos fundamentales de ingeniería son Requisitos, Análisis, Diseño, Implementación y Pruebas; los flujos de soporte son Gestión de Configuración y Cambio, Gestión del Proyecto y Entorno. En Análisis, los trabajadores clave son el Arquitecto, el Ingeniero de Casos de Uso y el Ingeniero de Componentes (responsable de analizar clases y paquetes de análisis). En Requisitos, el Analista elabora el Glosario de Términos y estructura el modelo de casos de uso.",
+      "incorrect": "El Entorno de desarrollo y la Gestión de configuración son flujos de soporte técnico, no flujos de proceso fundamentales. El Analista de Requisitos no analiza componentes ni define la arquitectura ejecutable."
+    }
   },
   {
     "id": 217,
@@ -5330,7 +6410,12 @@ const QUESTIONS_DATA = [
         "text": "Analista",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Unidad 4: Modelado de Casos de Uso (UML)",
+    "justification": {
+      "correct": "En el PUDS: los flujos fundamentales de ingeniería son Requisitos, Análisis, Diseño, Implementación y Pruebas; los flujos de soporte son Gestión de Configuración y Cambio, Gestión del Proyecto y Entorno. En Análisis, los trabajadores clave son el Arquitecto, el Ingeniero de Casos de Uso y el Ingeniero de Componentes (responsable de analizar clases y paquetes de análisis). En Requisitos, el Analista elabora el Glosario de Términos y estructura el modelo de casos de uso.",
+      "incorrect": "El Entorno de desarrollo y la Gestión de configuración son flujos de soporte técnico, no flujos de proceso fundamentales. El Analista de Requisitos no analiza componentes ni define la arquitectura ejecutable."
+    }
   },
   {
     "id": 218,
@@ -5362,7 +6447,12 @@ const QUESTIONS_DATA = [
         "text": "Establecer la arquitectura",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Unidad 5: El Proceso Unificado de Desarrollo de Software (PUDS)",
+    "justification": {
+      "correct": "En el PUDS: los flujos fundamentales de ingeniería son Requisitos, Análisis, Diseño, Implementación y Pruebas; los flujos de soporte son Gestión de Configuración y Cambio, Gestión del Proyecto y Entorno. En Análisis, los trabajadores clave son el Arquitecto, el Ingeniero de Casos de Uso y el Ingeniero de Componentes (responsable de analizar clases y paquetes de análisis). En Requisitos, el Analista elabora el Glosario de Términos y estructura el modelo de casos de uso.",
+      "incorrect": "El Entorno de desarrollo y la Gestión de configuración son flujos de soporte técnico, no flujos de proceso fundamentales. El Analista de Requisitos no analiza componentes ni define la arquitectura ejecutable."
+    }
   },
   {
     "id": 219,
@@ -5386,7 +6476,12 @@ const QUESTIONS_DATA = [
         "text": "El Analista en el Flujo de Trabajo Captura de Requisitos",
         "isCorrect": true
       }
-    ]
+    ],
+    "theme": "Unidad 5: El Proceso Unificado de Desarrollo de Software (PUDS)",
+    "justification": {
+      "correct": "En el PUDS: los flujos fundamentales de ingeniería son Requisitos, Análisis, Diseño, Implementación y Pruebas; los flujos de soporte son Gestión de Configuración y Cambio, Gestión del Proyecto y Entorno. En Análisis, los trabajadores clave son el Arquitecto, el Ingeniero de Casos de Uso y el Ingeniero de Componentes (responsable de analizar clases y paquetes de análisis). En Requisitos, el Analista elabora el Glosario de Términos y estructura el modelo de casos de uso.",
+      "incorrect": "El Entorno de desarrollo y la Gestión de configuración son flujos de soporte técnico, no flujos de proceso fundamentales. El Analista de Requisitos no analiza componentes ni define la arquitectura ejecutable."
+    }
   },
   {
     "id": 220,
@@ -5410,7 +6505,12 @@ const QUESTIONS_DATA = [
         "text": "Está dirigido por casos de uso.",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Unidad 5: El Proceso Unificado de Desarrollo de Software (PUDS)",
+    "justification": {
+      "correct": "En el Proceso Unificado de Desarrollo de Software (PUDS): las 4 fases secuenciales son Inicio (viabilidad y riesgos críticos), Elaboración (establecer la línea base arquitectónica y detallar la mayoría de casos de uso), Construcción (desarrollo masivo del software en múltiples iteraciones) y Transición (puesta en marcha, versión beta, formación de usuarios y aprobación final). El PUDS es dirigido por casos de uso, centrado en la arquitectura, iterativo e incremental. La dimensión dinámica se expresa en ciclos, fases, iteraciones e hitos.",
+      "incorrect": "El PUDS no tiene una 5ta fase llamada 'Entrega'. Las iteraciones dentro de cada fase no dedican el mismo esfuerzo a los flujos: la fase de Elaboración concentra el análisis, mientras que la Construcción concentra la implementación."
+    }
   },
   {
     "id": 221,
@@ -5434,7 +6534,12 @@ const QUESTIONS_DATA = [
         "text": "Opción D",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Unidad 4 / 6: Paradigma Orientado a Objetos y Diagrama de Clases (UML)",
+    "justification": {
+      "correct": "La afirmación correcta (\"Opción C\") se deriva rigurosamente de la teoría de Unidad 4 / 6: Paradigma Orientado a Objetos y Diagrama de Clases (UML), definiendo los principios y normas expuestos en la bibliografía oficial de la cátedra.",
+      "incorrect": "Las alternativas (\"Opción A\"; \"Opción B\"; \"Opción D\") corresponden a conceptos ajenos a la formulación o incurren en contradicciones directas con la teoría de la unidad."
+    }
   },
   {
     "id": 222,
@@ -5458,7 +6563,12 @@ const QUESTIONS_DATA = [
         "text": "Modelo de proceso inspirado en los modelos de ciclo de vida iterativos para el desarrollo de sistemas software.",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Unidad 5: El Proceso Unificado de Desarrollo de Software (PUDS)",
+    "justification": {
+      "correct": "En el Proceso Unificado de Desarrollo de Software (PUDS): las 4 fases secuenciales son Inicio (viabilidad y riesgos críticos), Elaboración (establecer la línea base arquitectónica y detallar la mayoría de casos de uso), Construcción (desarrollo masivo del software en múltiples iteraciones) y Transición (puesta en marcha, versión beta, formación de usuarios y aprobación final). El PUDS es dirigido por casos de uso, centrado en la arquitectura, iterativo e incremental. La dimensión dinámica se expresa en ciclos, fases, iteraciones e hitos.",
+      "incorrect": "El PUDS no tiene una 5ta fase llamada 'Entrega'. Las iteraciones dentro de cada fase no dedican el mismo esfuerzo a los flujos: la fase de Elaboración concentra el análisis, mientras que la Construcción concentra la implementación."
+    }
   },
   {
     "id": 223,
@@ -5482,7 +6592,12 @@ const QUESTIONS_DATA = [
         "text": "Una Clase de Control",
         "isCorrect": true
       }
-    ]
+    ],
+    "theme": "Unidad 5: El Proceso Unificado de Desarrollo de Software (PUDS)",
+    "justification": {
+      "correct": "En el Análisis del PUDS, los estereotipos de clases de análisis son: Clases de Interfaz (modelan la interacción entre el actor y el sistema), Clases de Control (coordinan las reglas de negocio y flujos de un caso de uso, con flecha circular) y Clases de Entidad (representan la información persistente o de larga vida del sistema, con círculo y línea inferior). Los paquetes de análisis agrupan clases fuertemente cohesionadas con acoplamiento débil hacia el exterior y pueden anidarse.",
+      "incorrect": "Las clases entidad no modelan pantallas o botones (eso es interfaz) ni gestionan el flujo temporal (eso es control)."
+    }
   },
   {
     "id": 224,
@@ -5506,7 +6621,12 @@ const QUESTIONS_DATA = [
         "text": "Control",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Unidad 4: Modelado de Casos de Uso (UML)",
+    "justification": {
+      "correct": "En el Análisis del PUDS, los estereotipos de clases de análisis son: Clases de Interfaz (modelan la interacción entre el actor y el sistema), Clases de Control (coordinan las reglas de negocio y flujos de un caso de uso, con flecha circular) y Clases de Entidad (representan la información persistente o de larga vida del sistema, con círculo y línea inferior). Los paquetes de análisis agrupan clases fuertemente cohesionadas con acoplamiento débil hacia el exterior y pueden anidarse.",
+      "incorrect": "Las clases entidad no modelan pantallas o botones (eso es interfaz) ni gestionan el flujo temporal (eso es control)."
+    }
   },
   {
     "id": 225,
@@ -5530,7 +6650,12 @@ const QUESTIONS_DATA = [
         "text": "Una Clase de Control",
         "isCorrect": true
       }
-    ]
+    ],
+    "theme": "Unidad 5: El Proceso Unificado de Desarrollo de Software (PUDS)",
+    "justification": {
+      "correct": "En el Análisis del PUDS, los estereotipos de clases de análisis son: Clases de Interfaz (modelan la interacción entre el actor y el sistema), Clases de Control (coordinan las reglas de negocio y flujos de un caso de uso, con flecha circular) y Clases de Entidad (representan la información persistente o de larga vida del sistema, con círculo y línea inferior). Los paquetes de análisis agrupan clases fuertemente cohesionadas con acoplamiento débil hacia el exterior y pueden anidarse.",
+      "incorrect": "Las clases entidad no modelan pantallas o botones (eso es interfaz) ni gestionan el flujo temporal (eso es control)."
+    }
   },
   {
     "id": 226,
@@ -5554,7 +6679,12 @@ const QUESTIONS_DATA = [
         "text": "Una Clase de Control",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Unidad 5: El Proceso Unificado de Desarrollo de Software (PUDS)",
+    "justification": {
+      "correct": "En el Análisis del PUDS, los estereotipos de clases de análisis son: Clases de Interfaz (modelan la interacción entre el actor y el sistema), Clases de Control (coordinan las reglas de negocio y flujos de un caso de uso, con flecha circular) y Clases de Entidad (representan la información persistente o de larga vida del sistema, con círculo y línea inferior). Los paquetes de análisis agrupan clases fuertemente cohesionadas con acoplamiento débil hacia el exterior y pueden anidarse.",
+      "incorrect": "Las clases entidad no modelan pantallas o botones (eso es interfaz) ni gestionan el flujo temporal (eso es control)."
+    }
   },
   {
     "id": 227,
@@ -5578,7 +6708,12 @@ const QUESTIONS_DATA = [
         "text": "Una Clase de Control",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Unidad 5: El Proceso Unificado de Desarrollo de Software (PUDS)",
+    "justification": {
+      "correct": "En el Análisis del PUDS, los estereotipos de clases de análisis son: Clases de Interfaz (modelan la interacción entre el actor y el sistema), Clases de Control (coordinan las reglas de negocio y flujos de un caso de uso, con flecha circular) y Clases de Entidad (representan la información persistente o de larga vida del sistema, con círculo y línea inferior). Los paquetes de análisis agrupan clases fuertemente cohesionadas con acoplamiento débil hacia el exterior y pueden anidarse.",
+      "incorrect": "Las clases entidad no modelan pantallas o botones (eso es interfaz) ni gestionan el flujo temporal (eso es control)."
+    }
   },
   {
     "id": 228,
@@ -5602,7 +6737,12 @@ const QUESTIONS_DATA = [
         "text": "Se debe identificar solo una clase Control de control por cada escenario del Caso de Uso",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Unidad 5: El Proceso Unificado de Desarrollo de Software (PUDS)",
+    "justification": {
+      "correct": "En el PUDS: los flujos fundamentales de ingeniería son Requisitos, Análisis, Diseño, Implementación y Pruebas; los flujos de soporte son Gestión de Configuración y Cambio, Gestión del Proyecto y Entorno. En Análisis, los trabajadores clave son el Arquitecto, el Ingeniero de Casos de Uso y el Ingeniero de Componentes (responsable de analizar clases y paquetes de análisis). En Requisitos, el Analista elabora el Glosario de Términos y estructura el modelo de casos de uso.",
+      "incorrect": "El Entorno de desarrollo y la Gestión de configuración son flujos de soporte técnico, no flujos de proceso fundamentales. El Analista de Requisitos no analiza componentes ni define la arquitectura ejecutable."
+    }
   },
   {
     "id": 229,
@@ -5626,7 +6766,12 @@ const QUESTIONS_DATA = [
         "text": "Al finalizar la Fase Construcción",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Unidad 5: El Proceso Unificado de Desarrollo de Software (PUDS)",
+    "justification": {
+      "correct": "En el Proceso Unificado de Desarrollo de Software (PUDS): las 4 fases secuenciales son Inicio (viabilidad y riesgos críticos), Elaboración (establecer la línea base arquitectónica y detallar la mayoría de casos de uso), Construcción (desarrollo masivo del software en múltiples iteraciones) y Transición (puesta en marcha, versión beta, formación de usuarios y aprobación final). El PUDS es dirigido por casos de uso, centrado en la arquitectura, iterativo e incremental. La dimensión dinámica se expresa en ciclos, fases, iteraciones e hitos.",
+      "incorrect": "El PUDS no tiene una 5ta fase llamada 'Entrega'. Las iteraciones dentro de cada fase no dedican el mismo esfuerzo a los flujos: la fase de Elaboración concentra el análisis, mientras que la Construcción concentra la implementación."
+    }
   },
   {
     "id": 230,
@@ -5650,7 +6795,12 @@ const QUESTIONS_DATA = [
         "text": "La fase inicio",
         "isCorrect": true
       }
-    ]
+    ],
+    "theme": "Unidad 5: El Proceso Unificado de Desarrollo de Software (PUDS)",
+    "justification": {
+      "correct": "En el Proceso Unificado de Desarrollo de Software (PUDS): las 4 fases secuenciales son Inicio (viabilidad y riesgos críticos), Elaboración (establecer la línea base arquitectónica y detallar la mayoría de casos de uso), Construcción (desarrollo masivo del software en múltiples iteraciones) y Transición (puesta en marcha, versión beta, formación de usuarios y aprobación final). El PUDS es dirigido por casos de uso, centrado en la arquitectura, iterativo e incremental. La dimensión dinámica se expresa en ciclos, fases, iteraciones e hitos.",
+      "incorrect": "El PUDS no tiene una 5ta fase llamada 'Entrega'. Las iteraciones dentro de cada fase no dedican el mismo esfuerzo a los flujos: la fase de Elaboración concentra el análisis, mientras que la Construcción concentra la implementación."
+    }
   },
   {
     "id": 231,
@@ -5674,7 +6824,12 @@ const QUESTIONS_DATA = [
         "text": "Construcción",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Unidad 5: El Proceso Unificado de Desarrollo de Software (PUDS)",
+    "justification": {
+      "correct": "En el Proceso Unificado de Desarrollo de Software (PUDS): las 4 fases secuenciales son Inicio (viabilidad y riesgos críticos), Elaboración (establecer la línea base arquitectónica y detallar la mayoría de casos de uso), Construcción (desarrollo masivo del software en múltiples iteraciones) y Transición (puesta en marcha, versión beta, formación de usuarios y aprobación final). El PUDS es dirigido por casos de uso, centrado en la arquitectura, iterativo e incremental. La dimensión dinámica se expresa en ciclos, fases, iteraciones e hitos.",
+      "incorrect": "El PUDS no tiene una 5ta fase llamada 'Entrega'. Las iteraciones dentro de cada fase no dedican el mismo esfuerzo a los flujos: la fase de Elaboración concentra el análisis, mientras que la Construcción concentra la implementación."
+    }
   },
   {
     "id": 232,
@@ -5702,7 +6857,12 @@ const QUESTIONS_DATA = [
         "text": "Obtener una comprensión detallada de los requisitos especificando la mayoría de los Casos de Uso que representan un porcentaje elevado de la funcionalidad que ha de desarrollarse",
         "isCorrect": true
       }
-    ]
+    ],
+    "theme": "Unidad 5: El Proceso Unificado de Desarrollo de Software (PUDS)",
+    "justification": {
+      "correct": "En el Proceso Unificado de Desarrollo de Software (PUDS): las 4 fases secuenciales son Inicio (viabilidad y riesgos críticos), Elaboración (establecer la línea base arquitectónica y detallar la mayoría de casos de uso), Construcción (desarrollo masivo del software en múltiples iteraciones) y Transición (puesta en marcha, versión beta, formación de usuarios y aprobación final). El PUDS es dirigido por casos de uso, centrado en la arquitectura, iterativo e incremental. La dimensión dinámica se expresa en ciclos, fases, iteraciones e hitos.",
+      "incorrect": "El PUDS no tiene una 5ta fase llamada 'Entrega'. Las iteraciones dentro de cada fase no dedican el mismo esfuerzo a los flujos: la fase de Elaboración concentra el análisis, mientras que la Construcción concentra la implementación."
+    }
   },
   {
     "id": 233,
@@ -5726,7 +6886,12 @@ const QUESTIONS_DATA = [
         "text": "Diagrama de Casos de Uso del Negocio",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Unidad 4: Modelado de Casos de Uso (UML)",
+    "justification": {
+      "correct": "UML (Unified Modeling Language) es un lenguaje estándar de modelado visual (no un proceso ni metodología). Los Diagramas de Interacción son los de Secuencia (ordenación temporal de mensajes a lo largo de líneas de vida) y los de Colaboración/Comunicación (organización estructural de los objetos y sus enlaces numerados). Diagramas de Flujos de Datos (DFD) no forman parte de UML.",
+      "incorrect": "El diagrama de estados modela el ciclo de vida de un único objeto; el diagrama de actividades modela flujos de control y procesos de datos; y los DFD pertenecen al análisis estructurado tradicional (Yourdon/DeMarco), no a UML."
+    }
   },
   {
     "id": 234,
@@ -5750,7 +6915,12 @@ const QUESTIONS_DATA = [
         "text": "Diagrama de flujos de datos",
         "isCorrect": true
       }
-    ]
+    ],
+    "theme": "Unidad 4: Modelado de Casos de Uso (UML)",
+    "justification": {
+      "correct": "UML (Unified Modeling Language) es un lenguaje estándar de modelado visual (no un proceso ni metodología). Los Diagramas de Interacción son los de Secuencia (ordenación temporal de mensajes a lo largo de líneas de vida) y los de Colaboración/Comunicación (organización estructural de los objetos y sus enlaces numerados). Diagramas de Flujos de Datos (DFD) no forman parte de UML.",
+      "incorrect": "El diagrama de estados modela el ciclo de vida de un único objeto; el diagrama de actividades modela flujos de control y procesos de datos; y los DFD pertenecen al análisis estructurado tradicional (Yourdon/DeMarco), no a UML."
+    }
   },
   {
     "id": 235,
@@ -5774,7 +6944,12 @@ const QUESTIONS_DATA = [
         "text": "Diagrama de casos de uso.",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Unidad 4: Modelado de Casos de Uso (UML)",
+    "justification": {
+      "correct": "UML (Unified Modeling Language) es un lenguaje estándar de modelado visual (no un proceso ni metodología). Los Diagramas de Interacción son los de Secuencia (ordenación temporal de mensajes a lo largo de líneas de vida) y los de Colaboración/Comunicación (organización estructural de los objetos y sus enlaces numerados). Diagramas de Flujos de Datos (DFD) no forman parte de UML.",
+      "incorrect": "El diagrama de estados modela el ciclo de vida de un único objeto; el diagrama de actividades modela flujos de control y procesos de datos; y los DFD pertenecen al análisis estructurado tradicional (Yourdon/DeMarco), no a UML."
+    }
   },
   {
     "id": 236,
@@ -5798,7 +6973,12 @@ const QUESTIONS_DATA = [
         "text": "Diagrama de actividades.",
         "isCorrect": true
       }
-    ]
+    ],
+    "theme": "Unidad 4: Modelado de Casos de Uso (UML)",
+    "justification": {
+      "correct": "En los Diagramas de Actividades de UML: las actividades se representan con rectángulos de bordes redondeados; las calles (swimlanes) asignan la responsabilidad de cada actividad a un rol u organización; la barra horizontal de bifurcación (fork) divide un flujo en múltiples flujos concurrentes; la barra de unión (join) sincroniza varios flujos concurrentes en uno solo; y el rombo indica una decisión/fusión con caminos excluyentes.",
+      "incorrect": "Un diagrama de actividades puede tener múltiples nodos finales (o ninguno en procesos continuos). El círculo sólido es el nodo inicial, no una actividad."
+    }
   },
   {
     "id": 237,
@@ -5822,7 +7002,12 @@ const QUESTIONS_DATA = [
         "text": "Un Modelo",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Unidad 4: Fundamentos del Modelado de Sistemas",
+    "justification": {
+      "correct": "UML (Unified Modeling Language) es un lenguaje estándar de modelado visual (no un proceso ni metodología). Los Diagramas de Interacción son los de Secuencia (ordenación temporal de mensajes a lo largo de líneas de vida) y los de Colaboración/Comunicación (organización estructural de los objetos y sus enlaces numerados). Diagramas de Flujos de Datos (DFD) no forman parte de UML.",
+      "incorrect": "El diagrama de estados modela el ciclo de vida de un único objeto; el diagrama de actividades modela flujos de control y procesos de datos; y los DFD pertenecen al análisis estructurado tradicional (Yourdon/DeMarco), no a UML."
+    }
   },
   {
     "id": 238,
@@ -5846,7 +7031,12 @@ const QUESTIONS_DATA = [
         "text": "Punta de flecha sombreada.",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Unidad 4 / 6: Paradigma Orientado a Objetos y Diagrama de Clases (UML)",
+    "justification": {
+      "correct": "En UML: la Agregación (rombo vacío) modela una relación 'todo-parte' compartida o débil (ej. un Curso y sus Asignaturas, un Vehículo y sus ruedas/motor). La Composición (rombo sombreado) es una agregación fuerte donde el ciclo de vida de las partes depende del compuesto (ej. Libro y Capítulos: si el libro desaparece, el capítulo deja de existir). La Generalización representa la herencia (Vehículo <- Coche).",
+      "incorrect": "Confundir rombo vacío con rombo relleno o afirmar que en la composición las partes subsisten de forma independiente tras la destrucción del todo es conceptualmente incorrecto en UML."
+    }
   },
   {
     "id": 239,
@@ -5874,7 +7064,12 @@ const QUESTIONS_DATA = [
         "text": "Obtener una comprensión detallada de los requisitos especificando la mayoría de los Casos de Uso",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Unidad 5: El Proceso Unificado de Desarrollo de Software (PUDS)",
+    "justification": {
+      "correct": "En el Proceso Unificado de Desarrollo de Software (PUDS): las 4 fases secuenciales son Inicio (viabilidad y riesgos críticos), Elaboración (establecer la línea base arquitectónica y detallar la mayoría de casos de uso), Construcción (desarrollo masivo del software en múltiples iteraciones) y Transición (puesta en marcha, versión beta, formación de usuarios y aprobación final). El PUDS es dirigido por casos de uso, centrado en la arquitectura, iterativo e incremental. La dimensión dinámica se expresa en ciclos, fases, iteraciones e hitos.",
+      "incorrect": "El PUDS no tiene una 5ta fase llamada 'Entrega'. Las iteraciones dentro de cada fase no dedican el mismo esfuerzo a los flujos: la fase de Elaboración concentra el análisis, mientras que la Construcción concentra la implementación."
+    }
   },
   {
     "id": 240,
@@ -5898,7 +7093,12 @@ const QUESTIONS_DATA = [
         "text": "Inicio",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Unidad 5: El Proceso Unificado de Desarrollo de Software (PUDS)",
+    "justification": {
+      "correct": "En el Proceso Unificado de Desarrollo de Software (PUDS): las 4 fases secuenciales son Inicio (viabilidad y riesgos críticos), Elaboración (establecer la línea base arquitectónica y detallar la mayoría de casos de uso), Construcción (desarrollo masivo del software en múltiples iteraciones) y Transición (puesta en marcha, versión beta, formación de usuarios y aprobación final). El PUDS es dirigido por casos de uso, centrado en la arquitectura, iterativo e incremental. La dimensión dinámica se expresa en ciclos, fases, iteraciones e hitos.",
+      "incorrect": "El PUDS no tiene una 5ta fase llamada 'Entrega'. Las iteraciones dentro de cada fase no dedican el mismo esfuerzo a los flujos: la fase de Elaboración concentra el análisis, mientras que la Construcción concentra la implementación."
+    }
   },
   {
     "id": 241,
@@ -5922,7 +7122,12 @@ const QUESTIONS_DATA = [
         "text": "Elaboración",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Unidad 5: El Proceso Unificado de Desarrollo de Software (PUDS)",
+    "justification": {
+      "correct": "En el Proceso Unificado de Desarrollo de Software (PUDS): las 4 fases secuenciales son Inicio (viabilidad y riesgos críticos), Elaboración (establecer la línea base arquitectónica y detallar la mayoría de casos de uso), Construcción (desarrollo masivo del software en múltiples iteraciones) y Transición (puesta en marcha, versión beta, formación de usuarios y aprobación final). El PUDS es dirigido por casos de uso, centrado en la arquitectura, iterativo e incremental. La dimensión dinámica se expresa en ciclos, fases, iteraciones e hitos.",
+      "incorrect": "El PUDS no tiene una 5ta fase llamada 'Entrega'. Las iteraciones dentro de cada fase no dedican el mismo esfuerzo a los flujos: la fase de Elaboración concentra el análisis, mientras que la Construcción concentra la implementación."
+    }
   },
   {
     "id": 242,
@@ -5946,7 +7151,12 @@ const QUESTIONS_DATA = [
         "text": "Elaboración",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Unidad 5: El Proceso Unificado de Desarrollo de Software (PUDS)",
+    "justification": {
+      "correct": "En el Proceso Unificado de Desarrollo de Software (PUDS): las 4 fases secuenciales son Inicio (viabilidad y riesgos críticos), Elaboración (establecer la línea base arquitectónica y detallar la mayoría de casos de uso), Construcción (desarrollo masivo del software en múltiples iteraciones) y Transición (puesta en marcha, versión beta, formación de usuarios y aprobación final). El PUDS es dirigido por casos de uso, centrado en la arquitectura, iterativo e incremental. La dimensión dinámica se expresa en ciclos, fases, iteraciones e hitos.",
+      "incorrect": "El PUDS no tiene una 5ta fase llamada 'Entrega'. Las iteraciones dentro de cada fase no dedican el mismo esfuerzo a los flujos: la fase de Elaboración concentra el análisis, mientras que la Construcción concentra la implementación."
+    }
   },
   {
     "id": 243,
@@ -5986,7 +7196,12 @@ const QUESTIONS_DATA = [
         "text": "Implementación",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Unidad 5: El Proceso Unificado de Desarrollo de Software (PUDS)",
+    "justification": {
+      "correct": "En el Proceso Unificado de Desarrollo de Software (PUDS): las 4 fases secuenciales son Inicio (viabilidad y riesgos críticos), Elaboración (establecer la línea base arquitectónica y detallar la mayoría de casos de uso), Construcción (desarrollo masivo del software en múltiples iteraciones) y Transición (puesta en marcha, versión beta, formación de usuarios y aprobación final). El PUDS es dirigido por casos de uso, centrado en la arquitectura, iterativo e incremental. La dimensión dinámica se expresa en ciclos, fases, iteraciones e hitos.",
+      "incorrect": "El PUDS no tiene una 5ta fase llamada 'Entrega'. Las iteraciones dentro de cada fase no dedican el mismo esfuerzo a los flujos: la fase de Elaboración concentra el análisis, mientras que la Construcción concentra la implementación."
+    }
   },
   {
     "id": 244,
@@ -6010,7 +7225,12 @@ const QUESTIONS_DATA = [
         "text": "Requisitos, Análisis, Diseño, Implementación y Prueba",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Metodologías Ágiles: Manifiesto e Historias de Usuario",
+    "justification": {
+      "correct": "En el Proceso Unificado de Desarrollo de Software (PUDS): las 4 fases secuenciales son Inicio (viabilidad y riesgos críticos), Elaboración (establecer la línea base arquitectónica y detallar la mayoría de casos de uso), Construcción (desarrollo masivo del software en múltiples iteraciones) y Transición (puesta en marcha, versión beta, formación de usuarios y aprobación final). El PUDS es dirigido por casos de uso, centrado en la arquitectura, iterativo e incremental. La dimensión dinámica se expresa en ciclos, fases, iteraciones e hitos.",
+      "incorrect": "El PUDS no tiene una 5ta fase llamada 'Entrega'. Las iteraciones dentro de cada fase no dedican el mismo esfuerzo a los flujos: la fase de Elaboración concentra el análisis, mientras que la Construcción concentra la implementación."
+    }
   },
   {
     "id": 245,
@@ -6034,7 +7254,12 @@ const QUESTIONS_DATA = [
         "text": "Fase Inicio",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Unidad 5: El Proceso Unificado de Desarrollo de Software (PUDS)",
+    "justification": {
+      "correct": "En el Proceso Unificado de Desarrollo de Software (PUDS): las 4 fases secuenciales son Inicio (viabilidad y riesgos críticos), Elaboración (establecer la línea base arquitectónica y detallar la mayoría de casos de uso), Construcción (desarrollo masivo del software en múltiples iteraciones) y Transición (puesta en marcha, versión beta, formación de usuarios y aprobación final). El PUDS es dirigido por casos de uso, centrado en la arquitectura, iterativo e incremental. La dimensión dinámica se expresa en ciclos, fases, iteraciones e hitos.",
+      "incorrect": "El PUDS no tiene una 5ta fase llamada 'Entrega'. Las iteraciones dentro de cada fase no dedican el mismo esfuerzo a los flujos: la fase de Elaboración concentra el análisis, mientras que la Construcción concentra la implementación."
+    }
   },
   {
     "id": 246,
@@ -6058,7 +7283,12 @@ const QUESTIONS_DATA = [
         "text": "FA_Err",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Unidad 5: El Proceso Unificado de Desarrollo de Software (PUDS)",
+    "justification": {
+      "correct": "La afirmación correcta (\"FA_Corr\") se deriva rigurosamente de la teoría de Unidad 5: El Proceso Unificado de Desarrollo de Software (PUDS), definiendo los principios y normas expuestos en la bibliografía oficial de la cátedra.",
+      "incorrect": "Las alternativas (\"FA_Err2\"; \"FA_Err3\"; \"FA_Err\") corresponden a conceptos ajenos a la formulación o incurren en contradicciones directas con la teoría de la unidad."
+    }
   },
   {
     "id": 247,
@@ -6070,7 +7300,12 @@ const QUESTIONS_DATA = [
         "text": "Opción C",
         "isCorrect": true
       }
-    ]
+    ],
+    "theme": "Unidad 5: El Proceso Unificado de Desarrollo de Software (PUDS)",
+    "justification": {
+      "correct": "La afirmación correcta (\"Opción C\") se deriva rigurosamente de la teoría de Unidad 5: El Proceso Unificado de Desarrollo de Software (PUDS), definiendo los principios y normas expuestos en la bibliografía oficial de la cátedra.",
+      "incorrect": "La pregunta valida de forma unívoca la definición canónica del concepto según el material evaluativo."
+    }
   },
   {
     "id": 248,
@@ -6090,7 +7325,12 @@ const QUESTIONS_DATA = [
         "text": "Opción C",
         "isCorrect": true
       }
-    ]
+    ],
+    "theme": "Unidad 5: El Proceso Unificado de Desarrollo de Software (PUDS)",
+    "justification": {
+      "correct": "La afirmación correcta (\"Opción C\") se deriva rigurosamente de la teoría de Unidad 5: El Proceso Unificado de Desarrollo de Software (PUDS), definiendo los principios y normas expuestos en la bibliografía oficial de la cátedra.",
+      "incorrect": "Las alternativas (\"Opción A\"; \"Opción B\") corresponden a conceptos ajenos a la formulación o incurren en contradicciones directas con la teoría de la unidad."
+    }
   },
   {
     "id": 249,
@@ -6114,7 +7354,12 @@ const QUESTIONS_DATA = [
         "text": "Despliegue",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Unidad 5: El Proceso Unificado de Desarrollo de Software (PUDS)",
+    "justification": {
+      "correct": "La afirmación correcta (\"Entorno de desarrollo.\") se deriva rigurosamente de la teoría de Unidad 5: El Proceso Unificado de Desarrollo de Software (PUDS), definiendo los principios y normas expuestos en la bibliografía oficial de la cátedra.",
+      "incorrect": "Las alternativas (\"Pruebas\"; \"Modelado de negocio\"; \"Despliegue\") corresponden a conceptos ajenos a la formulación o incurren en contradicciones directas con la teoría de la unidad."
+    }
   },
   {
     "id": 250,
@@ -6146,7 +7391,12 @@ const QUESTIONS_DATA = [
         "text": "Entorno de desarrollo",
         "isCorrect": true
       }
-    ]
+    ],
+    "theme": "Metodologías Ágiles: Scrum Framework",
+    "justification": {
+      "correct": "La afirmación correcta (\"Gestión de la configuración\"; \"Entorno de desarrollo\") se deriva rigurosamente de la teoría de Metodologías Ágiles: Scrum Framework, definiendo los principios y normas expuestos en la bibliografía oficial de la cátedra.",
+      "incorrect": "Las alternativas (\"Elaboración\"; \"Despliegue\"; \"Pruebas\") corresponden a conceptos ajenos a la formulación o incurren en contradicciones directas con la teoría de la unidad."
+    }
   },
   {
     "id": 251,
@@ -6178,7 +7428,12 @@ const QUESTIONS_DATA = [
         "text": "Entorno de desarrollo",
         "isCorrect": true
       }
-    ]
+    ],
+    "theme": "Metodologías Ágiles: Scrum Framework",
+    "justification": {
+      "correct": "La afirmación correcta (\"Gestión de la configuración\"; \"Entorno de desarrollo\") se deriva rigurosamente de la teoría de Metodologías Ágiles: Scrum Framework, definiendo los principios y normas expuestos en la bibliografía oficial de la cátedra.",
+      "incorrect": "Las alternativas (\"Despliegue\"; \"Identificar las HU a incluir en el Sprint\"; \"Pruebas\") corresponden a conceptos ajenos a la formulación o incurren en contradicciones directas con la teoría de la unidad."
+    }
   },
   {
     "id": 252,
@@ -6214,7 +7469,12 @@ const QUESTIONS_DATA = [
         "text": "Arquitectura",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Unidad 5: El Proceso Unificado de Desarrollo de Software (PUDS)",
+    "justification": {
+      "correct": "La afirmación correcta (\"Requisitos\"; \"Análisis\"; \"Pruebas\"; \"Implementación\") se deriva rigurosamente de la teoría de Unidad 5: El Proceso Unificado de Desarrollo de Software (PUDS), definiendo los principios y normas expuestos en la bibliografía oficial de la cátedra.",
+      "incorrect": "Las alternativas (\"Transición\"; \"Construcción\"; \"Arquitectura\") corresponden a conceptos ajenos a la formulación o incurren en contradicciones directas con la teoría de la unidad."
+    }
   },
   {
     "id": 253,
@@ -6250,7 +7510,12 @@ const QUESTIONS_DATA = [
         "text": "Construcción",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Unidad 5: El Proceso Unificado de Desarrollo de Software (PUDS)",
+    "justification": {
+      "correct": "La afirmación correcta (\"Pruebas\"; \"Requisitos\"; \"Análisis\"; \"Implementación\") se deriva rigurosamente de la teoría de Unidad 5: El Proceso Unificado de Desarrollo de Software (PUDS), definiendo los principios y normas expuestos en la bibliografía oficial de la cátedra.",
+      "incorrect": "Las alternativas (\"Transición\"; \"Arquitectura\"; \"Construcción\") corresponden a conceptos ajenos a la formulación o incurren en contradicciones directas con la teoría de la unidad."
+    }
   },
   {
     "id": 254,
@@ -6274,7 +7539,12 @@ const QUESTIONS_DATA = [
         "text": "Dentro de cada fase se puede, a su vez, descomponer el trabajo en iteraciones con sus incrementos resultantes.",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Unidad 5: El Proceso Unificado de Desarrollo de Software (PUDS)",
+    "justification": {
+      "correct": "En el Proceso Unificado de Desarrollo de Software (PUDS): las 4 fases secuenciales son Inicio (viabilidad y riesgos críticos), Elaboración (establecer la línea base arquitectónica y detallar la mayoría de casos de uso), Construcción (desarrollo masivo del software en múltiples iteraciones) y Transición (puesta en marcha, versión beta, formación de usuarios y aprobación final). El PUDS es dirigido por casos de uso, centrado en la arquitectura, iterativo e incremental. La dimensión dinámica se expresa en ciclos, fases, iteraciones e hitos.",
+      "incorrect": "El PUDS no tiene una 5ta fase llamada 'Entrega'. Las iteraciones dentro de cada fase no dedican el mismo esfuerzo a los flujos: la fase de Elaboración concentra el análisis, mientras que la Construcción concentra la implementación."
+    }
   },
   {
     "id": 255,
@@ -6298,7 +7568,12 @@ const QUESTIONS_DATA = [
         "text": "Fase de Inicio",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Unidad 5: El Proceso Unificado de Desarrollo de Software (PUDS)",
+    "justification": {
+      "correct": "En el Proceso Unificado de Desarrollo de Software (PUDS): las 4 fases secuenciales son Inicio (viabilidad y riesgos críticos), Elaboración (establecer la línea base arquitectónica y detallar la mayoría de casos de uso), Construcción (desarrollo masivo del software en múltiples iteraciones) y Transición (puesta en marcha, versión beta, formación de usuarios y aprobación final). El PUDS es dirigido por casos de uso, centrado en la arquitectura, iterativo e incremental. La dimensión dinámica se expresa en ciclos, fases, iteraciones e hitos.",
+      "incorrect": "El PUDS no tiene una 5ta fase llamada 'Entrega'. Las iteraciones dentro de cada fase no dedican el mismo esfuerzo a los flujos: la fase de Elaboración concentra el análisis, mientras que la Construcción concentra la implementación."
+    }
   },
   {
     "id": 256,
@@ -6322,7 +7597,12 @@ const QUESTIONS_DATA = [
         "text": "Un Ciclo",
         "isCorrect": true
       }
-    ]
+    ],
+    "theme": "Unidad 5: El Proceso Unificado de Desarrollo de Software (PUDS)",
+    "justification": {
+      "correct": "En el Proceso Unificado de Desarrollo de Software (PUDS): las 4 fases secuenciales son Inicio (viabilidad y riesgos críticos), Elaboración (establecer la línea base arquitectónica y detallar la mayoría de casos de uso), Construcción (desarrollo masivo del software en múltiples iteraciones) y Transición (puesta en marcha, versión beta, formación de usuarios y aprobación final). El PUDS es dirigido por casos de uso, centrado en la arquitectura, iterativo e incremental. La dimensión dinámica se expresa en ciclos, fases, iteraciones e hitos.",
+      "incorrect": "El PUDS no tiene una 5ta fase llamada 'Entrega'. Las iteraciones dentro de cada fase no dedican el mismo esfuerzo a los flujos: la fase de Elaboración concentra el análisis, mientras que la Construcción concentra la implementación."
+    }
   },
   {
     "id": 257,
@@ -6346,7 +7626,12 @@ const QUESTIONS_DATA = [
         "text": "Representan la información de larga vida en el sistema.",
         "isCorrect": true
       }
-    ]
+    ],
+    "theme": "Unidad 5: El Proceso Unificado de Desarrollo de Software (PUDS)",
+    "justification": {
+      "correct": "En el Análisis del PUDS, los estereotipos de clases de análisis son: Clases de Interfaz (modelan la interacción entre el actor y el sistema), Clases de Control (coordinan las reglas de negocio y flujos de un caso de uso, con flecha circular) y Clases de Entidad (representan la información persistente o de larga vida del sistema, con círculo y línea inferior). Los paquetes de análisis agrupan clases fuertemente cohesionadas con acoplamiento débil hacia el exterior y pueden anidarse.",
+      "incorrect": "Las clases entidad no modelan pantallas o botones (eso es interfaz) ni gestionan el flujo temporal (eso es control)."
+    }
   },
   {
     "id": 258,
@@ -6370,7 +7655,12 @@ const QUESTIONS_DATA = [
         "text": "Casos de uso concretos",
         "isCorrect": true
       }
-    ]
+    ],
+    "theme": "Unidad 4: Modelado de Casos de Uso (UML)",
+    "justification": {
+      "correct": "La afirmación correcta (\"Lista de requisitos adicionales\"; \"Casos de uso concretos\") se deriva rigurosamente de la teoría de Unidad 4: Modelado de Casos de Uso (UML), definiendo los principios y normas expuestos en la bibliografía oficial de la cátedra.",
+      "incorrect": "Las alternativas (\"Lista de características\"; \"Modelo del Dominio\") corresponden a conceptos ajenos a la formulación o incurren en contradicciones directas con la teoría de la unidad."
+    }
   },
   {
     "id": 259,
@@ -6394,7 +7684,12 @@ const QUESTIONS_DATA = [
         "text": "En la dimensión estática, cada ciclo se compone de cuatro fases secuenciales (inicio, elaboración, construcción y transición)",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Metodologías Ágiles: Programación Extrema (XP)",
+    "justification": {
+      "correct": "La afirmación correcta (\"La dimensión temporal del proceso se expresa en términos de ciclos, fases, iteraciones e hitos\") se deriva rigurosamente de la teoría de Metodologías Ágiles: Programación Extrema (XP), definiendo los principios y normas expuestos en la bibliografía oficial de la cátedra.",
+      "incorrect": "Las alternativas (\"La dimensión temporal del proceso se expresa en términos de actividades, productos intermedios, perfiles de trabajo o roles y flujos de trabajo.\"; \"La dimensión estática del proceso se expresa en términos de ciclos, fases, iteraciones e hitos\"; \"En la dimensión estática, cada ciclo se compone de cuatro fases secuenciales (inicio, elaboración, construcción y transición)\") corresponden a conceptos ajenos a la formulación o incurren en contradicciones directas con la teoría de la unidad."
+    }
   },
   {
     "id": 260,
@@ -6418,7 +7713,12 @@ const QUESTIONS_DATA = [
         "text": "Facilitan el razonamiento sobre el sistema ya que permiten agrupar en un solo paquete todas las clases de análisis que están débilmente cohesionadas",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Unidad 4: Modelado de Casos de Uso (UML)",
+    "justification": {
+      "correct": "En el Análisis del PUDS, los estereotipos de clases de análisis son: Clases de Interfaz (modelan la interacción entre el actor y el sistema), Clases de Control (coordinan las reglas de negocio y flujos de un caso de uso, con flecha circular) y Clases de Entidad (representan la información persistente o de larga vida del sistema, con círculo y línea inferior). Los paquetes de análisis agrupan clases fuertemente cohesionadas con acoplamiento débil hacia el exterior y pueden anidarse.",
+      "incorrect": "Las clases entidad no modelan pantallas o botones (eso es interfaz) ni gestionan el flujo temporal (eso es control)."
+    }
   },
   {
     "id": 261,
@@ -6442,7 +7742,12 @@ const QUESTIONS_DATA = [
         "text": "El Flujo Elaboración",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Unidad 5: El Proceso Unificado de Desarrollo de Software (PUDS)",
+    "justification": {
+      "correct": "En el Proceso Unificado de Desarrollo de Software (PUDS): las 4 fases secuenciales son Inicio (viabilidad y riesgos críticos), Elaboración (establecer la línea base arquitectónica y detallar la mayoría de casos de uso), Construcción (desarrollo masivo del software en múltiples iteraciones) y Transición (puesta en marcha, versión beta, formación de usuarios y aprobación final). El PUDS es dirigido por casos de uso, centrado en la arquitectura, iterativo e incremental. La dimensión dinámica se expresa en ciclos, fases, iteraciones e hitos.",
+      "incorrect": "El PUDS no tiene una 5ta fase llamada 'Entrega'. Las iteraciones dentro de cada fase no dedican el mismo esfuerzo a los flujos: la fase de Elaboración concentra el análisis, mientras que la Construcción concentra la implementación."
+    }
   },
   {
     "id": 262,
@@ -6474,7 +7779,12 @@ const QUESTIONS_DATA = [
         "text": "Centrado en la arquitectura",
         "isCorrect": true
       }
-    ]
+    ],
+    "theme": "Unidad 5: El Proceso Unificado de Desarrollo de Software (PUDS)",
+    "justification": {
+      "correct": "En el Proceso Unificado de Desarrollo de Software (PUDS): las 4 fases secuenciales son Inicio (viabilidad y riesgos críticos), Elaboración (establecer la línea base arquitectónica y detallar la mayoría de casos de uso), Construcción (desarrollo masivo del software en múltiples iteraciones) y Transición (puesta en marcha, versión beta, formación de usuarios y aprobación final). El PUDS es dirigido por casos de uso, centrado en la arquitectura, iterativo e incremental. La dimensión dinámica se expresa en ciclos, fases, iteraciones e hitos.",
+      "incorrect": "El PUDS no tiene una 5ta fase llamada 'Entrega'. Las iteraciones dentro de cada fase no dedican el mismo esfuerzo a los flujos: la fase de Elaboración concentra el análisis, mientras que la Construcción concentra la implementación."
+    }
   },
   {
     "id": 263,
@@ -6506,7 +7816,12 @@ const QUESTIONS_DATA = [
         "text": "Es un estándar para desarrollar software de Calidad",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Unidad 5: El Proceso Unificado de Desarrollo de Software (PUDS)",
+    "justification": {
+      "correct": "En el Proceso Unificado de Desarrollo de Software (PUDS): las 4 fases secuenciales son Inicio (viabilidad y riesgos críticos), Elaboración (establecer la línea base arquitectónica y detallar la mayoría de casos de uso), Construcción (desarrollo masivo del software en múltiples iteraciones) y Transición (puesta en marcha, versión beta, formación de usuarios y aprobación final). El PUDS es dirigido por casos de uso, centrado en la arquitectura, iterativo e incremental. La dimensión dinámica se expresa en ciclos, fases, iteraciones e hitos.",
+      "incorrect": "El PUDS no tiene una 5ta fase llamada 'Entrega'. Las iteraciones dentro de cada fase no dedican el mismo esfuerzo a los flujos: la fase de Elaboración concentra el análisis, mientras que la Construcción concentra la implementación."
+    }
   },
   {
     "id": 264,
@@ -6534,7 +7849,12 @@ const QUESTIONS_DATA = [
         "text": "Usar Arquitecturas Basadas en Componentes",
         "isCorrect": true
       }
-    ]
+    ],
+    "theme": "Unidad 5: El Proceso Unificado de Desarrollo de Software (PUDS)",
+    "justification": {
+      "correct": "En el Proceso Unificado de Desarrollo de Software (PUDS): las 4 fases secuenciales son Inicio (viabilidad y riesgos críticos), Elaboración (establecer la línea base arquitectónica y detallar la mayoría de casos de uso), Construcción (desarrollo masivo del software en múltiples iteraciones) y Transición (puesta en marcha, versión beta, formación de usuarios y aprobación final). El PUDS es dirigido por casos de uso, centrado en la arquitectura, iterativo e incremental. La dimensión dinámica se expresa en ciclos, fases, iteraciones e hitos.",
+      "incorrect": "El PUDS no tiene una 5ta fase llamada 'Entrega'. Las iteraciones dentro de cada fase no dedican el mismo esfuerzo a los flujos: la fase de Elaboración concentra el análisis, mientras que la Construcción concentra la implementación."
+    }
   },
   {
     "id": 265,
@@ -6550,7 +7870,12 @@ const QUESTIONS_DATA = [
         "text": "Verdadero",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Unidad 5: El Proceso Unificado de Desarrollo de Software (PUDS)",
+    "justification": {
+      "correct": "En el Proceso Unificado de Desarrollo de Software (PUDS): las 4 fases secuenciales son Inicio (viabilidad y riesgos críticos), Elaboración (establecer la línea base arquitectónica y detallar la mayoría de casos de uso), Construcción (desarrollo masivo del software en múltiples iteraciones) y Transición (puesta en marcha, versión beta, formación de usuarios y aprobación final). El PUDS es dirigido por casos de uso, centrado en la arquitectura, iterativo e incremental. La dimensión dinámica se expresa en ciclos, fases, iteraciones e hitos.",
+      "incorrect": "El PUDS no tiene una 5ta fase llamada 'Entrega'. Las iteraciones dentro de cada fase no dedican el mismo esfuerzo a los flujos: la fase de Elaboración concentra el análisis, mientras que la Construcción concentra la implementación."
+    }
   },
   {
     "id": 266,
@@ -6566,7 +7891,12 @@ const QUESTIONS_DATA = [
         "text": "Falso",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Ingeniería de Software: Modelado y Requisitos",
+    "justification": {
+      "correct": "En el Proceso Unificado de Desarrollo de Software (PUDS): las 4 fases secuenciales son Inicio (viabilidad y riesgos críticos), Elaboración (establecer la línea base arquitectónica y detallar la mayoría de casos de uso), Construcción (desarrollo masivo del software en múltiples iteraciones) y Transición (puesta en marcha, versión beta, formación de usuarios y aprobación final). El PUDS es dirigido por casos de uso, centrado en la arquitectura, iterativo e incremental. La dimensión dinámica se expresa en ciclos, fases, iteraciones e hitos.",
+      "incorrect": "El PUDS no tiene una 5ta fase llamada 'Entrega'. Las iteraciones dentro de cada fase no dedican el mismo esfuerzo a los flujos: la fase de Elaboración concentra el análisis, mientras que la Construcción concentra la implementación."
+    }
   },
   {
     "id": 267,
@@ -6582,7 +7912,12 @@ const QUESTIONS_DATA = [
         "text": "Verdadero",
         "isCorrect": true
       }
-    ]
+    ],
+    "theme": "Unidad 5: El Proceso Unificado de Desarrollo de Software (PUDS)",
+    "justification": {
+      "correct": "En el Análisis del PUDS, los estereotipos de clases de análisis son: Clases de Interfaz (modelan la interacción entre el actor y el sistema), Clases de Control (coordinan las reglas de negocio y flujos de un caso de uso, con flecha circular) y Clases de Entidad (representan la información persistente o de larga vida del sistema, con círculo y línea inferior). Los paquetes de análisis agrupan clases fuertemente cohesionadas con acoplamiento débil hacia el exterior y pueden anidarse.",
+      "incorrect": "Las clases entidad no modelan pantallas o botones (eso es interfaz) ni gestionan el flujo temporal (eso es control)."
+    }
   },
   {
     "id": 268,
@@ -6594,7 +7929,12 @@ const QUESTIONS_DATA = [
         "text": "Casos de Uso",
         "isCorrect": true
       }
-    ]
+    ],
+    "theme": "Unidad 5: El Proceso Unificado de Desarrollo de Software (PUDS)",
+    "justification": {
+      "correct": "En el Proceso Unificado de Desarrollo de Software (PUDS): las 4 fases secuenciales son Inicio (viabilidad y riesgos críticos), Elaboración (establecer la línea base arquitectónica y detallar la mayoría de casos de uso), Construcción (desarrollo masivo del software en múltiples iteraciones) y Transición (puesta en marcha, versión beta, formación de usuarios y aprobación final). El PUDS es dirigido por casos de uso, centrado en la arquitectura, iterativo e incremental. La dimensión dinámica se expresa en ciclos, fases, iteraciones e hitos.",
+      "incorrect": "El PUDS no tiene una 5ta fase llamada 'Entrega'. Las iteraciones dentro de cada fase no dedican el mismo esfuerzo a los flujos: la fase de Elaboración concentra el análisis, mientras que la Construcción concentra la implementación."
+    }
   },
   {
     "id": 269,
@@ -6606,7 +7946,12 @@ const QUESTIONS_DATA = [
         "text": "Herramientas",
         "isCorrect": true
       }
-    ]
+    ],
+    "theme": "Ingeniería de Software: Modelado y Requisitos",
+    "justification": {
+      "correct": "En los fundamentos de procesos de ingeniería de software del PUDS: 'Las Herramientas son software que se utiliza para automatizar las actividades definidas en el proceso' y 'los Proyectos construyen el producto' al instanciar el proceso organizativo.",
+      "incorrect": "El producto es el resultado entregable del proyecto, no quien lo construye."
+    }
   },
   {
     "id": 270,
@@ -6618,7 +7963,12 @@ const QUESTIONS_DATA = [
         "text": "Proyectos",
         "isCorrect": true
       }
-    ]
+    ],
+    "theme": "Unidad 5: El Proceso Unificado de Desarrollo de Software (PUDS)",
+    "justification": {
+      "correct": "En los fundamentos de procesos de ingeniería de software del PUDS: 'Las Herramientas son software que se utiliza para automatizar las actividades definidas en el proceso' y 'los Proyectos construyen el producto' al instanciar el proceso organizativo.",
+      "incorrect": "El producto es el resultado entregable del proyecto, no quien lo construye."
+    }
   },
   {
     "id": 271,
@@ -6666,7 +8016,12 @@ const QUESTIONS_DATA = [
         "text": "Clase inferior: Préstamo",
         "isCorrect": true
       }
-    ]
+    ],
+    "theme": "Unidad 4 / 6: Paradigma Orientado a Objetos y Diagrama de Clases (UML)",
+    "justification": {
+      "correct": "En la sintaxis canónica de diagramas de clases UML: la clase superior izquierda es Persona con multiplicidad 1..* hacia Alumno; Alumno se asocia mediante 'solicita' con cardinalidad 0..* hacia Libro; y Préstamo es la clase asociación vinculada a la relación.",
+      "incorrect": "Invertir los roles, nombres de clase o multiplicidades contradice las reglas estructurales de UML."
+    }
   },
   {
     "id": 272,
@@ -6690,7 +8045,12 @@ const QUESTIONS_DATA = [
         "text": "Agregación",
         "isCorrect": true
       }
-    ]
+    ],
+    "theme": "Unidad 4 / 6: Paradigma Orientado a Objetos y Diagrama de Clases (UML)",
+    "justification": {
+      "correct": "En UML: la Agregación (rombo vacío) modela una relación 'todo-parte' compartida o débil (ej. un Curso y sus Asignaturas, un Vehículo y sus ruedas/motor). La Composición (rombo sombreado) es una agregación fuerte donde el ciclo de vida de las partes depende del compuesto (ej. Libro y Capítulos: si el libro desaparece, el capítulo deja de existir). La Generalización representa la herencia (Vehículo <- Coche).",
+      "incorrect": "Confundir rombo vacío con rombo relleno o afirmar que en la composición las partes subsisten de forma independiente tras la destrucción del todo es conceptualmente incorrecto en UML."
+    }
   },
   {
     "id": 273,
@@ -6714,7 +8074,12 @@ const QUESTIONS_DATA = [
         "text": "Diagramas de Colaboración y Diagramas de Secuencia",
         "isCorrect": true
       }
-    ]
+    ],
+    "theme": "Unidad 4: Diagramas de Interacción y Modelado UML",
+    "justification": {
+      "correct": "UML (Unified Modeling Language) es un lenguaje estándar de modelado visual (no un proceso ni metodología). Los Diagramas de Interacción son los de Secuencia (ordenación temporal de mensajes a lo largo de líneas de vida) y los de Colaboración/Comunicación (organización estructural de los objetos y sus enlaces numerados). Diagramas de Flujos de Datos (DFD) no forman parte de UML.",
+      "incorrect": "El diagrama de estados modela el ciclo de vida de un único objeto; el diagrama de actividades modela flujos de control y procesos de datos; y los DFD pertenecen al análisis estructurado tradicional (Yourdon/DeMarco), no a UML."
+    }
   },
   {
     "id": 274,
@@ -6738,7 +8103,12 @@ const QUESTIONS_DATA = [
         "text": "Diagrama de Flujo de Datos.",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Unidad 4 / 6: Paradigma Orientado a Objetos y Diagrama de Clases (UML)",
+    "justification": {
+      "correct": "UML (Unified Modeling Language) es un lenguaje estándar de modelado visual (no un proceso ni metodología). Los Diagramas de Interacción son los de Secuencia (ordenación temporal de mensajes a lo largo de líneas de vida) y los de Colaboración/Comunicación (organización estructural de los objetos y sus enlaces numerados). Diagramas de Flujos de Datos (DFD) no forman parte de UML.",
+      "incorrect": "El diagrama de estados modela el ciclo de vida de un único objeto; el diagrama de actividades modela flujos de control y procesos de datos; y los DFD pertenecen al análisis estructurado tradicional (Yourdon/DeMarco), no a UML."
+    }
   },
   {
     "id": 275,
@@ -6762,7 +8132,12 @@ const QUESTIONS_DATA = [
         "text": "Extiende.",
         "isCorrect": true
       }
-    ]
+    ],
+    "theme": "Unidad 4: Modelado de Casos de Uso (UML)",
+    "justification": {
+      "correct": "En UML: la relación <<include>> denota una inclusión obligatoria de funcionalidad común requerida para completar el caso de uso base. La relación <<extend>> señala una extensión condicional u opcional que incrementa el comportamiento del caso base bajo ciertas circunstancias (ej. Tarjeta caducada al solicitar préstamo).",
+      "incorrect": "La asociación conecta actores con casos de uso; la generalización modela relaciones de subtipo o herencia."
+    }
   },
   {
     "id": 276,
@@ -6786,7 +8161,12 @@ const QUESTIONS_DATA = [
         "text": "Diagrama de Casos de Uso del Negocio",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Unidad 4: Modelado de Casos de Uso (UML)",
+    "justification": {
+      "correct": "UML (Unified Modeling Language) es un lenguaje estándar de modelado visual (no un proceso ni metodología). Los Diagramas de Interacción son los de Secuencia (ordenación temporal de mensajes a lo largo de líneas de vida) y los de Colaboración/Comunicación (organización estructural de los objetos y sus enlaces numerados). Diagramas de Flujos de Datos (DFD) no forman parte de UML.",
+      "incorrect": "El diagrama de estados modela el ciclo de vida de un único objeto; el diagrama de actividades modela flujos de control y procesos de datos; y los DFD pertenecen al análisis estructurado tradicional (Yourdon/DeMarco), no a UML."
+    }
   },
   {
     "id": 277,
@@ -6810,7 +8190,12 @@ const QUESTIONS_DATA = [
         "text": "Diagramas de estados.",
         "isCorrect": false
       }
-    ]
+    ],
+    "theme": "Unidad 4: Modelado de Casos de Uso (UML)",
+    "justification": {
+      "correct": "UML (Unified Modeling Language) es un lenguaje estándar de modelado visual (no un proceso ni metodología). Los Diagramas de Interacción son los de Secuencia (ordenación temporal de mensajes a lo largo de líneas de vida) y los de Colaboración/Comunicación (organización estructural de los objetos y sus enlaces numerados). Diagramas de Flujos de Datos (DFD) no forman parte de UML.",
+      "incorrect": "El diagrama de estados modela el ciclo de vida de un único objeto; el diagrama de actividades modela flujos de control y procesos de datos; y los DFD pertenecen al análisis estructurado tradicional (Yourdon/DeMarco), no a UML."
+    }
   },
   {
     "id": 278,
@@ -6834,7 +8219,12 @@ const QUESTIONS_DATA = [
         "text": "Ilustra haciendo hincapié en la ordenación temporal de los mensajes que se intercambian entre los objetos que interactúan en un proceso.",
         "isCorrect": true
       }
-    ]
+    ],
+    "theme": "Unidad 4 / 6: Paradigma Orientado a Objetos y Diagrama de Clases (UML)",
+    "justification": {
+      "correct": "UML (Unified Modeling Language) es un lenguaje estándar de modelado visual (no un proceso ni metodología). Los Diagramas de Interacción son los de Secuencia (ordenación temporal de mensajes a lo largo de líneas de vida) y los de Colaboración/Comunicación (organización estructural de los objetos y sus enlaces numerados). Diagramas de Flujos de Datos (DFD) no forman parte de UML.",
+      "incorrect": "El diagrama de estados modela el ciclo de vida de un único objeto; el diagrama de actividades modela flujos de control y procesos de datos; y los DFD pertenecen al análisis estructurado tradicional (Yourdon/DeMarco), no a UML."
+    }
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = QUESTIONS_DATA; }
